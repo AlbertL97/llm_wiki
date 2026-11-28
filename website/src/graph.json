@@ -1604,6 +1604,13 @@
       "summary": "A 30-year review of human-machine trust, proposing the Interdisciplinary Human-AI Trust Research (I-HATR) framework aligning XAI with HCI/HFE in clinical healthcare."
     },
     {
+      "id": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions",
+      "name": "LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-managinglife-unveils-solace-ai-companion-pain-support",
       "name": "ManagingLife Unveils Solace: An AI Companion for Pain Psychology Support",
       "val": 1.5,
@@ -1767,6 +1774,13 @@
     {
       "id": "source-on-the-global-feature-importance-for-interpretable-and-trustworthy-heat-demand-forecasting",
       "name": "On the global feature importance for interpretable and trustworthy heat demand forecasting",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai",
+      "name": "Source Summary: On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3159,6 +3173,10 @@
       "target": "source-emo-h2a-driving-a-facial-robot-directly-from-llm-hidden-states-at-token-rate"
     },
     {
+      "source": "ai-companions",
+      "target": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -4363,6 +4381,10 @@
       "target": "source-unpacking-the-evaluators-how-configuration-shapes-the-evaluation-of-alignment-in-explainable-ai"
     },
     {
+      "source": "explainability",
+      "target": "source-on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai"
+    },
+    {
       "source": "human-ai-interaction",
       "target": "human-ai-interaction"
     },
@@ -4665,6 +4687,18 @@
     {
       "source": "human-ai-interaction",
       "target": "source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "human-robot-interaction"
     },
     {
       "source": "human-robot-interaction",
@@ -5025,6 +5059,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions"
     },
     {
       "source": "introspective-awareness",
@@ -5429,6 +5467,10 @@
     {
       "source": "measurement-tools",
       "target": "source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions"
     },
     {
       "source": "medical-ai",
@@ -7909,6 +7951,10 @@
     {
       "source": "source-longitudinal-review-trust-healthcare",
       "target": "explainability"
+    },
+    {
+      "source": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions",
+      "target": "trust"
     },
     {
       "source": "source-managinglife-unveils-solace-ai-companion-pain-support",

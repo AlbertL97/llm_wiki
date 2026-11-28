@@ -193,8 +193,9 @@
 - raw_useful-but-unwieldy-how-software-engineers-perceive-the-design-of-chain-of-thought-explanations-in-coding-agents.md
 - raw_worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement.md
 - raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md
+- raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md
 
-**Last updated**: 2026-11-25
+**Last updated**: 2026-11-28
 
 ---
 
@@ -205,6 +206,12 @@ In human-AI interaction, **trust** is defined as a user's psychological state of
 For an interaction to be safe and efficient, the user's trust must be **calibrated** (matching the AI's actual competence). Discrepancies lead to poor user outcomes:
 - **Overreliance (Overtrust)**: Occurs when a user trusts the AI beyond its actual capability, failing to miss or correct its errors.
 - **Underreliance (Undertrust/Distrust)**: Occurs when a user rejects the AI's correct output, leading to inefficiencies or abandonment of the tool.
+
+### Embodied Social Intelligence Benchmark (LUDIUS)
+
+The **LUDIUS** benchmark addresses the evaluation of embodied social intelligence in robots interacting with humans in everyday scenarios (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). It assesses a robot's ability to understand situations from human perspectives, guiding its actions and verbal responses accordingly (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). LUDIUS incorporates 15 social intelligence skills derived from social psychology and sociology, utilizing simulated weekly episodes across diverse household settings and specialized editions focusing on multi-person dynamics, safety, and norm adherence (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md).
+
+Current frontier Vision-Language Models (VLMs) evaluated on LUDIUS demonstrate significant gaps in complex social reasoning, particularly in recalling past observations, resolving user conflicts, and adhering to safety and household rules (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). This benchmark provides a new framework for evaluating and improving the social intelligence of robots, which is crucial for fostering trust and natural interaction in human-robot systems (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md).
 
 ### Cultural Nuances in AI Interaction Styles
 
@@ -807,3 +814,4 @@ However, while streaming enhances perceived quality, noticeable **latency** (del
 *   [[source-useful-but-unwieldy-how-software-engineers-perceive-the-design-of-chain-of-thought-explanations-in-coding-agents]]
 *   [[source-worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement]]
 *   [[source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens]]
+*   [[source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions]]

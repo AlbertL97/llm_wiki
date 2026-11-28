@@ -85,8 +85,9 @@
 - raw_emo-h2a-driving-a-facial-robot-directly-from-llm-hidden-states-at-token-rate.md
 - raw_fluid-flexible-evidence-grounded-situated-task-guidance.md
 - raw_embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives.md
+- raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md
 
-**Last updated**: 2026-11-26
+**Last updated**: 2026-11-28
 
 ---
 
@@ -290,8 +291,12 @@ The **Emo-H2A (hidden-to-actuation)** paradigm revolutionizes how facial robots 
 ### 24. Embodied Lower-limb Exoskeleton Assistance
 The field of embodied lower-limb exoskeletons is a crucial area within HRI, focusing on assistive technologies that augment human physical capabilities. Research in this domain is increasingly adopting an embodied perspective, emphasizing the interplay between the exoskeleton's mechanical structure, its sensing abilities, and its control systems to create a cohesive and responsive assistive device (source: raw_embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives.md). Key challenges identified include the development of lightweight and compliant designs, effective fusion of data from multiple sensors, optimization of complex control policies, and ensuring robust control across various conditions (source: raw_embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives.md). The adaptation capabilities of exoskeletons are categorized along four dimensions: structural self-adaptation, task adaptation, user-specific adaptation, and control self-regulation (source: raw_embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives.md). Future research directions aim to create more comfortable, practical, and effective physical assistance technologies that seamlessly integrate with human users (source: raw_embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives.md). This work directly relates to the broader concept of human-exoskeleton neuroergonomic fit by focusing on the mechanical and control aspects that enable better synchronization between the human and the assistive device.
 
+**LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions**
+The **LUDIUS benchmark** has been introduced to evaluate the embodied social intelligence of robots in everyday human-robot interactions (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). It assesses how robots interpret situations from human perspectives to guide their actions and verbal responses (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). LUDIUS incorporates 15 distinct social intelligence skills derived from social psychology and sociology and features six benchmark editions for diverse household scenarios, including multi-person dynamics, safety, and norm adherence (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). An evaluation harness translates VLM outputs into observable robot behaviors within these scenarios (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). Frontier VLMs show performance gaps in complex social reasoning, particularly in recalling past observations, resolving conflicting interests, and adhering to safety constraints and household rules (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). The benchmark development proposes a pipeline for future social intelligence benchmarks by translating abstract skills into context-specific, observable robot behaviors (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md).
+
 ## Related pages
 
+- [[human-robot-interaction]]
 - [[human-ai-interaction]]
 - [[trust]]
 - [[anthropomorphism]]
@@ -388,3 +393,4 @@ The field of embodied lower-limb exoskeletons is a crucial area within HRI, focu
 - [[source-emo-h2a-driving-a-facial-robot-directly-from-llm-hidden-states-at-token-rate]]
 - [[source-fluid-flexible-evidence-grounded-situated-task-guidance]]
 - [[source-embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives]]
+- [[source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions]]

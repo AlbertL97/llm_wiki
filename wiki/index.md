@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-11-27
+**Last updated**: 2026-11-28
 
 ## Orientation
 
@@ -187,6 +187,7 @@
 - [[source-no-one-to-blame-a-framework-of-constitutive-ai-unaccountability]] — Summary of No One to Blame: A Framework of<bos> Constitutive AI Unaccountability.
 - [[source-noise-aware-lombard-speech-synthesis-via-flow-grpo-for-intelligibility-optimization]] — Summary of Noise-Aware Lombard Speech Synthesis via Flow-GRPO for Intelligibility Optimization.
 - [[source-on-the-global-feature-importance-for-interpretable-and-trustworthy-heat-demand-forecasting]] — Summary of On the global feature importance for interpretable and trustworthy heat demand forecasting.
+- [[source-on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai]] — Summary of On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI.
 - [[source-one-frozen-simulator-is-not-enough-simulator-collapse-in-multi-agent-rl]] — Summary of One Frozen Simulator Is Not Enough: Simulator Collapse in Multi-Agent RL.
 - [[source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens]] — Summary of One Style Fits All? Cultural Values Embedded in Conversational AI via a People-Pleasing Lens.
 - [[source-overlooked-and-underutilized-prototypes-are-the-missing-piece-in-tabular-xai]] — Summary of Overlooked and Underutilized: Prototypes are the Missing Piece in Tabular XAI.

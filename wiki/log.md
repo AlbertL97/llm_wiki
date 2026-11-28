@@ -4823,3 +4823,30 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-11-28 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai.md
+- raw/raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai.md
+- wiki/explainability.md
+- wiki/human-ai-interaction.md
+- wiki/source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md
+- wiki/human-robot-interaction.md
+- wiki/measurement-tools.md
+- wiki/ai-companions.md
+- wiki/trust.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI" and created summary page wiki/source-on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai.md.
+- Ingested "LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions" and created summary page wiki/source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.
