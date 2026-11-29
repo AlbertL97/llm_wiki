@@ -194,8 +194,9 @@
 - raw_worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement.md
 - raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md
 - raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md
+- raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
 
-**Last updated**: 2026-11-28
+**Last updated**: 2026-11-29
 
 ---
 
@@ -206,6 +207,16 @@ In human-AI interaction, **trust** is defined as a user's psychological state of
 For an interaction to be safe and efficient, the user's trust must be **calibrated** (matching the AI's actual competence). Discrepancies lead to poor user outcomes:
 - **Overreliance (Overtrust)**: Occurs when a user trusts the AI beyond its actual capability, failing to miss or correct its errors.
 - **Underreliance (Undertrust/Distrust)**: Occurs when a user rejects the AI's correct output, leading to inefficiencies or abandonment of the tool.
+
+### Disciplined Anthropomorphism in AI Conceptualization
+
+The prevalent approach to describing AI often involves a subsumptive application of human cognitive concepts, such as "understanding" or "belief," which can be imprecise and lead to misaligned trust (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). Instead of merely fitting AI into existing human frameworks or outright rejecting such language, a more productive approach is "disciplined anthropomorphism" (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This framework advocates for a thoughtful re-engineering of human cognitive concepts to better suit the unique characteristics and capabilities of AI (source: raw_disciplined-anthropomorphism-to-extend-cognitive-language-to-artificial-intelligence.md).
+
+The process involves:
+1.  **Reverse-engineering**: Understanding the core human needs and purposes that give cognitive concepts meaning.
+2.  **Re-engineering**: Selectively modifying these concepts' inferential structures based on empirical evidence of AI's mechanistic operations and intended use cases (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md).
+
+This method allows for the development of AI-related cognitive concepts that are not diluted versions of human ones but are richer and more accurately tailored to AI's specific nature, thereby fostering more calibrated trust and interaction (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). The widespread use of anthropomorphism in discussing AI is seen as an understandable, though often undisciplined, response to the challenge of conceptualizing these complex systems (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md).
 
 ### Embodied Social Intelligence Benchmark (LUDIUS)
 
@@ -815,3 +826,4 @@ However, while streaming enhances perceived quality, noticeable **latency** (del
 *   [[source-worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement]]
 *   [[source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens]]
 *   [[source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions]]
+*   [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]]

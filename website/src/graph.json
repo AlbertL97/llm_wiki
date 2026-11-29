@@ -918,6 +918,13 @@
       "summary": ""
     },
     {
+      "id": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence",
+      "name": "Disciplined Anthropomorphism: How to Extend Cognitive Language to Artificial Intelligence",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-does-loving-an-ai-companion-sound-crazy-you-might-be-closer-than-you-think",
       "name": "Does loving an AI companion sound crazy? You might be closer than you think.",
       "val": 1.5,
@@ -1067,6 +1074,13 @@
     {
       "id": "source-evaluating-explainable-ai-methods-for-geoscientific-regression",
       "name": "Evaluating Explainable AI Methods for Geoscientific Regression: Insights from Applications and the Lorenz-63 System",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation",
+      "name": "Evaluating Large Language Models on conversational African American English: Feature classification and next-turn generation",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3177,6 +3191,10 @@
       "target": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions"
     },
     {
+      "source": "ai-companions",
+      "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -3511,6 +3529,10 @@
     {
       "source": "anthropomorphism",
       "target": "source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens"
+    },
+    {
+      "source": "anthropomorphism",
+      "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
     },
     {
       "source": "chatbots",
@@ -4101,6 +4123,10 @@
       "target": "source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens"
     },
     {
+      "source": "chatbots",
+      "target": "source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4383,6 +4409,10 @@
     {
       "source": "explainability",
       "target": "source-on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai"
+    },
+    {
+      "source": "explainability",
+      "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
     },
     {
       "source": "human-ai-interaction",
@@ -4695,6 +4725,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation"
     },
     {
       "source": "human-robot-interaction",
@@ -5063,6 +5101,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
     },
     {
       "source": "introspective-awareness",
@@ -5471,6 +5513,10 @@
     {
       "source": "measurement-tools",
       "target": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation"
     },
     {
       "source": "medical-ai",
@@ -6167,6 +6213,10 @@
     {
       "source": "mind-perception",
       "target": "source-beyond-large-language-models-a-mental-world-model-framework"
+    },
+    {
+      "source": "mind-perception",
+      "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
     },
     {
       "source": "persuasion-and-influence",
@@ -7355,6 +7405,10 @@
     {
       "source": "source-directional-ai-advice-experimental-evidence-from-healthcare",
       "target": "persuasion-and-influence"
+    },
+    {
+      "source": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence",
+      "target": "trust"
     },
     {
       "source": "source-does-loving-an-ai-companion-sound-crazy-you-might-be-closer-than-you-think",

@@ -4850,3 +4850,33 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-11-29 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
+- raw/raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
+- wiki/anthropomorphism.md
+- wiki/human-ai-interaction.md
+- wiki/human-robot-interaction.md
+- wiki/mind-perception.md
+- wiki/trust.md
+- wiki/explainability.md
+- wiki/ai-companions.md
+- wiki/source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md
+- wiki/chatbots.md
+- wiki/measurement-tools.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Disciplined Anthropomorphism: How to Extend Cognitive Language to Artificial Intelligence" and created summary page wiki/source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md.
+- Ingested "Evaluating Large Language Models on conversational African American English: Feature classification and next-turn generation" and created summary page wiki/source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

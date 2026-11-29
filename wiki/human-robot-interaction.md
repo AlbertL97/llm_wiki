@@ -86,8 +86,9 @@
 - raw_fluid-flexible-evidence-grounded-situated-task-guidance.md
 - raw_embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives.md
 - raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md
+- raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
 
-**Last updated**: 2026-11-28
+**Last updated**: 2026-11-29
 
 ---
 
@@ -294,6 +295,9 @@ The field of embodied lower-limb exoskeletons is a crucial area within HRI, focu
 **LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions**
 The **LUDIUS benchmark** has been introduced to evaluate the embodied social intelligence of robots in everyday human-robot interactions (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). It assesses how robots interpret situations from human perspectives to guide their actions and verbal responses (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). LUDIUS incorporates 15 distinct social intelligence skills derived from social psychology and sociology and features six benchmark editions for diverse household scenarios, including multi-person dynamics, safety, and norm adherence (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). An evaluation harness translates VLM outputs into observable robot behaviors within these scenarios (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). Frontier VLMs show performance gaps in complex social reasoning, particularly in recalling past observations, resolving conflicting interests, and adhering to safety constraints and household rules (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md). The benchmark development proposes a pipeline for future social intelligence benchmarks by translating abstract skills into context-specific, observable robot behaviors (source: raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md).
 
+**Disciplined Anthropomorphism for AI Conceptualization**
+The current discourse surrounding artificial intelligence often falls into a debate about whether AI truly possesses human-like cognitive abilities, leading to a subsumptive approach that measures AI against human concepts like "understanding" or "belief." This approach is often undisciplined and unproductive. A more effective paradigm is "disciplined anthropomorphism," which involves actively and thoughtfully adapting cognitive concepts for AI (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This framework advocates for disentangling the complex inferential web of human cognitive concepts and selectively extending them to AI (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). The process begins by reverse-engineering the purpose of a concept for humans and then re-engineering its inferential workings to suit AI and its intended use, guided by empirical evidence (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This methodology allows for the creation of AI-related concepts that are not diluted versions of human ones but are richer and more accurately tailored to AI's specific nature and capabilities, which is crucial for developing more nuanced and effective human-AI and human-robot interactions (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md).
+
 ## Related pages
 
 - [[human-robot-interaction]]
@@ -394,3 +398,4 @@ The **LUDIUS benchmark** has been introduced to evaluate the embodied social int
 - [[source-fluid-flexible-evidence-grounded-situated-task-guidance]]
 - [[source-embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives]]
 - [[source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions]]
+- [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]]

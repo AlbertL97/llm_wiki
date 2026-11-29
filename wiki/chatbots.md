@@ -154,14 +154,19 @@
 - raw_useful-but-unwieldy-how-software-engineers-perceive-the-design-of-chain-of-thought-explanations-in-coding-agents.md
 - raw_worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement.md
 - raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md
+- raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md
 
-**Last updated**: 2026-11-25
+**Last updated**: 2026-11-29
 
 ---
 
 ## Main content
 
 **Chatbots** (or conversational agents) are software applications engineered to simulate human-like conversations using natural language processing (NLP), speech synthesis, and Large Language Models (LLMs) (sources: From robots to chatbots_ unveiling the dynamics of human-AI interaction.md; Message Humanness as a Predictor of AI’s Perception as Human_ Secondary Data Analysis of the HeartBot Study.md). As these systems transition from simple, rule-based information retrieval engines into advanced, generative dialogue systems, they are increasingly integrated into customer service, education, mental health support, and clinical care. The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dynamics of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
+
+### African American English (AAE) in Conversational AI
+
+Research into Large Language Models (LLMs) evaluating their performance on conversational African American English (AAE) has revealed significant disparities (source: raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md). While LLMs like Gemini 2.5 Flash (with reasoning) have shown superior capabilities in detecting specific AAE morphosyntactic features (achieving a macro F1 of 0.91), they struggle with spontaneous AAE generation (source: raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md). When tasked with generating conversational continuations, LLMs underproduced AAE compared to human speakers and exhibited limited diversity in their output, with reasoning-enabled Gemini showing the least AAE and diversity (source: raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md). This highlights a critical gap: proficiency in detecting a dialect does not translate to its authentic and diverse production, underscoring the need for improved representation of dialectal variation in LLM pretraining and alignment data for more equitable [[human-ai-interaction]] (source: raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md).
 
 ### Chain-of-Thought (CoT) Explanations in Coding Agents
 
@@ -788,3 +793,4 @@ This study explores how the interaction styles of conversational AI, specificall
 - [[source-useful-but-unwieldy-how-software-engineers-perceive-the-design-of-chain-of-thought-explanations-in-coding-agents]]
 - [[source-worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement]]
 - [[source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens]]
+- [[source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation]]

@@ -254,8 +254,10 @@
 - raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md
 - raw_on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai.md
 - raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md
+- raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
+- raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md
 
-**Last updated**: 2026-11-28
+**Last updated**: 2026-11-29
 
 ---
 
@@ -264,6 +266,14 @@
 **Human-AI Interaction** is a multidisciplinary domain examining how humans communicate, collaborate, and co-exist with AI systems. Rather than viewing AI strictly as an autonomous agent, contemporary design frameworks emphasize **Human-Centered AI (HCAI)**—an approach that puts human needs, values, and capabilities at the center of system design and operation, ensuring AI augments human abilities rather than diminishing or replacing them (source: What Is Human-Centered AI (HCAI)_.md). For beginners, it is recommended to approach AI as a sophisticated tool with specific functions rather than a human-like entity to manage expectations and interactions effectively (source: raw_plus-tips-on-getting-started-with-ai-safely.md).
 
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
+
+### Dialectal Variation in Human-AI Interaction
+
+A significant aspect of equitable human-AI interaction involves accommodating diverse linguistic variations. Research evaluating Large Language Models (LLMs) on conversational African American English (AAE) has revealed disparities between detection and generation capabilities. While some LLMs, particularly those with reasoning capabilities, demonstrate proficiency in classifying AAE features (source: raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md), they often struggle with spontaneous AAE generation (source: raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md). These models tend to underproduce dialectal AAE and exhibit limited diversity in their conversational continuations compared to human speakers (source: raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md). This highlights a critical need to improve the representation of dialectal variations in LLM pretraining and alignment data to ensure more equitable and natural chatbot interactions for all users (source: raw_evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation.md).
+
+### Disciplined Anthropomorphism in Conceptualizing AI
+
+A prevalent challenge in human-AI interaction is how to accurately and productively conceptualize artificial intelligence. Instead of directly applying human cognitive concepts like "understanding" or "belief" to AI, or simply dismissing their use, a more effective approach is "disciplined anthropomorphism" (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This framework advocates for analyzing the core human needs that give these concepts meaning and then selectively extending, modifying, or abandoning parts of their inferential structure (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This process is guided by both the original human purpose of the concepts and by empirical evidence about AI's specific characteristics (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This method allows for the creation of AI-related cognitive concepts that are richer and more accurately tailored to AI's nature and capabilities, rather than being diluted versions of human concepts (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). The widespread use of anthropomorphism in discussing AI is seen as an understandable, though often undisciplined, response to this conceptual challenge (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md).
 
 ### Evaluating Embodied Social Intelligence in Human-Robot Interaction
 
@@ -583,3 +593,5 @@ The industrial application of AI is expanding into condition monitoring for pred
 *   [[source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams]]
 *   [[source-on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai]]
 *   [[source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions]]
+*   [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]]
+*   [[source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation]]

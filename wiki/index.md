@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-11-28
+**Last updated**: 2026-11-29
 
 ## Orientation
 
@@ -93,6 +93,7 @@
 - [[source-diffusion-policies-for-short-horizon-planning-in-robot-crowd-navigation]] — Summary of Diffusion Policies for Short-Horizon Planning in Robot Crowd Navigation.
 - [[source-diffusion-tv-experiencing-diffusion-models-through-tangible-embodied-interaction]] — Summary of Diffusion TV: Experiencing Diffusion Models through Tangible, Embodied Interaction.
 - [[source-dialfork-evaluating-procedural-hallucination-conversational-agents]] — Summary of DialFork: Going Beyond Factuality to Evaluate Procedural Hallucination in Conversational Agents.
+- [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]] — Summary of Disciplined Anthropomorphism: How to Extend Cognitive Language to Artificial Intelligence.
 - [[source-early-preview-generalist]] — Summary of Generalist AI's demonstration of end-to-end AI models training dexterous sensorimotor policies.
 - [[source-echo-a-locally-deployable-agentic-health-assistant-with-temporal-memory-safety-guardrails-and-speech-assessment]] — Summary of ECHO: A Locally-Deployable Agentic Health Assistant with Temporal Memory, Safety Guardrails, and Speech Assessment.
 - [[source-embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives]] — Summary of Embodied Lower-limb Exoskeleton Assistance: Survey, Challenges, and Perspectives.
@@ -105,10 +106,11 @@
 - [[source-entropy-centric-explainable-ai-for-remote-sensing-image-segmentation]] — Summary of Entropy-Centric Explainable AI for Remote Sensing Image Segmentation.
 - [[source-ensuring-safe-physical-ai-in-urban-mobility-via-hazard-informed-synthesized-envelopes]] — Summary of Ensuring Safe Physical AI in Urban Mobility via Hazard-Informed Synthesized Envelopes.
 - [[source-etame-decoupling-and-aligning-heterogeneous-memory-for-long-term-conversational-agents]] — Summary of ETAMem: Decoupling and Aligning Heterogeneous Memory for Long-Term Conversational Agents.
-- [[source-eventegohands-event-based-egocentric-3d-hand-mesh-reconstruction-with-real-dataset]] — Summary of EventEgoHands++: Event-based Egocentric 3D Hand Mesh Reconstruction with Real Dataset.
 - [[source-evaluating-conversational-explainability-in-healthcare]] — Summary of Evaluating Conversational Explainability in Healthcare: Comparing the Explainability Assistant and a Traditional XAI Dashboard.
 - [[source-evaluating-explainable-ai-methods-for-geoscientific-regression]] — Summary of Evaluating Explainable AI Methods for Geoscientific Regression: Insights from Applications and the Lorenz-63 System.
+- [[source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation]] — Summary of Evaluating Large Language Models on conversational African American English: Feature classification and next-turn generation.
 - [[source-evaluating-re-practices-for-explainability-synthesizing-insights-from-daimler-truck-into-an-explainable-re-framework-proposal]] — Summary of Evaluating RE Practices for Explainability: Synthesizing Insights from Daimler Truck into an Explainable RE Framework Proposal.
+- [[source-eventegohands-event-based-egocentric-3d-hand-mesh-reconstruction-with-real-dataset]] — Summary of EventEgoHands++: Event-based Egocentric 3D Hand Mesh Reconstruction with Real Dataset.
 - [[source-explainable-ai-for-solar-pv-power-forecasting-from-model-selection-to-trustworthy-reproducible-deployment]] — Summary of Explainable AI for Solar PV Power Forecasting: From Model Selection to Trustworthy, Reproducible Deployment.
 - [[source-explainable-multimodal-ai-approach-to-reduce-unnecessary-breast-biopsies]] — Summary of Explainable Multimodal AI Approach to Reduce Unnecessary Breast Biopsies.
 - [[source-explainable-reinforcement-learning-for-assisting-air-traffic-controllers]] — Summary of Explainable Reinforcement Learning for assisting Air Traffic Controllers.
