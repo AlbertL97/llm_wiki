@@ -736,6 +736,13 @@
       "summary": ""
     },
     {
+      "id": "source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications",
+      "name": "Source Summary: Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-comparing-usability-measures",
       "name": "Source: Comparing Objective and Subjective Measures of Usability in a Human-Robot Dialogue System",
       "val": 1.5,
@@ -1935,6 +1942,13 @@
     {
       "id": "source-prompt-design-at-scale-how-format-instruction-count-and-context-length-shape-instruction-adherence-and-hallucination-in-large-language-models",
       "name": "Source Summary: Prompt Design at Scale",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability",
+      "name": "Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -4127,6 +4141,14 @@
       "target": "source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation"
     },
     {
+      "source": "chatbots",
+      "target": "source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4413,6 +4435,10 @@
     {
       "source": "explainability",
       "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
+    },
+    {
+      "source": "explainability",
+      "target": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability"
     },
     {
       "source": "human-ai-interaction",
@@ -4733,6 +4759,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability"
     },
     {
       "source": "human-robot-interaction",
@@ -5517,6 +5551,14 @@
     {
       "source": "measurement-tools",
       "target": "source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability"
     },
     {
       "source": "medical-ai",
@@ -6413,6 +6455,10 @@
     {
       "source": "persuasion-and-influence",
       "target": "source-worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement"
+    },
+    {
+      "source": "persuasion-and-influence",
+      "target": "source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications"
     },
     {
       "source": "qualitative-methods",

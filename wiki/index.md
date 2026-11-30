@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-11-29
+**Last updated**: 2026-11-30
 
 ## Orientation
 
@@ -73,6 +73,7 @@
 - [[source-claude-sentience]] — Summary of the daveshap repository clippings on prompt-engineered styling guidelines and phenomenal consciousness system prompts.
 - [[source-co-creativity-table-adventure-ai]] — Summary of Co-Creativity at the Table: A Qualitative Analysis of Creative Interactions in the Podcast "Adventure AI".
 - [[source-comfortable-with-ai-doctors]] — Summary of Comfortable with AI Doctors.
+- [[source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications]] — Summary of Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications.
 - [[source-comparing-usability-measures]] — Summary of study correlating objective dialogue metrics and subjective usability in the JAST human-robot dialogue system.
 - [[source-compaction-decay-and-reinforcement-in-a-two-tier-conversational-memory-a-paired-evaluation-against-retrieval-augmented-generation]] — Summary of Compaction, decay and reinforcement in a two-tier conversational memory: a paired evaluation against retrieval-augmented generation.
 - [[source-conscious-turing-machine]] — Summary of Manuel Blum's lecture on the Conscious Turing Machine, randomized tournaments, and sleeping experts.
@@ -204,6 +205,7 @@
 - [[source-plus-tips-on-getting-started-with-ai-safely]] — Summary of Plus tips on getting started with AI safely.
 - [[source-poli-bias-understanding-and-measuring-large-language-model-biases-in-international-political-conflicts]] — Summary of Poli-Bias: Understanding and Measuring Large Language Model Biases in International Political Conflicts.
 - [[source-persistent-retrieval-for-conversational-agents-a-study-of-retrieval-efficiency]] — Summary of Persistent Retrieval for Conversational Agents: A Study of Retrieval Efficiency.
+- [[source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability]] — Summary of Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability.
 - [[source-problem-humanoid-robot]] — Summary of MKBHD's video critique of 1X Technologies' NEO humanoid, teleoperation gap, and Expert Mode privacy risks.
 - [[source-provenance-aware-belief-updating-in-human-ai-feedback-loops]] — Summary of Provenance-Aware Belief Updating in Human-AI Feedback Loops.
 - [[source-psychological-competence-as-a-missing-dimension-in-ai-evaluation]] — Summary of Psychological Competence as a Missing Dimension in AI Evaluation.

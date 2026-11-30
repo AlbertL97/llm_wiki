@@ -4880,3 +4880,29 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-11-30 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications.md
+- raw/raw_prompt-geometry-pullback-fisher-metrics-for-llm-interpretability.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications.md
+- wiki/chatbots.md
+- wiki/human-ai-interaction.md
+- wiki/persuasion-and-influence.md
+- wiki/measurement-tools.md
+- wiki/source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability.md
+- wiki/explainability.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications" and created summary page wiki/source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications.md.
+- Ingested "Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability" and created summary page wiki/source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.
