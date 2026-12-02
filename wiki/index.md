@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-11-30
+**Last updated**: 2026-12-02
 
 ## Orientation
 
@@ -205,8 +205,8 @@
 - [[source-plus-tips-on-getting-started-with-ai-safely]] — Summary of Plus tips on getting started with AI safely.
 - [[source-poli-bias-understanding-and-measuring-large-language-model-biases-in-international-political-conflicts]] — Summary of Poli-Bias: Understanding and Measuring Large Language Model Biases in International Political Conflicts.
 - [[source-persistent-retrieval-for-conversational-agents-a-study-of-retrieval-efficiency]] — Summary of Persistent Retrieval for Conversational Agents: A Study of Retrieval Efficiency.
-- [[source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability]] — Summary of Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability.
 - [[source-problem-humanoid-robot]] — Summary of MKBHD's video critique of 1X Technologies' NEO humanoid, teleoperation gap, and Expert Mode privacy risks.
+- [[source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability]] — Summary of Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability.
 - [[source-provenance-aware-belief-updating-in-human-ai-feedback-loops]] — Summary of Provenance-Aware Belief Updating in Human-AI Feedback Loops.
 - [[source-psychological-competence-as-a-missing-dimension-in-ai-evaluation]] — Summary of Psychological Competence as a Missing Dimension in AI Evaluation.
 - [[source-psychological-competence-as-a-missing-dimension-in-ai-evaluation-1]] — Summary of Psychological Competence as a Missing Dimension in AI Evaluation.
@@ -290,6 +290,7 @@
 - [[source-what-could-a-healthy-ai-companion-look-like]] — Summary of What Could a Healthy AI Companion Look Like?.
 - [[source-what-do-ai-chatbots-do-after-users-decline-therapeutic-redirection-for-suicide-thoughts]] — Summary of What do AI chatbots do after users decline therapeutic redirection for suicide thoughts?.
 - [[source-what-human-ai-interaction-leaves-behind-residual-human-ai-interaction-leaves-behind-residual-human-states]] — Summary of What Human-AI Interaction Leaves Behind: Residual Human States -- A Trajectory-Based Framework and Multi-Study Analysis.
+- [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]] — Summary of When a feature becomes a bug: evolutionary mismatch in human–robot interaction.
 - [[source-when-should-i-trust-this-designing-and-evaluating-factuality-indicators-for-llm-based-chatbots]] — Summary of When Should I Trust This? Designing and Evaluating Factuality Indicators for LLM-based Chatbots.
 - [[source-who-thinks-first-designing-productive-friction-with-engage-to-unlock-genai]] — Summary of Who Thinks First? Designing Productive Friction with Engage-to-Unlock GenAI.
 - [[source-why-ai-will-replace-your-therapist]] — Summary of HealthyGamerGG clinical panel comparing human psychotherapeutic diagnostics against ChatGPT's validation.

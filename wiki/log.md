@@ -4906,3 +4906,31 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-02 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
+- raw/raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
+- wiki/human-robot-interaction.md
+- wiki/anthropomorphism.md
+- wiki/trust.md
+- wiki/human-ai-interaction.md
+- wiki/source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md
+- wiki/ai-companions.md
+- wiki/mental-health.md
+- wiki/chatbots.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "When a feature becomes a bug: evolutionary mismatch in human–robot interaction" and created summary page wiki/source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md.
+- Ingested "Feeling Vulnerable With My AI Companion: Examining Well-Being in Human-AI Relationships" and created summary page wiki/source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

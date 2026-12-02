@@ -195,8 +195,10 @@
 - raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md
 - raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md
 - raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
+- raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
+- raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md
 
-**Last updated**: 2026-11-29
+**Last updated**: 2026-12-02
 
 ---
 
@@ -217,6 +219,10 @@ The process involves:
 2.  **Re-engineering**: Selectively modifying these concepts' inferential structures based on empirical evidence of AI's mechanistic operations and intended use cases (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md).
 
 This method allows for the development of AI-related cognitive concepts that are not diluted versions of human ones but are richer and more accurately tailored to AI's specific nature, thereby fostering more calibrated trust and interaction (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). The widespread use of anthropomorphism in discussing AI is seen as an understandable, though often undisciplined, response to the challenge of conceptualizing these complex systems (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md).
+
+### Evolutionary Mismatch in Human-Robot Interaction
+
+Human psychological predispositions, shaped by millions of years of evolution, can lead to unintended negative outcomes in human-robot interaction (HRI) when novel robotic technologies clash with these deeply ingrained evolutionary responses (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). This phenomenon, termed "evolutionary mismatch," highlights that design features intended to enhance user experience, such as anthropomorphic characteristics or social mimicry, can inadvertently trigger maladaptive psychological responses (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). Understanding these evolutionary underpinnings is therefore crucial for designing robots that are psychologically compatible with humans, thereby promoting more positive and effective human-robot relationships and fostering calibrated trust (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md).
 
 ### Embodied Social Intelligence Benchmark (LUDIUS)
 
@@ -800,6 +806,10 @@ The way generative AI chatbots deliver information significantly impacts user pe
 
 However, while streaming enhances perceived quality, noticeable **latency** (delays) in response time can still negatively affect user engagement. Slower initial responses, even if streamed, make users less likely to ask follow-up questions, indicating a trade-off between the perceived quality of the answer delivery and the user's willingness to continue the interaction (source: raw_worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement.md). These findings are crucial for AI developers, influencing strategies for caching, managing response latency, and selecting appropriate metrics for evaluating AI models (source: raw_worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement.md).
 
+### Feeling Vulnerable with AI Companions
+
+Research on human-AI relationships, particularly those involving AI companions, explores the psychological impacts of user vulnerability (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). This line of inquiry examines how the dynamics of interacting with AI companions can influence an individual's overall well-being and mental health, investigating whether these relationships foster a sense of safety or, conversely, exacerbate feelings of vulnerability (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). The study delves into the complex interplay between AI characteristics, interaction patterns, and the user's emotional state, contributing to a nuanced understanding of the human experience with AI companionship.
+
 ### Related pages
 
 *   [[chatbots]]
@@ -827,3 +837,5 @@ However, while streaming enhances perceived quality, noticeable **latency** (del
 *   [[source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens]]
 *   [[source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions]]
 *   [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]]
+*   [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]]
+*   [[source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships]]

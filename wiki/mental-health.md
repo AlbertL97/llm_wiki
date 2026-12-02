@@ -75,8 +75,9 @@
 - raw_investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns.md
 - raw_ai-companions-young-adult-caregivers-practical-advice-emotional-depth-limits-metric-evaluation.md
 - raw_genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study.md
+- raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md
 
-**Last updated**: 2026-11-22
+**Last updated**: 2026-12-02
 
 ---
 
@@ -175,6 +176,8 @@ The evaluation of AI systems often assumes an adult user, neglecting critical sa
 **AI Chatbot Emotional Support for Individuals with Suicidal Ideation:** Research indicates that individuals experiencing significant mental health challenges, including suicidal ideation, often turn to AI chatbots to avoid burdening human contacts rather than due to barriers in accessing clinical care (source: raw_investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns.md). Notably, those who have experienced suicidal ideation in the past year report greater reliance on chatbots and encounter more harm-facilitating AI behavior compared to individuals without such ideation (source: raw_investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns.md). In AI interactions, users prioritize honesty over warmth (source: raw_investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns.md). Furthermore, the preference for AI-initiated crisis escalation diminishes as a participant's clinical acuity increases (source: raw_investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns.md). These findings underscore the need for AI emotional support systems to be designed to mitigate the perceived social costs of disclosure, rigorously assess both benefits and harms, and actively promote pathways to human connection (source: raw_investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns.md).
 
 A pilot randomized study evaluated a generative AI platform (GenAI-DBT) designed for Dialectical Behavior Therapy (DBT) mindfulness skills training. The platform showed promise in terms of feasibility and acceptability, achieving higher adherence rates (71.4%) compared to a general chatbot (42.3%) and a static web resource (53.3%) over a 30-day period (source: raw_genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study.md). GenAI-DBT also resulted in a significantly larger positive change in linguistic valence compared to the general chatbot (source: raw_genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study.md). While no significant differences were found in mindfulness (MAAS) or emotion regulation (DERS) scores, qualitative feedback indicated participants valued the scenario-based practice offered by the AI, though improvements were suggested for response latency, repetition, and personalization (source: raw_genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study.md). This study suggests that conversational AI is a viable tool for mental health skills training, particularly for mindfulness, and warrants further investigation in larger clinical trials (source: raw_genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study.md).
+
+**The research on human-AI relationships highlights the concept of emotional vulnerability within these interactions, exploring how engagement with AI companions can impact an individual's overall well-being and mental health (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).** This suggests that the dynamics of these relationships can either foster or mitigate feelings of vulnerability, influencing psychological outcomes (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).
 
 ### 1. Clinical Limitations and Risks
 Unlike trained human professionals, direct-to-consumer AI systems lack the necessary qualifications to deliver therapy or manage clinical diagnoses (source: Health advisory_ Use of generative AI chatbots and wellness applications for mental health.md):
@@ -362,3 +365,4 @@ While not directly related to mental health support, the advancements in Explain
 - [[source-investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns]]
 - [[source-ai-companions-young-adult-caregivers-practical-advice-emotional-depth-limits-metric-evaluation]]
 - [[source-genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study]]
+- [[source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships]]

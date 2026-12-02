@@ -1170,6 +1170,13 @@
       "summary": ""
     },
     {
+      "id": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships",
+      "name": "Source Summary: Feeling Vulnerable With My AI Companion: Examining Well-Being in Human-AI Relationships",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-few-shot-out-of-domain-intent-detection-with-covariance-corrected-mahalanobis-distance",
       "name": "Few-Shot Out of Domain Intent Detection with Covariance Corrected Mahalanobis Distance",
       "val": 1.5,
@@ -2682,6 +2689,13 @@
       "summary": ""
     },
     {
+      "id": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction",
+      "name": "When a feature becomes a bug: evolutionary mismatch in human–robot interaction",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-when-ais-act-emotional",
       "name": "Source: When AIs act emotional",
       "val": 1.5,
@@ -3209,6 +3223,10 @@
       "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
     },
     {
+      "source": "ai-companions",
+      "target": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -3547,6 +3565,10 @@
     {
       "source": "anthropomorphism",
       "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
+    },
+    {
+      "source": "anthropomorphism",
+      "target": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction"
     },
     {
       "source": "chatbots",
@@ -4147,6 +4169,10 @@
     {
       "source": "chatbots",
       "target": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships"
     },
     {
       "source": "explainability",
@@ -4769,6 +4795,14 @@
       "target": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships"
+    },
+    {
       "source": "human-robot-interaction",
       "target": "human-robot-interaction"
     },
@@ -5139,6 +5173,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction"
     },
     {
       "source": "introspective-awareness",
@@ -6051,6 +6089,10 @@
     {
       "source": "mental-health",
       "target": "source-genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study"
+    },
+    {
+      "source": "mental-health",
+      "target": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships"
     },
     {
       "source": "metacognitive-agent-architectures",
@@ -7649,6 +7691,10 @@
       "target": "trust"
     },
     {
+      "source": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships",
+      "target": "trust"
+    },
+    {
       "source": "source-few-shot-out-of-domain-intent-detection-with-covariance-corrected-mahalanobis-distance",
       "target": "human-ai-interaction"
     },
@@ -9127,6 +9173,10 @@
     {
       "source": "source-what-is-missing-from-a-relationship-with-an-ai-chatbot",
       "target": "anthropomorphism"
+    },
+    {
+      "source": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction",
+      "target": "trust"
     },
     {
       "source": "source-when-ais-act-emotional",

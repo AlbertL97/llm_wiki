@@ -81,8 +81,9 @@
 - raw_animalfarm-auditing-generation-detection-hateful-images-anthropomorphic-characters.md
 - raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md
 - raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
+- raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
 
-**Last updated**: 2026-11-29
+**Last updated**: 2026-12-02
 
 ---
 
@@ -335,6 +336,8 @@ Research on conversational AI reveals that interaction styles, such as supportiv
 
 The current discourse surrounding AI and anthropomorphism often struggles with conceptualizing AI effectively. Instead of simply subsuming AI into human cognitive terms like "understanding" or "belief," or dismissing these terms entirely, a more productive approach is **disciplined anthropomorphism** (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This framework advocates for the thoughtful and selective extension of human cognitive concepts to AI, guided by both the underlying human needs that give these concepts meaning and by empirical evidence of AI's mechanistic nature (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This process involves reverse-engineering the purpose of concepts for humans and then re-engineering their inferential structures to better suit AI's unique characteristics and intended applications (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). The goal is to create AI-related cognitive concepts that are not diluted versions of human ones but are potentially richer and more accurately tailored to AI's nature (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md).
 
+The article "When a feature becomes a bug: evolutionary mismatch in human–robot interaction" highlights that design features intended to enhance human-robot interaction (HRI) can inadvertently trigger negative human psychological responses due to an "evolutionary mismatch" (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). These responses are rooted in deeply ingrained human evolutionary predispositions, and when robot characteristics clash with these, it can lead to distrust or discomfort (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). The study emphasizes the critical need to integrate evolutionary psychology principles into robot design to ensure psychological compatibility and promote more positive and effective human-robot relationships (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). Design choices such as anthropomorphic features or social mimicry, while seemingly beneficial, can backfire if they elicit maladaptive psychological responses (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). Therefore, understanding human evolutionary predispositions is vital for designing robots that align with human cognitive and emotional frameworks, influencing user perception, trust, and overall interaction quality (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md).
+
 ## Related pages
 
 - [[source-the-rise-of-parasitic-ai]]
@@ -428,3 +431,4 @@ The current discourse surrounding AI and anthropomorphism often struggles with c
 - [[source-animalfarm-auditing-generation-detection-hateful-images-anthropomorphic-characters]]
 - [[source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens]]
 - [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]]
+- [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]]
