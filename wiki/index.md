@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-02
+**Last updated**: 2026-12-03
 
 ## Orientation
 
@@ -297,6 +297,8 @@
 - [[source-will-ai-mess-my-rtl-a-snapshot-based-approach-to-verifying-ai-written-rtl]] — Summary of Will AI mess my RTL? A snapshot-based approach to verifying AI-written RTL.
 - [[source-wise-machines-metacognition]] — Summary of the wise machines paper detailing the smartness vs. wisdom framework, input-seeking, and outcome-monitoring.
 - [[source-xalign-a-human-centric-visual-analytics-approach-to-understanding-ai-explanations]] — Summary of XALIGN: A Human-centric Visual Analytics Approach to Understanding AI Explanations.
+- [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]] — Summary of Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring.
+- [[source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control]] — Summary of DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control.
 
 ## Core theoretical frameworks
 

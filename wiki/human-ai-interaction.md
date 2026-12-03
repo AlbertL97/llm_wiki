@@ -260,8 +260,10 @@
 - raw_prompt-geometry-pullback-fisher-metrics-for-llm-interpretability.md
 - raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
 - raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md
+- raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md
+- raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md
 
-**Last updated**: 2026-12-02
+**Last updated**: 2026-12-03
 
 ---
 
@@ -272,6 +274,10 @@
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
 
 Research into the psychological impacts of forming relationships with AI companions reveals a focus on the user experience of vulnerability and its effect on well-being (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). These interactions can influence emotional states and contribute to or detract from an individual's mental health (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). The dynamics of these relationships, including how AI characteristics foster or mitigate feelings of vulnerability, are key areas of investigation (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).
+
+### Bayesian Functional Modeling for HRI Data Analysis
+
+A novel hierarchical Bayesian functional modeling framework has been developed for the classification of multivariate functional data, with significant applications in human-robot interaction (HRI) research (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). This model is particularly adept at handling temporal dependencies and limited sample sizes, common in biomedical and HRI data (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). It represents complex data, such as facial expression trajectories, through a low-dimensional latent structure that disentangles population-level patterns from individual subject traits, while also accounting for specific dependencies within the data (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). Using a Variational Bayes algorithm for parameter estimation and an embedded logistic regression layer, this framework can generate interpretable subject-level probability estimates, enabling applications like risk stratification in studies involving Autism Spectrum Disorder (ASD) detection from facial expressions during HRI (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). The framework has demonstrated superior performance and robustness in simulations and in effectively capturing subtle variations in facial expressions linked to ASD in HRI experiments (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md).
 
 ### Evolutionary Mismatch in Human-Robot Interaction
 
@@ -491,6 +497,10 @@ The development of AI agents capable of continuous learning and adaptation over 
 
 The industrial application of AI is expanding into condition monitoring for predictive maintenance, a critical area for human-AI interaction in operational settings. An **Edge-AI framework** has been developed that utilizes the Industrial Internet of Things (IIoT) to collect vibration data from equipment, such as a rotary valve in a dairy processing plant (source: raw_on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai.md). A key feature of this framework is that the AI processing occurs directly on edge devices, enabling on-device computation that reduces latency and reliance on constant cloud connectivity (source: raw_on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai.md). The integration of **Explainable AI (XAI)** is highlighted as essential for providing transparency into the AI's decision-making, which is crucial for building user trust and facilitating adoption in industrial environments (source: raw_on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai.md). This practical use case demonstrates the viability of Edge-AI for enhancing industrial operations through predictive maintenance (source: raw_on-utilization-of-edge-ai-for-condition-monitoring-towards-predictive-maintenance-a-use-case-in-dairy-processing-using-explainable-ai.md).
 
+### Dissent: Breaking False Consensus in Multi-Agent Debate
+
+The effectiveness of autonomous multi-agent debate systems, which leverage collective intelligence, is often hindered by challenges in determining appropriate debate termination. Conventional methods such as fixed rounds, judge-based decisions, or consensus-seeking approaches can introduce bias or mistakenly equate agreement with genuine convergence. A significant problem identified is "interactive hallucination," where phenomena like sycophancy and conformity can suppress valuable dissent, leading isolated agents toward an erroneous majority and resulting in a "false consensus." To counter this, the **Dissent** paradigm has been introduced. This evidence-grounded adaptive control framework aims to preserve and encourage informative dissent until no new information can be extracted from further interaction. Dissent anchors debates in explicit evidence with traceable citation chains, promotes independent judgment to counteract conformity, and uses adaptive termination based on "evidence saturation" (source: raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md). Experiments demonstrate that Dissent significantly outperforms conventional methods, effectively mitigates the propagation of false consensus, and reduces interactive hallucination, thereby leading to more robust and informative multi-round debates (source: raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md).
+
 ## Related pages
 
 *   [[human-ai-interaction]]
@@ -581,3 +591,6 @@ The industrial application of AI is expanding into condition monitoring for pred
 *   [[source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability]]
 *   [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]]
 *   [[source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships]]
+*   [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]]
+*   [[source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control]]
+*   [[agentic-social-networks]]

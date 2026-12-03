@@ -88,8 +88,9 @@
 - raw_ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions.md
 - raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
 - raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
+- raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md
 
-**Last updated**: 2026-12-02
+**Last updated**: 2026-12-03
 
 ---
 
@@ -299,6 +300,8 @@ The **LUDIUS benchmark** has been introduced to evaluate the embodied social int
 **Disciplined Anthropomorphism for AI Conceptualization**
 The current discourse surrounding artificial intelligence often falls into a debate about whether AI truly possesses human-like cognitive abilities, leading to a subsumptive approach that measures AI against human concepts like "understanding" or "belief." This approach is often undisciplined and unproductive. A more effective paradigm is "disciplined anthropomorphism," which involves actively and thoughtfully adapting cognitive concepts for AI (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This framework advocates for disentangling the complex inferential web of human cognitive concepts and selectively extending them to AI (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). The process begins by reverse-engineering the purpose of a concept for humans and then re-engineering its inferential workings to suit AI and its intended use, guided by empirical evidence (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md). This methodology allows for the creation of AI-related concepts that are not diluted versions of human ones but are richer and more accurately tailored to AI's specific nature and capabilities, which is crucial for developing more nuanced and effective human-AI and human-robot interactions (source: raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md).
 
+**Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring in HRI**: A novel hierarchical Bayesian functional modeling framework has been developed for classifying multivariate functional data, specifically targeting Human-Robot Interaction (HRI) experiments for identifying Autism Spectrum Disorder (ASD). This model effectively addresses temporal dependencies and limited sample sizes by representing facial expression trajectories (AU intensities) through a low-dimensional latent structure (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). This structure disentangles population-level patterns from individual subject traits and accounts for specific dependencies between facial action units (AUs) and emotions (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). Using a Variational Bayes algorithm for parameter estimation and an embedded logistic regression layer, the framework provides interpretable subject-level ASD probability estimates for classification and risk stratification (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). Simulation studies and an HRI dataset application demonstrate its superior performance, robustness, and ability to capture subtle facial expression variations linked to ASD (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md).
+
 ## Related pages
 
 - [[human-robot-interaction]]
@@ -401,3 +404,4 @@ The current discourse surrounding artificial intelligence often falls into a deb
 - [[source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions]]
 - [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]]
 - [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]]
+- [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]]

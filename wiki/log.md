@@ -4934,3 +4934,32 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-03 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md
+- raw/raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md
+- wiki/human-robot-interaction.md
+- wiki/medical-ai.md
+- wiki/mental-health.md
+- wiki/human-ai-interaction.md
+- wiki/measurement-tools.md
+- wiki/source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md
+- wiki/agentic-social-networks.md
+- wiki/persuasion-and-influence.md
+- wiki/trust.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring" and created summary page wiki/source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md.
+- Ingested "DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control" and created summary page wiki/source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

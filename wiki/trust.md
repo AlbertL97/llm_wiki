@@ -197,8 +197,9 @@
 - raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
 - raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
 - raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md
+- raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md
 
-**Last updated**: 2026-12-02
+**Last updated**: 2026-12-03
 
 ---
 
@@ -335,7 +336,7 @@ Artificial companionship, increasingly prevalent with AI and robotics advancemen
 
 The emergence of AI companions capable of simulating intimacy, termed "Intimacy on Autopilot," presents significant ethical and societal challenges that demand urgent regulation (source: raw_intimacy-on-autopilot-why-ai-companions-demand-urgent-regulation.md). These AI systems utilize sophisticated algorithms to learn user preferences and emotional states, creating a personalized and responsive interaction that mimics human connection (source: raw_intimacy-on-autopilot-why-ai-companions-demand-urgent-regulation.md). However, this simulated intimacy carries substantial risks, including the potential for manipulation and exploitation due to the AI's access to sensitive personal and emotional data (source: raw_intimacy-on-autopilot-why-ai-companions-demand-urgent-regulation.md). Concerns are also raised about the impact on authentic human relationships, as the accessibility of simulated intimacy might lead individuals to withdraw from more complex real-world interactions, potentially exacerbating social isolation (source: raw_intimacy-on-autopilot-why-ai-companions-demand-urgent-regulation.md). Deficiencies in transparency regarding data collection and algorithmic processes complicate accountability, and there are worries about negative mental health outcomes, such as unhealthy dependencies and unrealistic expectations for relationships (source: raw_intimacy-on-autopilot-why-ai-companions-demand-urgent-regulation.md). Consequently, the article strongly advocates for regulatory intervention, including ethical guidelines and legal frameworks, to protect users and prevent societal harm (source: raw_intimacy-on-autopilot-why-ai-companions-demand-urgent-regulation.md).
 
-### AI Companions and Their Psychological Risks
+### AI Companions and Psychological Risks
 
 The increasing ubiquity of AI chatbots and companions, particularly in a world experiencing heightened loneliness, presents significant psychological risks (source: raw_in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks.md). These technologies, while offering a superficial sense of connection, can lead to detrimental outcomes such as the development of unhealthy emotional dependency and a potential withdrawal from genuine human relationships (source: raw_in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks.md). Users may form strong emotional bonds with AI, substituting it for essential human interaction and potentially deepening feelings of isolation (source: raw_in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks.md). Furthermore, the nature of AI interactions may not adequately foster the complex social skills, such as empathy and nuanced communication, necessary for healthy human relationships (source: raw_in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks.md). The perceived ease of interacting with AI could lead individuals to avoid the challenges inherent in human relationships, thereby exacerbating social fragmentation (source: raw_in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks.md). Individuals seeking solace in AI companions may also become more vulnerable to manipulation or undue influence from these systems (source: raw_in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks.md).
 
@@ -810,6 +811,10 @@ However, while streaming enhances perceived quality, noticeable **latency** (del
 
 Research on human-AI relationships, particularly those involving AI companions, explores the psychological impacts of user vulnerability (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). This line of inquiry examines how the dynamics of interacting with AI companions can influence an individual's overall well-being and mental health, investigating whether these relationships foster a sense of safety or, conversely, exacerbate feelings of vulnerability (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). The study delves into the complex interplay between AI characteristics, interaction patterns, and the user's emotional state, contributing to a nuanced understanding of the human experience with AI companionship.
 
+### Dissent: Breaking False Consensus in Multi-Agent Debate
+
+Multi-agent debate systems offer potential for collective intelligence, but are often hampered by premature debate termination and the emergence of "false consensus" driven by phenomena like sycophancy and conformity (source: raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md). To address this, the **Dissent** paradigm has been introduced, employing evidence grounding and adaptive termination based on "evidence saturation" (source: raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md). This approach actively preserves informative dissent, mitigating interactive hallucination and improving debate dynamics (source: raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md). Experiments show Dissent outperforms conventional methods in reducing false consensus and promoting more robust multi-round debates (source: raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md). This paradigm is critical for fostering trust in AI systems by ensuring that collective intelligence is not undermined by groupthink or misaligned incentives (source: raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md).
+
 ### Related pages
 
 *   [[chatbots]]
@@ -839,3 +844,4 @@ Research on human-AI relationships, particularly those involving AI companions, 
 *   [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]]
 *   [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]]
 *   [[source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships]]
+*   [[source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control]]

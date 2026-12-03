@@ -701,6 +701,13 @@
       "summary": ""
     },
     {
+      "id": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring",
+      "name": "Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-classifier-chain-based-pathological-test-recommendation",
       "name": "Classifier Chain-based Pathological Test Recommendation",
       "val": 1.5,
@@ -927,6 +934,13 @@
     {
       "id": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence",
       "name": "Disciplined Anthropomorphism: How to Extend Cognitive Language to Artificial Intelligence",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control",
+      "name": "DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -2845,6 +2859,10 @@
     {
       "source": "agentic-social-networks",
       "target": "source-trusting-ai-in-competitive-markets"
+    },
+    {
+      "source": "agentic-social-networks",
+      "target": "source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control"
     },
     {
       "source": "agentic-social-networks",
@@ -4803,6 +4821,14 @@
       "target": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control"
+    },
+    {
       "source": "human-robot-interaction",
       "target": "human-robot-interaction"
     },
@@ -5177,6 +5203,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
     },
     {
       "source": "introspective-awareness",
@@ -5599,6 +5629,10 @@
       "target": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability"
     },
     {
+      "source": "measurement-tools",
+      "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
+    },
+    {
       "source": "medical-ai",
       "target": "source-healthcare-human-ai-interaction"
     },
@@ -5801,6 +5835,10 @@
     {
       "source": "medical-ai",
       "target": "source-genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study"
+    },
+    {
+      "source": "medical-ai",
+      "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
     },
     {
       "source": "mental-health",
@@ -6093,6 +6131,10 @@
     {
       "source": "mental-health",
       "target": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships"
+    },
+    {
+      "source": "mental-health",
+      "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
     },
     {
       "source": "metacognitive-agent-architectures",
@@ -6501,6 +6543,10 @@
     {
       "source": "persuasion-and-influence",
       "target": "source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications"
+    },
+    {
+      "source": "persuasion-and-influence",
+      "target": "source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control"
     },
     {
       "source": "qualitative-methods",
@@ -7496,6 +7542,10 @@
     },
     {
       "source": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence",
+      "target": "trust"
+    },
+    {
+      "source": "source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control",
       "target": "trust"
     },
     {
