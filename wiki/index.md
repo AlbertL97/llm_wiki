@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-03
+**Last updated**: 2026-12-04
 
 ## Orientation
 
@@ -17,6 +17,7 @@
 - [[source-a-unified-fractal-impedance-control-framework]] — Summary of A Unified Fractal Impedance Control Framework.
 - [[source-aaai-2026-cool-papers]] — Summary of AAAI 2026, Humans and AI track accepted papers covering adaptive ensembles and teaming cooperation.
 - [[source-accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems]] — Summary of Accountable partial understanding: securing the epistemic attack surface of agentic systems.
+- [[source-algorithmic-amplification-on-x-before-national-elections-in-europe]] — Summary of Algorithmic Amplification on X before National Elections in Europe.
 - [[source-aero-hand-open-open-simulation-ready-tendon-driven-hand]] — Summary of Aero Hand Open: A Simulation-Ready Tendon-Driven Hand for Dexterous Manipulation Learning.
 - [[source-affective-context-amplifies-sycophancy-in-llm-responses]] — Summary of Affective Context Amplifies Sycophancy in LLM Responses.
 - [[source-affective-tools-for-thought-towards-shared-attention-and-affective-reorienting-in-ai-supported-thinking]] — Summary of Affective Tools for Thought: Towards Shared Attention and Affective Reorienting in AI-Supported Thinking.
@@ -153,6 +154,7 @@
 - [[source-human-robot-interactions]] — Summary of NSF HRI projects including LEARNER, AMELIA, Disaster response operator states, and human-exoskeleton neuroergonomic fit.
 - [[source-humanitys-last-exam]] — Summary of Humanity's Last Exam benchmark dataset and LLM calibration results.
 - [[source-hui360-a-360-egocentric-dataset-and-baselines-for-human-robot-interaction-anticipation]] — Summary of HUI360: A 360° Egocentric Dataset and Baselines for Human-Robot Interaction Anticipation.
+- [[source-hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification]] — Summary of HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification.
 - [[source-ice-environments-interaction]] — Summary of the Isaac Osei et al. paper examining Human–AI Interaction stress-testing under isolated, confined, and extreme (ICE) environments.
 - [[source-icubworld]] — Summary of the iCubWorld benchmark datasets, HRI interactive acquisition setups, and transformation invariances.
 - [[source-imitation-of-arm-gestures-by-the-semi-humanoid-robot-nico]] — Summary of Imitation of Arm Gestures by the Semi-Humanoid Robot NICO.

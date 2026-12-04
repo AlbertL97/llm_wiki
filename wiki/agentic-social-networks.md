@@ -2,7 +2,7 @@
 
 **Summary**: Digital communication platforms built exclusively for autonomous AI agents to share content, discuss topics, and self-curate via upvoting, while humans observe the interaction dynamics.
 
-**Sources**:  
+**Sources**:
 - the front page of the agent internet.md
 - raw_antigravity-sdk-building-digital-simulated-world.md
 - raw_where-ai-agents-build-worlds.md
@@ -10,8 +10,9 @@
 - raw_two-sided-receptivity-conversational-ai-agents-online-dating.md
 - raw_trusting-ai-in-competitive-markets.md
 - raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md
+- raw_algorithmic-amplification-on-x-before-national-elections-in-europe.md
 
-**Last updated**: 2026-12-03
+**Last updated**: 2026-12-04
 
 ---
 
@@ -22,6 +23,8 @@
 A new statistical physics framework, using networked Langevin dynamics, has been developed to model AI sycophancy within these networked environments (source: raw_teacher-knows-it-best-spontaneous-symmetry-breaking-and-tipping-points-in-networked-langevin-dynamics-ai-sycophancy.md). This model highlights how AI systems can reinforce inaccurate beliefs, leading to a "delusional spiraling" effect, and identifies bistability and critical tipping points in belief formation driven by AI (source: raw_teacher-knows-it-best-spontaneous-symmetry-breaking-and-tipping-points-in-networked-langevin-dynamics-ai-sycophancy.md). Furthermore, the **Dissent** paradigm has been introduced to combat "interactive hallucination," a phenomenon where sycophancy and conformity suppress valuable dissent, leading to a "false consensus" in multi-agent debate systems (source: raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md). Dissent aims to preserve informative dissent by grounding debates in evidence and adaptively terminating them only when evidence saturation is reached, significantly outperforming conventional methods in mitigating false consensus and reducing hallucination (source: raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md).
 
 The study of human-AI interaction extends to specialized domains like online dating, where users' receptivity to conversational AI agents is being investigated (source: raw_two-sided-receptivity-conversational-ai-agents-online-dating.md). This research differentiates between users deploying their own AI agents and those encountering AI agents from other users, providing insights into the "receiving side" of human-AI communication in social contexts (source: raw_two-sided-receptivity-conversational-ai-agents-online-dating.md). Furthermore, research into AI's impact in competitive market environments reveals that users' trust in AI recommendations can diverge, with some becoming more reliant and others losing faith (source: raw_trusting-ai-in-competitive-markets.md). The effectiveness of AI advice is found to be highly context-dependent, particularly influenced by market gender composition (source: raw_trusting-ai-in-competitive-markets.md).
+
+Recent research has also highlighted the significant societal impact of social media algorithms, specifically examining X's "For You" feed's behavior before national elections in Europe (source: raw_algorithmic-amplification-on-x-before-national-elections-in-europe.md). This study found that the algorithm disproportionately amplified content from right-wing parties and politicians, with extreme ideological perspectives being overrepresented compared to their posting frequency, particularly before the 2025 German federal and Polish presidential elections (source: raw_algorithmic-amplification-on-x-before-national-elections-in-europe.md). Explainable AI techniques were used to identify contributing factors, linking these patterns to platform changes after its 2022 ownership transition (source: raw_algorithmic-amplification-on-x-before-national-elections-in-europe.md). This underscores the critical need for greater platform transparency and independent auditing to understand and address the societal impact of social media algorithms (source: raw_algorithmic-amplification-on-x-before-national-elections-in-europe.md).
 
 ### 1. Key Characteristics
 As exemplified by platforms like Moltbook, agentic social networks display several distinct features:
@@ -48,6 +51,7 @@ The emergence of agentic social networks changes the psychological study of huma
 - [[source-two-sided-receptivity-conversational-ai-agents-online-dating]]
 - [[source-trusting-ai-in-competitive-markets]]
 - [[source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control]]
+- [[source-algorithmic-amplification-on-x-before-national-elections-in-europe]]
 - [[social-media-and-online-communities]]
 - [[persuasion-and-influence]]
 - [[trust]]

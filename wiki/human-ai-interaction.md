@@ -262,8 +262,9 @@
 - raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md
 - raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md
 - raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md
+- raw_hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md
 
-**Last updated**: 2026-12-03
+**Last updated**: 2026-12-04
 
 ---
 
@@ -274,6 +275,10 @@
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
 
 Research into the psychological impacts of forming relationships with AI companions reveals a focus on the user experience of vulnerability and its effect on well-being (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). These interactions can influence emotional states and contribute to or detract from an individual's mental health (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). The dynamics of these relationships, including how AI characteristics foster or mitigate feelings of vulnerability, are key areas of investigation (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).
+
+### HypOC for Ranking and Classification
+
+A new method called **HypOC (Hypothetical Output Conditioned Prompting)** has been introduced to address the challenge of selecting a limited number of texts from large collections, a task common in AI conference submission evaluation (source: raw_hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md). This approach aims to overcome common weaknesses in current Large Language Model (LLM) applications, such as their lack of interpretability, tendency towards sycophancy (being overly agreeable to gain approval), and vulnerability to prompt injection attacks (source: raw_hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md). HypOC works by conditioning an LLM on potential outcomes, running these hypotheses independently, and then using external, simpler classification models for evaluation, leading to enhanced interpretability and reduced sycophancy (source: raw_hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md). The method relies on ranking-based decision-making, a common and interpretable approach for such selection tasks (source: raw_hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md). HypOC has demonstrated strong performance in paper selection metrics, outperforming standard LLM approaches and simpler versions of the framework while remaining interpretable and sycophancy-aware (source: raw_hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md).
 
 ### Bayesian Functional Modeling for HRI Data Analysis
 
@@ -593,4 +598,4 @@ The effectiveness of autonomous multi-agent debate systems, which leverage colle
 *   [[source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships]]
 *   [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]]
 *   [[source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control]]
-*   [[agentic-social-networks]]
+*   [[source-hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification]]

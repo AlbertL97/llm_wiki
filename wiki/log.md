@@ -4963,3 +4963,29 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-04 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_algorithmic-amplification-on-x-before-national-elections-in-europe.md
+- raw/raw_hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-algorithmic-amplification-on-x-before-national-elections-in-europe.md
+- wiki/persuasion-and-influence.md
+- wiki/agentic-social-networks.md
+- wiki/explainability.md
+- wiki/source-hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md
+- wiki/trust.md
+- wiki/human-ai-interaction.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Algorithmic Amplification on X before National Elections in Europe" and created summary page wiki/source-algorithmic-amplification-on-x-before-national-elections-in-europe.md.
+- Ingested "HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification" and created summary page wiki/source-hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.
