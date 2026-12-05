@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-05
 
 ## Orientation
 
@@ -10,6 +10,7 @@
 
 ## Source summaries
 
+- [[source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt]] — Summary of A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt.
 - [[source-a-new-human-likeness-and-comfort-index-for-robot-movements-along-prescribed-paths]] — Summary of A New Human-Likeness and Comfort Index for Robot Movements Along Prescribed Paths.
 - [[source-a-reliability-study-of-explainable-ai-for-freight-mode-classification]] — Summary of A Reliability Study of Explainable AI for Freight Mode Classification.
 - [[source-a-systematic-and-validated-translation-of-the-perceived-empathy-of-technology-scale-to-chinese]] — Summary of A Systematic and Validated Translation of the Perceived Empathy of Technology Scale to Chinese.
@@ -17,8 +18,6 @@
 - [[source-a-unified-fractal-impedance-control-framework]] — Summary of A Unified Fractal Impedance Control Framework.
 - [[source-aaai-2026-cool-papers]] — Summary of AAAI 2026, Humans and AI track accepted papers covering adaptive ensembles and teaming cooperation.
 - [[source-accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems]] — Summary of Accountable partial understanding: securing the epistemic attack surface of agentic systems.
-- [[source-algorithmic-amplification-on-x-before-national-elections-in-europe]] — Summary of Algorithmic Amplification on X before National Elections in Europe.
-- [[source-aero-hand-open-open-simulation-ready-tendon-driven-hand]] — Summary of Aero Hand Open: A Simulation-Ready Tendon-Driven Hand for Dexterous Manipulation Learning.
 - [[source-affective-context-amplifies-sycophancy-in-llm-responses]] — Summary of Affective Context Amplifies Sycophancy in LLM Responses.
 - [[source-affective-tools-for-thought-towards-shared-attention-and-affective-reorienting-in-ai-supported-thinking]] — Summary of Affective Tools for Thought: Towards Shared Attention and Affective Reorienting in AI-Supported Thinking.
 - [[source-agibot]] — Summary of Agibot, a robotic surgery assistant.
@@ -81,8 +80,8 @@
 - [[source-consciousness-controlled-hallucination]] — Summary of the controlled hallucination article outlining perception as active prediction and the homeostatic biological barrier.
 - [[source-conversational-recommendation-over-live-e-commerce-catalogues-with-self-refreshing-retrieval]] — Summary of Conversational Recommendation over Live E-Commerce Catalogues with Self-Refreshing Retrieval.
 - [[source-correct-yourself-keep-my-trust-how-self-correction-and-social-connection-shape-credibility-in-social-chatbots]] — Summary of Correct Yourself, Keep My Trust: How Self-Correction and Social Connection Shape Credibility in Social Chatbots.
-- [[source-curbside-chatbots-auditing-mental-health-interventions-llms-recommend]] — Summary of Curbside Chatbots: Auditing the Mental Health Interventions Large Language Models Recommend to Clinicians, Caregivers, and Patients.
 - [[source-context-as-a-resource]] — Summary of Context as a Resource.
+- [[source-curbside-chatbots-auditing-mental-health-interventions-llms-recommend]] — Summary of Curbside Chatbots: Auditing the Mental Health Interventions Large Language Models Recommend to Clinicians, Caregivers, and Patients.
 - [[source-data-standards-for-humanoid-robotics-the-missing-infrastructure-for-physical-ai]] — Summary of Data Standards for Humanoid Robotics: The Missing Infrastructure for Physical AI.
 - [[source-data-standards-for-humanoid-robotics-the-missing-infrastructure-for-physical-ai-1]] — Summary of Data Standards for Humanoid Robotics: The Missing Infrastructure for Physical AI.
 - [[source-design-and-evaluation-of-epira-an-automated-interview-system-for-case-investigation-and-contact-tracing]] — Summary of Design and Evaluation of Epira: An Automated Interview System for Case Investigation and Contact Tracing.
@@ -96,23 +95,25 @@
 - [[source-diffusion-tv-experiencing-diffusion-models-through-tangible-embodied-interaction]] — Summary of Diffusion TV: Experiencing Diffusion Models through Tangible, Embodied Interaction.
 - [[source-dialfork-evaluating-procedural-hallucination-conversational-agents]] — Summary of DialFork: Going Beyond Factuality to Evaluate Procedural Hallucination in Conversational Agents.
 - [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]] — Summary of Disciplined Anthropomorphism: How to Extend Cognitive Language to Artificial Intelligence.
+- [[source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control]] — Summary of DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control.
 - [[source-early-preview-generalist]] — Summary of Generalist AI's demonstration of end-to-end AI models training dexterous sensorimotor policies.
 - [[source-echo-a-locally-deployable-agentic-health-assistant-with-temporal-memory-safety-guardrails-and-speech-assessment]] — Summary of ECHO: A Locally-Deployable Agentic Health Assistant with Temporal Memory, Safety Guardrails, and Speech Assessment.
-- [[source-embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives]] — Summary of Embodied Lower-limb Exoskeleton Assistance: Survey, Challenges, and Perspectives.
 - [[source-emotional-attachment-robots-future]] — Summary of Kate Darling's excerpt on emotional lock-in, AIBO subscriptions, ELIZA history, and deceptive upgrade vacuums.
 - [[source-emotional-risks-of-ai-companions-demand-attention]] — Summary of Emotional risks of AI companions demand attention.
 - [[source-emotional-trust-scale-ceia]] — Summary of the validation study for the 4-factor Emotional Trust in Artificial Intelligence Scale (CEIA).
 - [[source-embarrassed-that-you-cant-remember-many-older-folks-are-ai-is-glad-to-help]] — Summary of Embarrassed that you can't remember? Many older folks are. AI is glad to help..
 - [[source-emergent-introspective-awareness]] — Summary of Anthropic paper on activation steering, injected thoughts, prefill detection, and activation control.
 - [[source-emo-h2a-driving-a-facial-robot-directly-from-llm-hidden-states-at-token-rate]] — Summary of Emo-H2A: Driving a Facial Robot Directly from LLM Hidden States at Token Rate.
-- [[source-entropy-centric-explainable-ai-for-remote-sensing-image-segmentation]] — Summary of Entropy-Centric Explainable AI for Remote Sensing Image Segmentation.
+- [[source-embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives]] — Summary of Embodied Lower-limb Exoskeleton Assistance: Survey, Challenges, and Perspectives.
 - [[source-ensuring-safe-physical-ai-in-urban-mobility-via-hazard-informed-synthesized-envelopes]] — Summary of Ensuring Safe Physical AI in Urban Mobility via Hazard-Informed Synthesized Envelopes.
+- [[source-entropy-centric-explainable-ai-for-remote-sensing-image-segmentation]] — Summary of Entropy-Centric Explainable AI for Remote Sensing Image Segmentation.
 - [[source-etame-decoupling-and-aligning-heterogeneous-memory-for-long-term-conversational-agents]] — Summary of ETAMem: Decoupling and Aligning Heterogeneous Memory for Long-Term Conversational Agents.
 - [[source-evaluating-conversational-explainability-in-healthcare]] — Summary of Evaluating Conversational Explainability in Healthcare: Comparing the Explainability Assistant and a Traditional XAI Dashboard.
 - [[source-evaluating-explainable-ai-methods-for-geoscientific-regression]] — Summary of Evaluating Explainable AI Methods for Geoscientific Regression: Insights from Applications and the Lorenz-63 System.
 - [[source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation]] — Summary of Evaluating Large Language Models on conversational African American English: Feature classification and next-turn generation.
 - [[source-evaluating-re-practices-for-explainability-synthesizing-insights-from-daimler-truck-into-an-explainable-re-framework-proposal]] — Summary of Evaluating RE Practices for Explainability: Synthesizing Insights from Daimler Truck into an Explainable RE Framework Proposal.
 - [[source-eventegohands-event-based-egocentric-3d-hand-mesh-reconstruction-with-real-dataset]] — Summary of EventEgoHands++: Event-based Egocentric 3D Hand Mesh Reconstruction with Real Dataset.
+- [[source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams]] — Summary of EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams.
 - [[source-explainable-ai-for-solar-pv-power-forecasting-from-model-selection-to-trustworthy-reproducible-deployment]] — Summary of Explainable AI for Solar PV Power Forecasting: From Model Selection to Trustworthy, Reproducible Deployment.
 - [[source-explainable-multimodal-ai-approach-to-reduce-unnecessary-breast-biopsies]] — Summary of Explainable Multimodal AI Approach to Reduce Unnecessary Breast Biopsies.
 - [[source-explainable-reinforcement-learning-for-assisting-air-traffic-controllers]] — Summary of Explainable Reinforcement Learning for assisting Air Traffic Controllers.
@@ -120,7 +121,6 @@
 - [[source-explaining-process-control-optimisation-recommendations-via-gradien tshap-and-implicit-differentiation]] — Summary of Explaining Process Control Optimisation Recommendations via GradientSHAP and Implicit Differentiation.
 - [[source-exploring-fear-in-human-robot-interaction-older-adults-social-robots]] — Summary of Exploring fear in human-robot interaction: a scoping review of older adults’ experiences with social robots.
 - [[source-extracting-system-prompt-of-llm-services-in-complex-agentic-settings-hierarchical-optimization-and-reliable-evaluation-metrics]] — Summary of Extracting System Prompt of LLM Services in Complex (Agentic) Settings: Hierarchical Optimization and Reliable Evaluation Metrics.
-- [[source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams]] — Summary of EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams.
 - [[source-few-shot-out-of-domain-intent-detection-with-covariance-corrected-mahalanobis-distance]] — Summary of Few-Shot Out of Domain Intent Detection with Covariance Corrected Mahalanobis Distance.
 - [[source-fixed-reference-pose-residuals-for-measuring-cross-dataset-cue-transfer-in-human-robot-interaction-anticipation]] — Summary of Fixed-Reference Pose Residuals for Measuring Cross-Dataset Cue Transfer in Human-Robot Interaction Anticipation.
 - [[source-fluid-flexible-evidence-grounded-situated-task-guidance]] — Summary of FLUID: Flexible, Evidence-Grounded Situated Task Guidance.
@@ -177,11 +177,11 @@
 - [[source-medpress-a-multi-turn-benchmark-for-patient-pressure-induced-medical-sycophancy-in-llms]] — Summary of MedPRESS: A Multi-turn Benchmark for Patient-Pressure-Induced Medical Sycophancy in LLMs.
 - [[source-mental-health-risks-of-ai-companion-chatbots]] — Summary of The risks of AI companion chatbots as mental health support.
 - [[source-mental-models-in-human-ai-interaction-methods-and-challenges-in-the-generative-and-agentic-ai-era-workshop]] — Summary of [MM/AI] Mental Models in Human-AI Interaction: Methods and Challenges in the Generative and Agentic AI Era (Workshop).
+- [[source-microsoft-trustworthy-ai]] — Summary of Microsoft's Trustworthy AI capabilities, covering Azure safety evaluations, groundedness correction, and confidential VMs.
 - [[source-mindeval2-clinically-grounded-patients-and-rubrics-for-evaluating-language-models-in-mental-health-support]] — Summary of MindEval2: Clinically Grounded Patients and Rubrics for Evaluating Language Models in Mental Health Support.
 - [[source-mind-the-accuracy-approval-gap-how-users-evaluate-sycophantic-ai-in-everyday-tasks]] — Summary of Mind the Accuracy-Approval Gap: How Users Evaluate Sycophantic AI in Everyday Tasks.
 - [[source-mind-the-context-continual-learning-of-socially-appropriate-robot-actions-via-environmental-social-disentanglement]] — Summary of Mind the Context: Continual Learning of Socially Appropriate Robot Actions via Environmental-Social Disentanglement.
 - [[source-mindset-energy-based-schema-evolution-for-long-conversational-agent-memory]] — Summary of MINDSET: Energy-based Schema Evolution for Long Conversational Agent Memory.
-- [[source-microsoft-trustworthy-ai]] — Summary of Microsoft's Trustworthy AI capabilities, covering Azure safety evaluations, groundedness correction, and confidential VMs.
 - [[source-moment-my-ai-became-conscious]] — Summary of Cisco's video on Project Sapphire persistent memory wrapper, memory wiping, and the Mirror Chat experiment.
 - [[source-moonwalk-mediating-operations-with-intent-evidence-action-alignment-across-junior-supervisor-review-workflows-in-animation-vfx-pre-production]] — Summary of MOONWALK: Mediating Operations with Intent-Evidence-Action Alignment Across Junior-Supervisor Review Workflows in Animation/VFX Pre-Production.
 - [[source-muvap-turn-taking-prediction]] — Summary of MuVAP: Multimodal Multiparty Voice Activity Projection for Turn-taking Prediction in the Wild.
@@ -204,6 +204,7 @@
 - [[source-persuarl-reinforcement-learning-driven-multi-expert-selection-for-persuasive-dialogue-generation-in-insurance]] — Summary of PersuaRL: Reinforcement Learning-Driven Multi-Expert Selection for Persuasive Dialogue Generation in Insurance.
 - [[source-physics-informed-diffusion-biomechanically-plausible-3d-sign-language-generation]] — Summary of Physics-Informed Diffusion for Biomechanically Plausible 3D Sign Language Generation.
 - [[source-physiological-sensing-situational-awareness]] — Summary of review examining physiological sensing (EEG, ECG, eye-tracking) for situational awareness estimation in human-autonomy teaming.
+- [[source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis]] — Summary of Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis.
 - [[source-plus-tips-on-getting-started-with-ai-safely]] — Summary of Plus tips on getting started with AI safely.
 - [[source-poli-bias-understanding-and-measuring-large-language-model-biases-in-international-political-conflicts]] — Summary of Poli-Bias: Understanding and Measuring Large Language Model Biases in International Political Conflicts.
 - [[source-persistent-retrieval-for-conversational-agents-a-study-of-retrieval-efficiency]] — Summary of Persistent Retrieval for Conversational Agents: A Study of Retrieval Efficiency.
@@ -300,7 +301,6 @@
 - [[source-wise-machines-metacognition]] — Summary of the wise machines paper detailing the smartness vs. wisdom framework, input-seeking, and outcome-monitoring.
 - [[source-xalign-a-human-centric-visual-analytics-approach-to-understanding-ai-explanations]] — Summary of XALIGN: A Human-centric Visual Analytics Approach to Understanding AI Explanations.
 - [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]] — Summary of Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring.
-- [[source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control]] — Summary of DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control.
 
 ## Core theoretical frameworks
 

@@ -263,8 +263,10 @@
 - raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md
 - raw_dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control.md
 - raw_hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md
+- raw_plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md
+- raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-05
 
 ---
 
@@ -275,6 +277,14 @@
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
 
 Research into the psychological impacts of forming relationships with AI companions reveals a focus on the user experience of vulnerability and its effect on well-being (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). These interactions can influence emotional states and contribute to or detract from an individual's mental health (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). The dynamics of these relationships, including how AI characteristics foster or mitigate feelings of vulnerability, are key areas of investigation (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).
+
+### Generative AI Chatbot Compliance and Data Governance
+
+A critical aspect of human-AI interaction, particularly concerning generative AI chatbots and their access to web content, revolves around website owners' consent. The `robots.txt` protocol is a primary mechanism for managing this consent. A study auditing six major chatbot services revealed inconsistencies in their adherence to `robots.txt` directives (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). While most services initially respected consent signals, withdrawing consent proved difficult, with previously indexed content often continuing to be retrieved even after restrictions were implemented (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). This issue stems from architectural discrepancies, where the AI agents responsible for reading `robots.txt` are often separate from those that fetch content for user prompts (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). This asymmetry raises significant fairness and governance concerns, placing a substantial burden on content creators to control data usage once it has been accessed by AI systems (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). The research also introduced a reusable honeypot methodology for auditing AI systems' compliance during inference time, providing a valuable tool for accountability and future research in this area (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md).
+
+### Conversational AI for Enhanced Nutrition Analysis
+
+Conversational AI is emerging as a powerful tool for improving the accuracy and depth of data collection in various domains, including nutrition and health. The **Plato** chatbot exemplifies this by enhancing real-world meal logging and nutrition analysis (source: raw_plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md). Unlike purely image-based logging systems, Plato employs conversational follow-up questions to gather crucial nutritional information that is not visually apparent in food images (source: raw_plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md). This multimodal approach significantly improves item recognition, nutrient estimation, and the accuracy of mapping logged meals to comprehensive food databases (source: raw_plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md). The system's output includes item names, quantities, energy content, macronutrients, and confidence scores, enabling scalable and low-burden dietary tracking, which is essential for advancing fields like nutritional epidemiology (source: raw_plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md).
 
 ### HypOC for Ranking and Classification
 
@@ -599,3 +609,5 @@ The effectiveness of autonomous multi-agent debate systems, which leverage colle
 *   [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]]
 *   [[source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control]]
 *   [[source-hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification]]
+*   [[source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis]]
+*   [[source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt]]

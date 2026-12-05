@@ -148,6 +148,13 @@
       "summary": ""
     },
     {
+      "id": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt",
+      "name": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-a-new-human-likeness-and-comfort-index-for-robot-movements-along-prescribed-paths",
       "name": "Source Summary: A New Human-Likeness and Comfort Index for Robot Movements Along Prescribed Paths",
       "val": 1.5,
@@ -1938,6 +1945,13 @@
       "val": 1.5,
       "group": 2,
       "summary": "Integrative review of physiological sensing (EEG, ECG, eye-tracking) for estimating situational awareness in visual search and human-autonomy teaming, highlighting deep unsupervised representation learning."
+    },
+    {
+      "id": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis",
+      "name": "Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
     },
     {
       "id": "source-plus-tips-on-getting-started-with-ai-safely",
@@ -4211,6 +4225,10 @@
       "target": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships"
     },
     {
+      "source": "chatbots",
+      "target": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4857,6 +4875,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt"
     },
     {
       "source": "human-robot-interaction",
@@ -5663,6 +5689,14 @@
       "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
     },
     {
+      "source": "measurement-tools",
+      "target": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt"
+    },
+    {
       "source": "medical-ai",
       "target": "source-healthcare-human-ai-interaction"
     },
@@ -5869,6 +5903,10 @@
     {
       "source": "medical-ai",
       "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
+    },
+    {
+      "source": "medical-ai",
+      "target": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis"
     },
     {
       "source": "mental-health",
@@ -6813,6 +6851,18 @@
     {
       "source": "source-a-digital-twin-to-improve-cyber-social-impact",
       "target": "measurement-tools"
+    },
+    {
+      "source": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt",
+      "target": "trust"
+    },
+    {
+      "source": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt",
+      "target": "qualitative-methods"
     },
     {
       "source": "source-a-new-human-likeness-and-comfort-index-for-robot-movements-along-prescribed-paths",

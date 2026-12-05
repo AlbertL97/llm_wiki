@@ -4989,3 +4989,30 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-05 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md
+- raw/raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md
+- wiki/chatbots.md
+- wiki/human-ai-interaction.md
+- wiki/measurement-tools.md
+- wiki/medical-ai.md
+- wiki/source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md
+- wiki/trust.md
+- wiki/qualitative-methods.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis" and created summary page wiki/source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md.
+- Ingested "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt" and created summary page wiki/source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.
