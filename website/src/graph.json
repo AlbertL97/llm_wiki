@@ -904,6 +904,13 @@
       "summary": ""
     },
     {
+      "id": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot",
+      "name": "Detecting Student Misalignment through the Analysis of Interactions with an Educational Chatbot",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-development-of-anthropomorphic-arm-for-collaborative-and-home-service-robot-charmie",
       "name": "Development of Anthropomorphic Arm for collaborative and Home Service Robot CHARMIE",
       "val": 1.5,
@@ -4229,6 +4236,10 @@
       "target": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis"
     },
     {
+      "source": "chatbots",
+      "target": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4527,6 +4538,10 @@
     {
       "source": "explainability",
       "target": "source-hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification"
+    },
+    {
+      "source": "explainability",
+      "target": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot"
     },
     {
       "source": "human-ai-interaction",
@@ -4883,6 +4898,10 @@
     {
       "source": "human-ai-interaction",
       "target": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot"
     },
     {
       "source": "human-robot-interaction",

@@ -5016,3 +5016,24 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-06 — Cloud Automation Ingestion Ingested 1 Source(s)
+
+**Source(s)**:  
+- raw/raw_detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md
+- wiki/chatbots.md
+- wiki/human-ai-interaction.md
+- wiki/explainability.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Detecting Student Misalignment through the Analysis of Interactions with an Educational Chatbot" and created summary page wiki/source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

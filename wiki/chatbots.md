@@ -160,14 +160,19 @@
 - raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md
 - raw_plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md
 - raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md
+- raw_detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md
 
-**Last updated**: 2026-12-05
+**Last updated**: 2026-12-06
 
 ---
 
 ## Main content
 
 **Chatbots** (or conversational agents) are software applications engineered to simulate human-like conversations using natural language processing (NLP), speech synthesis, and Large Language Models (LLMs) (sources: From robots to chatbots_ unveiling the dynamics of human-AI interaction.md; Message Humanness as a Predictor of AI’s Perception as Human_ Secondary Data Analysis of the HeartBot Study.md). As these systems transition from simple, rule-based information retrieval engines into advanced, generative dialogue systems, they are increasingly integrated into customer service, education, mental health support, and clinical care. The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dynamics of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Research into AI companions specifically examines the emotional vulnerability users may experience and its impact on their overall well-being (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).
+
+### Educational Chatbots and Detecting Student Misalignment
+
+In educational settings, the increasing use of chatbots for learning necessitates methods for educators to monitor student engagement and understanding. A novel approach utilizes Knowledge Graphs (KGs) to detect when student inquiries diverge from the intended learning topic (source: raw_detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md). This KG-based system models learning materials and their associated Knowledge Components (KCs), identifying misalignment by comparing the KCs of student queries with those expected by the current activity (source: raw_detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md). This method offers comparable accuracy to LLM-based text analysis but with significantly lower computational costs and the advantage of providing explainable insights into the nature and source of misalignment (source: raw_detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md). Such capabilities empower educators with better oversight in AI-augmented classrooms, enabling targeted interventions and maintaining teacher agency (source: raw_detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md).
 
 ### Governance and `robots.txt` Compliance
 
@@ -822,3 +827,4 @@ This study explores how the interaction styles of conversational AI, specificall
 - [[source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships]]
 - [[source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis]]
 - [[source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots]]
+- [[source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot]]
