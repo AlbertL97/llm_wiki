@@ -5037,3 +5037,34 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-07 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md
+- raw/raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md
+- wiki/qualitative-methods.md
+- wiki/chatbots.md
+- wiki/mental-health.md
+- wiki/trust.md
+- wiki/human-ai-interaction.md
+- wiki/medical-ai.md
+- wiki/ai-companions.md
+- wiki/source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md
+- wiki/explainability.md
+- wiki/human-robot-interaction.md
+- wiki/measurement-tools.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Beyond the Helpline Number: How College Students Envision Safer Use of General-Purpose AI Chatbots in Mental Health Contexts" and created summary page wiki/source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md.
+- Ingested "PhysioBind: Multimodal Alignment and Generation of 3D Keypoints Sequence, IMU, EMG, and Text with Explainable AI Support" and created summary page wiki/source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

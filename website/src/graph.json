@@ -624,6 +624,13 @@
       "summary": ""
     },
     {
+      "id": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts",
+      "name": "Beyond the Helpline Number: How College Students Envision Safer Use of General-Purpose AI Chatbots in Mental Health Contexts",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-beyond-usability-withdrawal-design",
       "name": "Source Summary: Beyond Usability: Withdrawal Design in Social Robotics",
       "val": 1.5,
@@ -1942,6 +1949,13 @@
     {
       "id": "source-physics-informed-diffusion-biomechanically-plausible-3d-sign-language-generation",
       "name": "Physics-Informed Diffusion for Biomechanically Plausible 3D Sign Language Generation",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support",
+      "name": "PhysioBind: Multimodal Alignment and Generation of 3D Keypoints Sequence, IMU, EMG, and Text with Explainable AI Support",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3284,6 +3298,14 @@
       "target": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships"
     },
     {
+      "source": "ai-companions",
+      "target": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts"
+    },
+    {
+      "source": "ai-companions",
+      "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -4240,6 +4262,10 @@
       "target": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot"
     },
     {
+      "source": "chatbots",
+      "target": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4542,6 +4568,10 @@
     {
       "source": "explainability",
       "target": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot"
+    },
+    {
+      "source": "explainability",
+      "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
     },
     {
       "source": "human-ai-interaction",
@@ -4902,6 +4932,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
     },
     {
       "source": "human-robot-interaction",
@@ -5282,6 +5320,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
     },
     {
       "source": "introspective-awareness",
@@ -5716,6 +5758,10 @@
       "target": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt"
     },
     {
+      "source": "measurement-tools",
+      "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
+    },
+    {
       "source": "medical-ai",
       "target": "source-healthcare-human-ai-interaction"
     },
@@ -5926,6 +5972,14 @@
     {
       "source": "medical-ai",
       "target": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis"
+    },
+    {
+      "source": "medical-ai",
+      "target": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts"
+    },
+    {
+      "source": "medical-ai",
+      "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
     },
     {
       "source": "mental-health",
@@ -6222,6 +6276,10 @@
     {
       "source": "mental-health",
       "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
+    },
+    {
+      "source": "mental-health",
+      "target": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts"
     },
     {
       "source": "metacognitive-agent-architectures",
@@ -6788,6 +6846,10 @@
       "target": "source-worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement"
     },
     {
+      "source": "qualitative-methods",
+      "target": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts"
+    },
+    {
       "source": "social-media-and-online-communities",
       "target": "source-the-front-page-of-the-agent-internet"
     },
@@ -7345,6 +7407,10 @@
     },
     {
       "source": "source-beyond-the-editing-canvas-evidence-divergence-in-ooxml-to-llm-ingestion",
+      "target": "trust"
+    },
+    {
+      "source": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts",
       "target": "trust"
     },
     {

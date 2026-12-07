@@ -161,8 +161,9 @@
 - raw_plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis.md
 - raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md
 - raw_detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md
+- raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md
 
-**Last updated**: 2026-12-06
+**Last updated**: 2026-12-07
 
 ---
 
@@ -671,6 +672,12 @@ These findings have real-world implications for developers designing AI services
 **One Style Fits All? Cultural Values Embedded in Conversational AI via a People-Pleasing Lens**
 This study explores how the interaction styles of conversational AI, specifically supportive versus challenging approaches, impact user experience and continuance intention across different cultures. It also investigates whether an individual's people-pleasing tendency (PPT) influences these effects. Researchers found that supportive AI interactions consistently resulted in higher levels of user trust, satisfaction, and a greater likelihood of continued use. While PPT did not moderate the overall impact of interaction style, cultural variations were observed in how participants perceived threat, with higher PPT correlating with greater perceived threat among Taiwanese users but not Korean users (source: raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md). The study emphasizes the importance of culturally sensitive design in conversational AI, as generalized interaction styles can activate distinct cultural social scripts (source: raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md). Supportive chatbot interactions led to higher continuance intention, satisfaction, and trust (source: raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md). People-pleasing tendency did not moderate the effects of interaction style on user experience (source: raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md). Higher PPT was associated with greater baseline threat perception in Taiwanese participants but not Korean participants (source: raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md). General-purpose LLM styles can differentially activate culturally situated social scripts, necessitating culturally inclusive AI design (source: raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md).
 
+### Beyond the Helpline Number: Safer Use of AI Chatbots in Mental Health Contexts
+
+College students are increasingly using general-purpose AI chatbots for mental health support, often without awareness that these tools are also integrated into academic settings. This dual use creates a potential disconnect and risks when students turn to chatbots for personal mental health needs outside of university-provided guidance. Research employing qualitative methods, including participatory workshops and interviews with 23 college students, explored student perspectives on the safe use of AI chatbots in mental health contexts (source: raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md).
+
+Students identified that harm from AI chatbots in mental health extends beyond factual accuracy, encompassing how responses are ordered, emphasized, and framed (source: raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md). A key expectation is that AI systems encountering users in crisis should actively facilitate connection to human support. This "supporting connection" approach, rather than mere referral, requires chatbots to maintain engagement, provide actionable instructions, ensure recommended support is reachable, and calibrate urgency appropriately (source: raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md). The study contributes student-derived recommendations for safer design and implementation of AI chatbots in mental health, highlighting the importance of understanding "interactional harm" and reframing AI's role in crisis intervention (source: raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md).
+
 ## Related pages
 
 - [[chatbots]]
@@ -828,3 +835,4 @@ This study explores how the interaction styles of conversational AI, specificall
 - [[source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis]]
 - [[source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots]]
 - [[source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot]]
+- [[source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts]]

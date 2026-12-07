@@ -89,8 +89,9 @@
 - raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
 - raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
 - raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md
+- raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md
 
-**Last updated**: 2026-12-03
+**Last updated**: 2026-12-07
 
 ---
 
@@ -302,6 +303,9 @@ The current discourse surrounding artificial intelligence often falls into a deb
 
 **Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring in HRI**: A novel hierarchical Bayesian functional modeling framework has been developed for classifying multivariate functional data, specifically targeting Human-Robot Interaction (HRI) experiments for identifying Autism Spectrum Disorder (ASD). This model effectively addresses temporal dependencies and limited sample sizes by representing facial expression trajectories (AU intensities) through a low-dimensional latent structure (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). This structure disentangles population-level patterns from individual subject traits and accounts for specific dependencies between facial action units (AUs) and emotions (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). Using a Variational Bayes algorithm for parameter estimation and an embedded logistic regression layer, the framework provides interpretable subject-level ASD probability estimates for classification and risk stratification (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md). Simulation studies and an HRI dataset application demonstrate its superior performance, robustness, and ability to capture subtle facial expression variations linked to ASD (source: raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md).
 
+**PhysioBind: Multimodal Alignment and Generation of Human Physiological and Motion Data**
+The PhysioBind system offers a novel approach to integrating diverse human data streams for enhanced AI understanding. It successfully aligns and generates data from 3D keypoints sequences, Electromyography (EMG), Inertial Measurement Unit (IMU), and text into a shared embedding space (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md). This multimodal fusion allows for cross-modal analysis and generation of human physiological and motion data. Crucially, PhysioBind incorporates Explainable AI (XAI) support, providing interpretable insights into human movement patterns and states (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md). The system employs advanced techniques, including unpaired cross-modal training, to overcome data scarcity challenges. Its strong performance in downstream tasks, matching or surpassing existing benchmarks, signifies its potential for applications requiring deep human-motion understanding in HRI contexts (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md).
+
 ## Related pages
 
 - [[human-robot-interaction]]
@@ -405,3 +409,4 @@ The current discourse surrounding artificial intelligence often falls into a deb
 - [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]]
 - [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]]
 - [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]]
+- [[source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support]]
