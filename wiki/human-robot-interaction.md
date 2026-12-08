@@ -90,8 +90,9 @@
 - raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
 - raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md
 - raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md
+- raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md
 
-**Last updated**: 2026-12-07
+**Last updated**: 2026-12-08
 
 ---
 
@@ -164,6 +165,8 @@ The MWM and MMEA are designed to simulate the continuous evolution of mental sta
 
 **Securing Agentic Systems with Accountable Partial Understanding (APU)**
 As AI systems become more agentic and perform actions with security implications, a critical challenge arises from the "epistemic attack surface"—the gap between complex AI behavior and human comprehension (source: raw_accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems.md). Attackers exploit this opacity, especially when AI systems read, write, explain, and authorize security-relevant actions, increasing opacity and delegating authority (source: raw_accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems.md). To address this, "Accountable Partial Understanding" (APU) is proposed as a framework to ensure security despite incomplete human understanding (source: raw_accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems.md). APU is characterized by six conditions: Bounded Scope, Inspectable Evidence, Assigned Responsibility, Visible Residual Unknowns, Actionability, and Temporal Maintenance (source: raw_accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems.md). These conditions lead to design principles such as bounded delegation, decoupled evidence, assumption tracking, role-specific accountability views, and intervention-preserving design (source: raw_accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems.md). APU is distinct from concepts like XAI and HITL, focusing specifically on managing accountability in the face of inherent partial understanding in agentic systems (source: raw_accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems.md). Applications are seen in AI coding agents, autonomous cyber-defense, and AI-mediated medical systems (source: raw_accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems.md).
+
+**Attention Misalignment in Multi-Turn Human-AI Interaction**: A significant challenge in current Human-AI interaction, including HRI, is attention misalignment, where AI assistants often present information irrelevant to the user's immediate focus. This forces users to expend effort filtering for pertinent details, creating friction and hindering collaboration (source: raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md). Research has formulated the "User Attention Prediction" task and developed a large-scale benchmark dataset to study this issue (source: raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md). Experiments show that while proactively presenting the predicted user focus at the beginning of a response can improve task completion and reduce dialogue turns, current LLMs perform poorly on predicting this focus, highlighting an unsolved problem for building aligned interactive AI systems (source: raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md).
 
 ### 1. HRI in Emergency and Disaster Response
 Emergency response (ER) and disaster recovery settings represent high-stress environments that stress-test human-robot cooperation:
@@ -410,3 +413,4 @@ The PhysioBind system offers a novel approach to integrating diverse human data 
 - [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]]
 - [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]]
 - [[source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support]]
+- [[source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction]]

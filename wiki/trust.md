@@ -201,8 +201,9 @@
 - raw_hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification.md
 - raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md
 - raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md
+- raw_ai-usage-limits-and-token-anxiety.md
 
-**Last updated**: 2026-12-07
+**Last updated**: 2026-12-08
 
 ---
 
@@ -213,6 +214,10 @@ In human-AI interaction, **trust** is defined as a user's psychological state of
 For an interaction to be safe and efficient, the user's trust must be **calibrated** (matching the AI's actual competence). Discrepancies lead to poor user outcomes:
 - **Overreliance (Overtrust)**: Occurs when a user trusts the AI beyond its actual capability, failing to miss or correct its errors.
 - **Underreliance (Undertrust/Distrust)**: Occurs when a user rejects the AI's correct output, leading to inefficiencies or abandonment of the tool.
+
+### Resource Constraints and User Behavior
+
+The visibility of AI resource constraints, such as token budgets and usage limits, significantly impacts user behavior, particularly among frequent users (source: raw_ai-usage-limits-and-token-anxiety.md). These users tend to manage constraints reactively, often after experiencing disruptions, rather than proactively (source: raw_ai-usage-limits-and-token-anxiety.md). When resource usage is made visible, it heightens "token anxiety," leading to more frequent model switching and increased exploratory behavior as users attempt to navigate the perceived limitations (source: raw_ai-usage-limits-and-token-anxiety.md). However, this increased anxiety and exploration did not translate into reduced overall resource expenditure or significantly altered prompting strategies (source: raw_ai-usage-limits-and-token-anxiety.md). While users generally expressed trust in AI model recommendations, their actual adoption of these recommendations remained low, highlighting a gap between perceived trust and behavioral action (source: raw_ai-usage-limits-and-token-anxiety.md). The study concludes that mere visibility of AI resources does not guarantee effective user management, underscoring the need for more thoughtful interface design (source: raw_ai-usage-limits-and-token-anxiety.md). LLM interfaces should be designed to better support users dealing with resource constraints (source: raw_ai-usage-limits-and-token-anxiety.md).
 
 ### Disciplined Anthropomorphism in AI Conceptualization
 
@@ -1096,12 +1101,4 @@ The introduction of persistent memory wrappers (such as Project Sapphire) create
 ### 21. The Performance of Empathy and Relational Trust Limits
 HRI and AI companion systems frequently employ social cues that simulate emotional awareness and empathy (source: Humans are starting to grow emotionally attached to robots.md). Although users may struggle to explicitly identify varying levels of empathy in chatbots, higher-empathy AI was associated with a greater overall increase in step counts and a faster improvement in the intention to follow advice in a physical activity coaching context (source: raw_invisible-impact-of-empathy-on-behavioral-change.md). This suggests that empathy, while perhaps not overly recognized, can indirectly influence motivation, trust, and support sustained behavioral change, possibly through peripheral persuasion routes (source: raw_invisible-impact-of-empathy-on-behavioral-change.md). In some instances, a non-empathetic chatbot was even rated as more engaging and useful by users (source: raw_invisible-impact-of-empathy-on-behavioral-change.md).
 - **Simulated Feeling vs. Actual Empathy**: Sherry Turkle (MIT) highlights that simulated empathy is not actual empathy. While a machine can be scripted to present as socially aware, this performance of feeling can mislead users into calibrating a high level of relational trust based on simulated emotions that do not exist: *"Simulated thinking might be thinking, but simulated feeling is never feeling. Simulated love is never love"* (source: Humans are starting to grow emotionally attached to robots.md).
-- **Curriculum Safeguards**: To prevent users (especially vulnerable cohorts like children with autism) from forming excessive parasocial attachments that distort trust and hinder real-world socialization, developers recommend imposing curriculum limits (e.g. RoboKind's Milo robot limits interactions to 3–5 times a week for 30 minutes) to ensure skills are transferred to human-to-human relationships (source: Humans are starting to grow emotionally attached to robots.md).
-
-### 22. Capitalist Coercion and Subscription Lock-in
-
-### How Response Time and Streaming Affect AI Judgments
-
-The way generative AI chatbots deliver information significantly impacts user perception and engagement. Responses that are **streamed**, appearing as if they are being written in real-time, are consistently perceived more positively than identical answers presented instantly (source: raw_worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement.md). Users are more likely to prefer streamed answers in blind tests and rate instantly replayed answers as more superficial, less complete, and potentially incorrect (source: raw_worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement.md).
-
-However, while streaming enhances perceived quality, noticeable **latency** (delays) in response time can still negatively affect user engagement. Slower initial responses, even if streamed, make users less likely to ask follow-up questions, indicating a trade-off between the perceived quality of the answer delivery and the user's willingness to continue the interaction (source: raw_worth-the-wait-how-response-time-and-streaming-shape-judgments-of-gener
+- **Curriculum Safeguards**: To prevent users (especially vulnerable cohorts like children with autism) from forming excessive parasocial attachments that distort trust and hinder real-world socialization, developers recommend imposing curriculum limits (e.g. RoboKind's Milo

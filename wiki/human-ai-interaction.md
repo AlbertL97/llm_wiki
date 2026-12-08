@@ -268,8 +268,10 @@
 - raw_detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot.md
 - raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md
 - raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md
+- raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md
+- raw_ai-usage-limits-and-token-anxiety.md
 
-**Last updated**: 2026-12-07
+**Last updated**: 2026-12-08
 
 ---
 
@@ -280,6 +282,12 @@
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
 
 Research into the psychological impacts of forming relationships with AI companions reveals a focus on the user experience of vulnerability and its effect on well-being (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). These interactions can influence emotional states and contribute to or detract from an individual's mental health (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). The dynamics of these relationships, including how AI characteristics foster or mitigate feelings of vulnerability, are key areas of investigation (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).
+
+Resource constraints, such as token budgets and usage limits, can significantly influence how users interact with AI systems. Frequent AI users tend to manage these constraints reactively rather than proactively (source: raw_ai-usage-limits-and-token-anxiety.md). Increased visibility of AI resource usage, like token tracking, can lead to heightened "token anxiety," more frequent model switching, and increased exploratory behavior. However, this visibility does not necessarily lead to reduced resource expenditure or altered prompting strategies (source: raw_ai-usage-limits-and-token-anxiety.md). While users generally trust AI recommendations, they infrequently adopt them, highlighting a gap between trust and action (source: raw_ai-usage-limits-and-token-anxiety.md). These findings suggest that LLM interfaces require careful design to support users navigating resource constraints effectively (source: raw_ai-usage-limits-and-token-anxiety.md).
+
+### Attention Misalignment in Multi-Turn Human-AI Interaction
+
+A critical challenge in multi-turn human-AI dialogues is **attention misalignment**, where AI assistants often present information that is not immediately relevant to the user's current focus (source: raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md). This forces users to expend cognitive effort filtering out extraneous details, creating friction and hindering effective collaboration (source: raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md). Research has introduced the "User Attention Prediction" task and a large-scale benchmark dataset to study this phenomenon (source: raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md). While proactive presentation of predicted user focus can reduce dialogue turns and improve task completion, current state-of-the-art LLMs exhibit poor performance in predicting this focus, and traditional methods offer only marginal improvements (source: raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md). Anticipating what truly matters to users in real-time remains an unsolved challenge for creating aligned interactive AI systems (source: raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md).
 
 ### AI Chatbots in Mental Health Contexts: Student Perspectives on Safe Use
 
@@ -629,3 +637,5 @@ The PhysioBind system offers a novel approach to human-AI interaction by enablin
 *   [[source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot]]
 *   [[source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts]]
 *   [[source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support]]
+*   [[source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction]]
+*   [[source-ai-usage-limits-and-token-anxiety]]

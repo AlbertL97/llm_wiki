@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-07
+**Last updated**: 2026-12-08
 
 ## Orientation
 
@@ -304,6 +304,8 @@
 - [[source-wise-machines-metacognition]] — Summary of the wise machines paper detailing the smartness vs. wisdom framework, input-seeking, and outcome-monitoring.
 - [[source-xalign-a-human-centric-visual-analytics-approach-to-understanding-ai-explanations]] — Summary of XALIGN: A Human-centric Visual Analytics Approach to Understanding AI Explanations.
 - [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]] — Summary of Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring.
+- [[source-ai-usage-limits-and-token-anxiety]] — Summary of AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations.
+- [[source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction]] — Summary of What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction.
 
 ## Core theoretical frameworks
 

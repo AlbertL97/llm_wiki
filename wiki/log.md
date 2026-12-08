@@ -5068,3 +5068,30 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-08 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md
+- raw/raw_ai-usage-limits-and-token-anxiety.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md
+- wiki/human-ai-interaction.md
+- wiki/chatbots.md
+- wiki/human-robot-interaction.md
+- wiki/measurement-tools.md
+- wiki/source-ai-usage-limits-and-token-anxiety.md
+- wiki/trust.md
+- wiki/explainability.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction" and created summary page wiki/source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md.
+- Ingested "AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations" and created summary page wiki/source-ai-usage-limits-and-token-anxiety.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

@@ -386,6 +386,13 @@
       "summary": ""
     },
     {
+      "id": "source-ai-usage-limits-and-token-anxiety",
+      "name": "AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-ai-usage-patterns-shaped-by-perceived-gains-in-human-agency",
       "name": "AI usage patterns are shaped by perceived gains in human agency",
       "val": 1.5,
@@ -2752,6 +2759,13 @@
       "summary": ""
     },
     {
+      "id": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction",
+      "name": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction",
       "name": "When a feature becomes a bug: evolutionary mismatch in human–robot interaction",
       "val": 1.5,
@@ -4259,11 +4273,23 @@
     },
     {
       "source": "chatbots",
+      "target": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt"
+    },
+    {
+      "source": "chatbots",
       "target": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot"
     },
     {
       "source": "chatbots",
       "target": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-ai-usage-limits-and-token-anxiety"
     },
     {
       "source": "explainability",
@@ -4572,6 +4598,10 @@
     {
       "source": "explainability",
       "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
+    },
+    {
+      "source": "explainability",
+      "target": "source-ai-usage-limits-and-token-anxiety"
     },
     {
       "source": "human-ai-interaction",
@@ -4940,6 +4970,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-ai-usage-limits-and-token-anxiety"
     },
     {
       "source": "human-robot-interaction",
@@ -5324,6 +5362,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction"
     },
     {
       "source": "introspective-awareness",
@@ -5760,6 +5802,10 @@
     {
       "source": "measurement-tools",
       "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction"
     },
     {
       "source": "medical-ai",
@@ -6935,10 +6981,6 @@
     },
     {
       "source": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt",
-      "target": "chatbots"
-    },
-    {
-      "source": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt",
       "target": "trust"
     },
     {
@@ -7187,6 +7229,10 @@
     },
     {
       "source": "source-ai-sycophancy-and-decisions",
+      "target": "trust"
+    },
+    {
+      "source": "source-ai-usage-limits-and-token-anxiety",
       "target": "trust"
     },
     {
@@ -9400,6 +9446,10 @@
     {
       "source": "source-what-is-missing-from-a-relationship-with-an-ai-chatbot",
       "target": "anthropomorphism"
+    },
+    {
+      "source": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction",
+      "target": "explainability"
     },
     {
       "source": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction",
