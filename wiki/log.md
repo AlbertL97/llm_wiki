@@ -5095,3 +5095,29 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-10 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms.md
+- raw/raw_evaluating-multilingual-sycophancy-in-frontier-large-language-models.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms.md
+- wiki/chatbots.md
+- wiki/human-ai-interaction.md
+- wiki/explainability.md
+- wiki/persuasion-and-influence.md
+- wiki/measurement-tools.md
+- wiki/source-evaluating-multilingual-sycophancy-in-frontier-large-language-models.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs" and created summary page wiki/source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms.md.
+- Ingested "Evaluating Multilingual Sycophancy in Frontier Large Language Models" and created summary page wiki/source-evaluating-multilingual-sycophancy-in-frontier-large-language-models.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

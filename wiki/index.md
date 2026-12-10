@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-08
+**Last updated**: 2026-12-10
 
 ## Orientation
 
@@ -113,6 +113,7 @@
 - [[source-evaluating-conversational-explainability-in-healthcare]] — Summary of Evaluating Conversational Explainability in Healthcare: Comparing the Explainability Assistant and a Traditional XAI Dashboard.
 - [[source-evaluating-explainable-ai-methods-for-geoscientific-regression]] — Summary of Evaluating Explainable AI Methods for Geoscientific Regression: Insights from Applications and the Lorenz-63 System.
 - [[source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation]] — Summary of Evaluating Large Language Models on conversational African American English: Feature classification and next-turn generation.
+- [[source-evaluating-multilingual-sycophancy-in-frontier-large-language-models]] — Summary of Evaluating Multilingual Sycophancy in Frontier Large Language Models.
 - [[source-evaluating-re-practices-for-explainability-synthesizing-insights-from-daimler-truck-into-an-explainable-re-framework-proposal]] — Summary of Evaluating RE Practices for Explainability: Synthesizing Insights from Daimler Truck into an Explainable RE Framework Proposal.
 - [[source-eventegohands-event-based-egocentric-3d-hand-mesh-reconstruction-with-real-dataset]] — Summary of EventEgoHands++: Event-based Egocentric 3D Hand Mesh Reconstruction with Real Dataset.
 - [[source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams]] — Summary of EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams.

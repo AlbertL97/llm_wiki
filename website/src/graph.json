@@ -1142,6 +1142,13 @@
       "summary": ""
     },
     {
+      "id": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models",
+      "name": "Evaluating Multilingual Sycophancy in Frontier Large Language Models",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-evaluating-re-practices-for-explainability-synthesizing-insights-from-daimler-truck-into-an-explainable-re-framework-proposal",
       "name": "Evaluating RE Practices for Explainability: Synthesizing Insights from Daimler Truck into an Explainable RE Framework Proposal",
       "val": 1.5,
@@ -1613,6 +1620,13 @@
     {
       "id": "source-just-between-us-exploring-a-wearable-mediated-channel-for-discreet-human-agent-interaction-in-a-shared-game-setting",
       "name": "Just Between Us? Exploring a Wearable-Mediated Channel for Discreet Human-Agent Interaction in a Shared Game Setting",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms",
+      "name": "Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3669,7 +3683,7 @@
     },
     {
       "source": "chatbots",
-      "target": "medical-ai"
+      "target": "persuasion-and-influence"
     },
     {
       "source": "chatbots",
@@ -3677,619 +3691,11 @@
     },
     {
       "source": "chatbots",
-      "target": "trust"
-    },
-    {
-      "source": "chatbots",
-      "target": "mental-health"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-health-advisory-mental-health"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-robots-avatars-chatbots-dynamics"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-heartbot-message-humanness"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-trust-psychology-reliance"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-claude-sentience"
-    },
-    {
-      "source": "chatbots",
-      "target": "qualitative-methods"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-qualitati"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-microsoft-trustworthy-ai"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-healthy-gamer-ai-brain"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-healthy-gamer-replace-therapist"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-honest-ai-interview"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-maya-conscious-interview"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-hinton-consciousness"
-    },
-    {
-      "source": "chatbots",
-      "target": "mind-perception"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ami-documentary"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-muvap-turn-taking-prediction"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-co-creativity-table-adventure-ai"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-correct-yourself-keep-my-trust-how-self-correction-and-social-connection-shape-credibility-in-social-chatbots"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-a-taxonomy-of-mental-health-and-technology-needs-for-alzheimers-and-dementia-caregivers"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ai-experts-warning-dangerous-llm-problem"
-    },
-    {
-      "source": "chatbots",
-      "target": "explainability"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-they-looked-inside-claudes-ai-s-mind-it-got-weird"
-    },
-    {
-      "source": "chatbots",
-      "target": "persuasion-and-influence"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-a-psychotechnology-in-the-making-why-conversational-ai-reorganizes-thinking-regardless-of-agi"
-    },
-    {
-      "source": "chatbots",
       "target": "measurement-tools"
     },
     {
       "source": "chatbots",
-      "target": "source-apparent-psychological-profiles-of-large-language-models-are-largely-a-measurement-artifact"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-behavioral-signatures-large-language-models"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-trajectory-safety-observatory-vulnerable-user"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-layered-security-framework-against-prompt-injection-in-rag-based-chatbots"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-llm-mediated-human-ai-interaction-in-search-and-rescue-impact-of-expertise-on-attentional-allocation"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-hallucinations-in-organization-backed-ai-advisors-skepticism-verification-reliance"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ai-chatbots-and-digital-companions-reshaping-emotional-connection"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-auditing-framing-sensitive-behavioral-instability-in-llms-for-mental-health-interactions"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ai-healthcare-chatbots-as-information-infrastructure-a-large-scale-study-of-user-reported-breakdowns"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ai-usage-patterns-shaped-by-perceived-gains-in-human-agency"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-using-ai-based-learning-assistants-in-higher-education"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-directional-ai-advice-experimental-evidence-from-healthcare"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-the-complexities-of-patient-centred-conversational-artificial-intelligence"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-psychological-competence-as-a-missing-dimension-in-ai-evaluation"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-resist-and-update-counterfactual-report-coordinates-for-incentive-compatible-llms"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-rethinking-penetration-testing-for-ai-enabled-systems-from-resource-compromise-to-behavioral-objective-violation"
-    },
-    {
-      "source": "chatbots",
-      "target": "human-robot-interaction"
-    },
-    {
-      "source": "chatbots",
-      "target": "metacognitive-agent-architectures"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-harnessing-llms-for-reliable-academic-supervision-a-comparative-study"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-how-alignment-tuning-shapes-representations-of-sycophancy-and-related-cue-induced-biases-in-llms"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-public-perceptions-of-ai-driven-decision-making-in-healthcare"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-gotta-catch-them-all-the-modes-of-sycophancy"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-beyond-sycophancy-structured-resistance-and-compliance-in-llm-moral-reasoning"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-seeking-help-in-the-digital-age-a-cross-platform-analysis-of-online-support-systems-for-technology-facilitated-abuse-victims"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-the-model-in-the-middle-toward-ai-native-real-time-communication"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-affective-tools-for-thought-towards-shared-attention-and-affective-reorienting-in-ai-supported-thinking"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-agentic-metaverse-services-a-new-as-a-service-paradigm"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ai-sycophancy-and-decisions"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-deepak-chopras-new-ai-companion-puts-decades-of-wisdom-in-your-pocket-he-says"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-medpress-a-multi-turn-benchmark-for-patient-pressure-induced-medical-sycophancy-in-llms"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-long-term-measurements-towards-a-longitudinal-understanding-of-human-ai-interactions"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-delusioneval-measuring-delusion-linked-behaviors-in-ai-chatbots"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-benchmarking-the-benchmarks-evaluating-benchmarks-for-conversational-agents"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-echo-a-locally-deployable-agentic-health-assistant-with-temporal-memory-safety-guardrails-and-speech-assessment"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-user-perception-of-digital-product-advisors-adapting-to-their-knowledge-levels"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-from-values-to-benchmarks-evaluating-large-language-models-for-governmental-use-in-dutch"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-circuitreason-1k-benchmarking-long-horizon-visual-to-symbolic-reasoning-in-electrical-circuits"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-teaching-llm-tutor-withhold-answer-supervisor-architecture"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-one-frozen-simulator-is-not-enough-simulator-collapse-in-multi-agent-rl"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-this-is-so-claude-towards-a-theory-of-the-recognition-of-ai-character-without-reidentification"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-many-teens-turning-ai-chatbots-friendship-emotional-support"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-evaluability-gap-ai-translation"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-agentic-approach-data-collection-travel-behavior-prediction"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-knowledge-guided-agentic-framework-mitigating-patient-context-ambiguity-health-queries"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-delegating-or-doing-understanding-user-behavior-in-hybrid-human-agent-interfaces"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-two-sided-receptivity-conversational-ai-agents-online-dating"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-invisible-agents-uninformed-patients-towards-responsible-deployment-of-autonomous-ai-diagnostic-agents-in-sub-saharan-africa"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-affective-context-amplifies-sycophancy-in-llm-responses"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-aura-dynamic-intra-turn-emotion-aware-adaptation-of-large-language-model-responses"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-an-echo-chamber-of-one-should-ai-psychosis-be-a-distinct-clinical-entity"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-personality-quantization-layer-wise-mbti-analysis-quantized-llms"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-beyond-the-editing-canvas-evidence-divergence-in-ooxml-to-llm-ingestion"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-conversational-recommendation-over-live-e-commerce-catalogues-with-self-refreshing-retrieval"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-hobits-a-profile-aware-retrieval-augmented-chatbot-for-university-academic-advising"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-sycophancy-suppression-can-impair-rational-updating-anti-sycophancy-should-preserve-the-ability-to-update"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-sycophantic-agreement-transfers-with-neutral-data-via-contrastive-preference-optimization"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-persuarl-reinforcement-learning-driven-multi-expert-selection-for-persuasive-dialogue-generation-in-insurance"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-few-shot-out-of-domain-intent-detection-with-covariance-corrected-mahalanobis-distance"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-efficient-test-time-adaptation-through-human-ai-interaction"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-irwoz-2-0-llm-driven-dialogue-dataset-industrial-robot-conversations"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-measuring-llm-sycophancy-under-sustained-multi-turn-pressure"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-api-benchmark-scores-do-not-reliably-transfer-to-chatbot-interfaces"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-moonwalk-mediating-operations-with-intent-evidence-action-alignment-across-junior-supervisor-review-workflows-in-animation-vfx-pre-production"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-socialrl-refining-llms-social-intelligence-through-multi-turn-reinforcement-learning-and-reward-design"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-post-training-zero-shot-tts-for-fine-grained-emotion-and-duration-control-via-natural-language"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-indra-a-new-ai-tool-for-exploring-tobacco-fossil-fuel-and-chemical-industry-archives"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-risks-of-ai-companion-chatbots-as-mental-health-support"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-intimacy-on-autopilot-why-ai-companions-demand-urgent-regulation"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-new-research-highlights-heightened-dangers-ai-companion-use-teens"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-new-research-third-of-kids-depend-on-ai-for-serious-conversations"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-what-could-a-healthy-ai-companion-look-like"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-teens-turn-to-ai-for-friendship"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ai-cant-be-your-therapist-bots-tell-people-what-they-want-to-hear"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-realcompanion-benchmarking-human-understanding-from-reasoning-over-longitudinal-real-world-conversations"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-the-innocent-courier-covert-exfiltration-through-legitimate-llm-web-fetching"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-who-thinks-first-designing-productive-friction-with-engage-to-unlock-genai"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-memfit-efficient-long-term-agentic-memory"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-towards-an-extensible-benchmark-for-spoken-dialogue-with-social-robots"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-mindset-energy-based-schema-evolution-for-long-conversational-agent-memory"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-how-to-train-your-model-organism"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-could-llm-watermark-detection-be-public"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-etame-decoupling-and-aligning-heterogeneous-memory-for-long-term-conversational-agents"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-training-language-models-in-simulation-for-psychiatric-intake"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-human-ai-interactions-as-first-class-data-a-formal-interaction-model-and-runtime-for-explainable-ai-collaboration"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-tokwatt-an-open-boundary-annotated-database-of-ai-inference-energy-from-chat-answers-to-agents"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-assessing-ai-companion-chatbot-safety-for-vulnerable-users-a-crisis-stage-multi-platform-evaluation"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-evaluating-conversational-explainability-in-healthcare"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-same-question-different-answers-auditing-persona-dependent-variation-in-six-llms-on-smoking-cessation-advice"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-simxai-a-simple-drop-in-layer-increases-interaction-quality-and-understanding-in-conversational-xai"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-specificity-bias-and-the-wikipedia-paradox-an-xai-analysis-of-ai-text-detectors-under-domain-shift"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-extracting-system-prompt-of-llm-services-in-complex-agentic-settings-hierarchical-optimization-and-reliable-evaluation-metrics"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-persistent-retrieval-for-conversational-agents-a-study-of-retrieval-efficiency"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-compaction-decay-and-reinforcement-in-a-two-tier-conversational-memory-a-paired-evaluation-against-retrieval-augmented-generation"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-curbside-chatbots-auditing-mental-health-interventions-llms-recommend"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ai-isnt-getting-dumber-were-getting-pickier-rising-standards-in-human-evaluation-of-large-language-models"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-avcc-audio-visual-conversation-corpus-for-turn-taking-prediction-with-a-human-benchmark"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-beyond-fluent-responses-finding-user-dissatisfaction-in-human-ai-interactions"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-mind-the-accuracy-approval-gap-how-users-evaluate-sycophantic-ai-in-everyday-tasks"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-people-prefer-ai-to-human-advice-in-multi-turn-conversations-but-neither-changes-incentivised-behaviour"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-voice-based-conversational-agents-as-ai-care-assistants-evaluating-personalization-intervention-delivery-fidelity-and-privacy-expectations-in-older-adults-care"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-beyond-bilingual-studying-quadrilingual-code-switching-with-conversational-ai"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-voice-design-confirmation-bias-ai-self-diagnosis"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ai-companions-young-adult-caregivers-practical-advice-emotional-depth-limits-metric-evaluation"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-fluid-flexible-evidence-grounded-situated-task-guidance"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-context-as-a-resource"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-design-and-evaluation-of-epira-an-automated-interview-system-for-case-investigation-and-contact-tracing"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-lm-based-personalized-travel-planner"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-useful-but-unwieldy-how-software-engineers-perceive-the-design-of-chain-of-thought-explanations-in-coding-agents"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction"
-    },
-    {
-      "source": "chatbots",
-      "target": "source-ai-usage-limits-and-token-anxiety"
+      "target": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models"
     },
     {
       "source": "explainability",
@@ -4602,6 +4008,10 @@
     {
       "source": "explainability",
       "target": "source-ai-usage-limits-and-token-anxiety"
+    },
+    {
+      "source": "explainability",
+      "target": "source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms"
     },
     {
       "source": "human-ai-interaction",
@@ -4980,6 +4390,14 @@
       "target": "source-ai-usage-limits-and-token-anxiety"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models"
+    },
+    {
       "source": "human-robot-interaction",
       "target": "human-robot-interaction"
     },
@@ -5106,6 +4524,10 @@
     {
       "source": "human-robot-interaction",
       "target": "metacognitive-agent-architectures"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "chatbots"
     },
     {
       "source": "human-robot-interaction",
@@ -5808,6 +5230,14 @@
       "target": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction"
     },
     {
+      "source": "measurement-tools",
+      "target": "source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models"
+    },
+    {
       "source": "medical-ai",
       "target": "source-healthcare-human-ai-interaction"
     },
@@ -6086,6 +5516,10 @@
     {
       "source": "mental-health",
       "target": "source-ai-healthcare-chatbots-as-information-infrastructure-a-large-scale-study-of-user-reported-breakdowns"
+    },
+    {
+      "source": "mental-health",
+      "target": "chatbots"
     },
     {
       "source": "mental-health",
@@ -6414,6 +5848,14 @@
     {
       "source": "metacognitive-agent-architectures",
       "target": "metacognitive-agent-architectures"
+    },
+    {
+      "source": "metacognitive-agent-architectures",
+      "target": "chatbots"
+    },
+    {
+      "source": "mind-perception",
+      "target": "chatbots"
     },
     {
       "source": "mind-perception",
@@ -6748,12 +6190,24 @@
       "target": "source-hypoc-hypothetical-output-conditioned-prompting-for-ranking-based-classification"
     },
     {
+      "source": "persuasion-and-influence",
+      "target": "source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms"
+    },
+    {
+      "source": "persuasion-and-influence",
+      "target": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models"
+    },
+    {
       "source": "qualitative-methods",
       "target": "source-qualitati"
     },
     {
       "source": "qualitative-methods",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "qualitative-methods",
+      "target": "chatbots"
     },
     {
       "source": "qualitative-methods",
@@ -6981,6 +6435,10 @@
     },
     {
       "source": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt",
       "target": "trust"
     },
     {
@@ -7000,12 +6458,20 @@
       "target": "trust"
     },
     {
+      "source": "source-a-psychotechnology-in-the-making-why-conversational-ai-reorganizes-thinking-regardless-of-agi",
+      "target": "chatbots"
+    },
+    {
       "source": "source-a-reliability-study-of-explainable-ai-for-freight-mode-classification",
       "target": "trust"
     },
     {
       "source": "source-a-taxonomy-of-mental-health-and-technology-needs-for-alzheimers-and-dementia-caregivers",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-a-taxonomy-of-mental-health-and-technology-needs-for-alzheimers-and-dementia-caregivers",
+      "target": "chatbots"
     },
     {
       "source": "source-a-unified-fractal-impedance-control-framework",
@@ -7049,6 +6515,10 @@
     },
     {
       "source": "source-affective-context-amplifies-sycophancy-in-llm-responses",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-affective-context-amplifies-sycophancy-in-llm-responses",
       "target": "human-ai-interaction"
     },
     {
@@ -7064,12 +6534,20 @@
       "target": "trust"
     },
     {
+      "source": "source-affective-tools-for-thought-towards-shared-attention-and-affective-reorienting-in-ai-supported-thinking",
+      "target": "chatbots"
+    },
+    {
       "source": "source-affordjev-affordance-grounding-by-confirming-candidate-regions",
       "target": "explainability"
     },
     {
       "source": "source-agency-continuum",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-agentic-approach-data-collection-travel-behavior-prediction",
+      "target": "chatbots"
     },
     {
       "source": "source-agentic-approach-data-collection-travel-behavior-prediction",
@@ -7082,6 +6560,10 @@
     {
       "source": "source-agentic-metaverse-services-a-new-as-a-service-paradigm",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-agentic-metaverse-services-a-new-as-a-service-paradigm",
+      "target": "chatbots"
     },
     {
       "source": "source-agentic-metaverse-services-a-new-as-a-service-paradigm",
@@ -7129,6 +6611,10 @@
     },
     {
       "source": "source-ai-cant-be-your-therapist-bots-tell-people-what-they-want-to-hear",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-ai-cant-be-your-therapist-bots-tell-people-what-they-want-to-hear",
       "target": "human-ai-interaction"
     },
     {
@@ -7138,6 +6624,10 @@
     {
       "source": "source-ai-chatbots-and-digital-companions-reshaping-emotional-connection",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-ai-chatbots-and-digital-companions-reshaping-emotional-connection",
+      "target": "chatbots"
     },
     {
       "source": "source-ai-chatbots-and-digital-companions-reshaping-emotional-connection",
@@ -7184,6 +6674,10 @@
       "target": "chatbots"
     },
     {
+      "source": "source-ai-companions-young-adult-caregivers-practical-advice-emotional-depth-limits-metric-evaluation",
+      "target": "chatbots"
+    },
+    {
       "source": "source-ai-experts-humanity-last-exam",
       "target": "trust"
     },
@@ -7200,12 +6694,24 @@
       "target": "trust"
     },
     {
+      "source": "source-ai-experts-warning-dangerous-llm-problem",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-ai-healthcare-chatbots-as-information-infrastructure-a-large-scale-study-of-user-reported-breakdowns",
+      "target": "chatbots"
+    },
+    {
       "source": "source-ai-healthcare-chatbots-as-information-infrastructure-a-large-scale-study-of-user-reported-breakdowns",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-ai-healthcare-chatbots-as-information-infrastructure-a-large-scale-study-of-user-reported-breakdowns",
       "target": "trust"
+    },
+    {
+      "source": "source-ai-isnt-getting-dumber-were-getting-pickier-rising-standards-in-human-evaluation-of-large-language-models",
+      "target": "chatbots"
     },
     {
       "source": "source-ai-isnt-getting-dumber-were-getting-pickier-rising-standards-in-human-evaluation-of-large-language-models",
@@ -7232,8 +6738,16 @@
       "target": "trust"
     },
     {
+      "source": "source-ai-sycophancy-and-decisions",
+      "target": "chatbots"
+    },
+    {
       "source": "source-ai-usage-limits-and-token-anxiety",
       "target": "trust"
+    },
+    {
+      "source": "source-ai-usage-limits-and-token-anxiety",
+      "target": "chatbots"
     },
     {
       "source": "source-ai-usage-patterns-shaped-by-perceived-gains-in-human-agency",
@@ -7242,6 +6756,10 @@
     {
       "source": "source-ai-usage-patterns-shaped-by-perceived-gains-in-human-agency",
       "target": "trust"
+    },
+    {
+      "source": "source-ai-usage-patterns-shaped-by-perceived-gains-in-human-agency",
+      "target": "chatbots"
     },
     {
       "source": "source-algebraic-model-counting-for-global-analysis-of-optimal-decision-trees",
@@ -7269,11 +6787,19 @@
     },
     {
       "source": "source-ami-documentary",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-ami-documentary",
       "target": "trust"
     },
     {
       "source": "source-antigravity-sdk-building-digital-simulated-world",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-api-benchmark-scores-do-not-reliably-transfer-to-chatbot-interfaces",
+      "target": "chatbots"
     },
     {
       "source": "source-api-benchmark-scores-do-not-reliably-transfer-to-chatbot-interfaces",
@@ -7296,12 +6822,20 @@
       "target": "trust"
     },
     {
+      "source": "source-apparent-psychological-profiles-of-large-language-models-are-largely-a-measurement-artifact",
+      "target": "chatbots"
+    },
+    {
       "source": "source-artificial-intelligence-and-psychology",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-artificial-intelligence-and-psychology",
       "target": "trust"
+    },
+    {
+      "source": "source-assessing-ai-companion-chatbot-safety-for-vulnerable-users-a-crisis-stage-multi-platform-evaluation",
+      "target": "chatbots"
     },
     {
       "source": "source-assessing-ai-companion-chatbot-safety-for-vulnerable-users-a-crisis-stage-multi-platform-evaluation",
@@ -7333,11 +6867,19 @@
     },
     {
       "source": "source-auditing-framing-sensitive-behavioral-instability-in-llms-for-mental-health-interactions",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-auditing-framing-sensitive-behavioral-instability-in-llms-for-mental-health-interactions",
       "target": "explainability"
     },
     {
       "source": "source-aura-dynamic-intra-turn-emotion-aware-adaptation-of-large-language-model-responses",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-aura-dynamic-intra-turn-emotion-aware-adaptation-of-large-language-model-responses",
+      "target": "chatbots"
     },
     {
       "source": "source-aura-dynamic-intra-turn-emotion-aware-adaptation-of-large-language-model-responses",
@@ -7380,6 +6922,10 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-avcc-audio-visual-conversation-corpus-for-turn-taking-prediction-with-a-human-benchmark",
+      "target": "chatbots"
+    },
+    {
       "source": "source-bees-chatgpt-consciousness",
       "target": "chatbots"
     },
@@ -7404,6 +6950,10 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-behavioral-signatures-large-language-models",
+      "target": "chatbots"
+    },
+    {
       "source": "source-benchmarking-large-language-models-on-heterogeneous-cognitive-and-biomedical-knowledge-graphs",
       "target": "medical-ai"
     },
@@ -7413,6 +6963,10 @@
     },
     {
       "source": "source-benchmarking-the-benchmarks-evaluating-benchmarks-for-conversational-agents",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-benchmarking-the-benchmarks-evaluating-benchmarks-for-conversational-agents",
       "target": "trust"
     },
     {
@@ -7421,6 +6975,14 @@
     },
     {
       "source": "source-bencodic-a-large-scale-contextual-cyberbullying-corpus-for-bengali-political-news-discourse",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-beyond-bilingual-studying-quadrilingual-code-switching-with-conversational-ai",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-beyond-fluent-responses-finding-user-dissatisfaction-in-human-ai-interactions",
       "target": "chatbots"
     },
     {
@@ -7448,12 +7010,24 @@
       "target": "trust"
     },
     {
+      "source": "source-beyond-sycophancy-structured-resistance-and-compliance-in-llm-moral-reasoning",
+      "target": "chatbots"
+    },
+    {
       "source": "source-beyond-the-editing-canvas-evidence-divergence-in-ooxml-to-llm-ingestion",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-beyond-the-editing-canvas-evidence-divergence-in-ooxml-to-llm-ingestion",
       "target": "trust"
+    },
+    {
+      "source": "source-beyond-the-editing-canvas-evidence-divergence-in-ooxml-to-llm-ingestion",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts",
+      "target": "chatbots"
     },
     {
       "source": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts",
@@ -7540,8 +7114,16 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-circuitreason-1k-benchmarking-long-horizon-visual-to-symbolic-reasoning-in-electrical-circuits",
+      "target": "chatbots"
+    },
+    {
       "source": "source-classifier-chain-based-pathological-test-recommendation",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-claude-sentience",
+      "target": "chatbots"
     },
     {
       "source": "source-co-creativity-table-adventure-ai",
@@ -7556,12 +7138,24 @@
       "target": "mind-perception"
     },
     {
+      "source": "source-co-creativity-table-adventure-ai",
+      "target": "chatbots"
+    },
+    {
       "source": "source-communicating-uncertainty-in-ai-supported-nurse-scheduling",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-communicating-uncertainty-in-ai-supported-nurse-scheduling",
       "target": "trust"
+    },
+    {
+      "source": "source-compaction-decay-and-reinforcement-in-a-two-tier-conversational-memory-a-paired-evaluation-against-retrieval-augmented-generation",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications",
+      "target": "chatbots"
     },
     {
       "source": "source-comparing-usability-measures",
@@ -7608,6 +7202,10 @@
       "target": "trust"
     },
     {
+      "source": "source-context-as-a-resource",
+      "target": "chatbots"
+    },
+    {
       "source": "source-conversational-agentic-interface-physics-based-household-digital-twins",
       "target": "human-ai-interaction"
     },
@@ -7618,6 +7216,10 @@
     {
       "source": "source-conversational-agentic-interface-physics-based-household-digital-twins",
       "target": "explainability"
+    },
+    {
+      "source": "source-conversational-recommendation-over-live-e-commerce-catalogues-with-self-refreshing-retrieval",
+      "target": "chatbots"
     },
     {
       "source": "source-conversational-recommendation-over-live-e-commerce-catalogues-with-self-refreshing-retrieval",
@@ -7641,7 +7243,15 @@
     },
     {
       "source": "source-correct-yourself-keep-my-trust-how-self-correction-and-social-connection-shape-credibility-in-social-chatbots",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-correct-yourself-keep-my-trust-how-self-correction-and-social-connection-shape-credibility-in-social-chatbots",
       "target": "explainability"
+    },
+    {
+      "source": "source-could-llm-watermark-detection-be-public",
+      "target": "chatbots"
     },
     {
       "source": "source-could-llm-watermark-detection-be-public",
@@ -7650,6 +7260,10 @@
     {
       "source": "source-could-llm-watermark-detection-be-public",
       "target": "trust"
+    },
+    {
+      "source": "source-curbside-chatbots-auditing-mental-health-interventions-llms-recommend",
+      "target": "chatbots"
     },
     {
       "source": "source-data-standards-for-humanoid-robotics-the-missing-infrastructure-for-physical-ai",
@@ -7672,6 +7286,10 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-deepak-chopras-new-ai-companion-puts-decades-of-wisdom-in-your-pocket-he-says",
+      "target": "chatbots"
+    },
+    {
       "source": "source-delegating-or-doing-understanding-user-behavior-in-hybrid-human-agent-interfaces",
       "target": "human-ai-interaction"
     },
@@ -7680,8 +7298,16 @@
       "target": "trust"
     },
     {
+      "source": "source-delegating-or-doing-understanding-user-behavior-in-hybrid-human-agent-interfaces",
+      "target": "chatbots"
+    },
+    {
       "source": "source-delusioneval-measuring-delusion-linked-behaviors-in-ai-chatbots",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-delusioneval-measuring-delusion-linked-behaviors-in-ai-chatbots",
+      "target": "chatbots"
     },
     {
       "source": "source-delusioneval-measuring-delusion-linked-behaviors-in-ai-chatbots",
@@ -7701,7 +7327,15 @@
     },
     {
       "source": "source-design-and-evaluation-of-epira-an-automated-interview-system-for-case-investigation-and-contact-tracing",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-design-and-evaluation-of-epira-an-automated-interview-system-for-case-investigation-and-contact-tracing",
       "target": "trust"
+    },
+    {
+      "source": "source-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+      "target": "chatbots"
     },
     {
       "source": "source-designing-human-mediated-ai-guidance-ready-together-for-personalized-family-emergency-preparedness",
@@ -7718,6 +7352,10 @@
     {
       "source": "source-designing-social-robots-for-social-cognition-training-with-autistic-adults",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot",
+      "target": "chatbots"
     },
     {
       "source": "source-dialfork-evaluating-procedural-hallucination-conversational-agents",
@@ -7757,6 +7395,10 @@
     },
     {
       "source": "source-directional-ai-advice-experimental-evidence-from-healthcare",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-directional-ai-advice-experimental-evidence-from-healthcare",
       "target": "persuasion-and-influence"
     },
     {
@@ -7785,6 +7427,10 @@
     },
     {
       "source": "source-echo-a-locally-deployable-agentic-health-assistant-with-temporal-memory-safety-guardrails-and-speech-assessment",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-echo-a-locally-deployable-agentic-health-assistant-with-temporal-memory-safety-guardrails-and-speech-assessment",
       "target": "trust"
     },
     {
@@ -7810,6 +7456,10 @@
     {
       "source": "source-efficient-test-time-adaptation-through-human-ai-interaction",
       "target": "trust"
+    },
+    {
+      "source": "source-efficient-test-time-adaptation-through-human-ai-interaction",
+      "target": "chatbots"
     },
     {
       "source": "source-embarrassed-that-you-cant-remember-many-older-folks-are-ai-is-glad-to-help",
@@ -7892,6 +7542,10 @@
       "target": "agentic-knowledgeable-self-awareness"
     },
     {
+      "source": "source-etame-decoupling-and-aligning-heterogeneous-memory-for-long-term-conversational-agents",
+      "target": "chatbots"
+    },
+    {
       "source": "source-evaluability-gap-ai-translation",
       "target": "human-ai-interaction"
     },
@@ -7904,12 +7558,20 @@
       "target": "trust"
     },
     {
+      "source": "source-evaluability-gap-ai-translation",
+      "target": "chatbots"
+    },
+    {
       "source": "source-evaluating-explainable-ai-methods-for-geoscientific-regression",
       "target": "trust"
     },
     {
       "source": "source-evaluating-explainable-ai-methods-for-geoscientific-regression",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-evaluating-large-language-models-on-conversational-african-american-english-feature-classification-and-next-turn-generation",
+      "target": "chatbots"
     },
     {
       "source": "source-evaluating-re-practices-for-explainability-synthesizing-insights-from-daimler-truck-into-an-explainable-re-framework-proposal",
@@ -7926,6 +7588,10 @@
     {
       "source": "source-evaluating-the-impact-of-explainable-ai-on-trust-in-ai-assisted-code-review",
       "target": "trust"
+    },
+    {
+      "source": "source-event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents",
+      "target": "chatbots"
     },
     {
       "source": "source-event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents",
@@ -7960,8 +7626,20 @@
       "target": "trust"
     },
     {
+      "source": "source-extracting-system-prompt-of-llm-services-in-complex-agentic-settings-hierarchical-optimization-and-reliable-evaluation-metrics",
+      "target": "chatbots"
+    },
+    {
       "source": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships",
       "target": "trust"
+    },
+    {
+      "source": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-few-shot-out-of-domain-intent-detection-with-covariance-corrected-mahalanobis-distance",
+      "target": "chatbots"
     },
     {
       "source": "source-few-shot-out-of-domain-intent-detection-with-covariance-corrected-mahalanobis-distance",
@@ -7970,6 +7648,10 @@
     {
       "source": "source-fixed-reference-pose-residuals-for-measuring-cross-dataset-cue-transfer-in-human-robot-interaction-anticipation",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-fluid-flexible-evidence-grounded-situated-task-guidance",
+      "target": "chatbots"
     },
     {
       "source": "source-free-energy-gated-plasticity-for-real-time-online-motor-learning-in-physical-human-robot-interaction",
@@ -7989,11 +7671,19 @@
     },
     {
       "source": "source-from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction",
       "target": "trust"
     },
     {
       "source": "source-from-values-to-benchmarks-evaluating-large-language-models-for-governmental-use-in-dutch",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-from-values-to-benchmarks-evaluating-large-language-models-for-governmental-use-in-dutch",
+      "target": "chatbots"
     },
     {
       "source": "source-from-values-to-benchmarks-evaluating-large-language-models-for-governmental-use-in-dutch",
@@ -8002,6 +7692,10 @@
     {
       "source": "source-furhat-robotics",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study",
+      "target": "chatbots"
     },
     {
       "source": "source-genai-dbt-evaluating-a-dbt-informed-generative-ai-platform-for-mindfulness-skills-training-a-pilot-randomized-study",
@@ -8028,12 +7722,20 @@
       "target": "trust"
     },
     {
+      "source": "source-gotta-catch-them-all-the-modes-of-sycophancy",
+      "target": "chatbots"
+    },
+    {
       "source": "source-hallucinations-in-organization-backed-ai-advisors-skepticism-verification-reliance",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-hallucinations-in-organization-backed-ai-advisors-skepticism-verification-reliance",
       "target": "trust"
+    },
+    {
+      "source": "source-hallucinations-in-organization-backed-ai-advisors-skepticism-verification-reliance",
+      "target": "chatbots"
     },
     {
       "source": "source-harnessing-llms-for-reliable-academic-supervision-a-comparative-study",
@@ -8046,6 +7748,10 @@
     {
       "source": "source-harnessing-llms-for-reliable-academic-supervision-a-comparative-study",
       "target": "explainability"
+    },
+    {
+      "source": "source-harnessing-llms-for-reliable-academic-supervision-a-comparative-study",
+      "target": "chatbots"
     },
     {
       "source": "source-health-advisory-mental-health",
@@ -8061,6 +7767,10 @@
     },
     {
       "source": "source-healthy-gamer-ai-brain",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-healthy-gamer-ai-brain",
       "target": "trust"
     },
     {
@@ -8073,7 +7783,15 @@
     },
     {
       "source": "source-healthy-gamer-replace-therapist",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-healthy-gamer-replace-therapist",
       "target": "trust"
+    },
+    {
+      "source": "source-heartbot-message-humanness",
+      "target": "chatbots"
     },
     {
       "source": "source-heartbot-message-humanness",
@@ -8085,6 +7803,10 @@
     },
     {
       "source": "source-hinton-consciousness",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-hinton-consciousness",
       "target": "trust"
     },
     {
@@ -8093,11 +7815,19 @@
     },
     {
       "source": "source-hobits-a-profile-aware-retrieval-augmented-chatbot-for-university-academic-advising",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-hobits-a-profile-aware-retrieval-augmented-chatbot-for-university-academic-advising",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-hobits-a-profile-aware-retrieval-augmented-chatbot-for-university-academic-advising",
       "target": "trust"
+    },
+    {
+      "source": "source-honest-ai-interview",
+      "target": "chatbots"
     },
     {
       "source": "source-honest-ai-interview",
@@ -8118,6 +7848,10 @@
     {
       "source": "source-how-alignment-tuning-shapes-representations-of-sycophancy-and-related-cue-induced-biases-in-llms",
       "target": "trust"
+    },
+    {
+      "source": "source-how-alignment-tuning-shapes-representations-of-sycophancy-and-related-cue-induced-biases-in-llms",
+      "target": "chatbots"
     },
     {
       "source": "source-how-anthropomorphic-attitudes-toward-agents-divide-user-behavior-and-how-design-should-change",
@@ -8161,6 +7895,10 @@
     },
     {
       "source": "source-how-to-train-your-model-organism",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-how-to-train-your-model-organism",
       "target": "human-ai-interaction"
     },
     {
@@ -8174,6 +7912,10 @@
     {
       "source": "source-hui360-a-360-egocentric-dataset-and-baselines-for-human-robot-interaction-anticipation",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-human-ai-interactions-as-first-class-data-a-formal-interaction-model-and-runtime-for-explainable-ai-collaboration",
+      "target": "chatbots"
     },
     {
       "source": "source-human-artificial-intelligence-interaction",
@@ -8206,6 +7948,10 @@
     {
       "source": "source-human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol",
+      "target": "chatbots"
     },
     {
       "source": "source-human-robot-interactions",
@@ -8273,11 +8019,19 @@
     },
     {
       "source": "source-in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks",
       "target": "trust"
     },
     {
       "source": "source-indra-a-new-ai-tool-for-exploring-tobacco-fossil-fuel-and-chemical-industry-archives",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-indra-a-new-ai-tool-for-exploring-tobacco-fossil-fuel-and-chemical-industry-archives",
+      "target": "chatbots"
     },
     {
       "source": "source-indra-a-new-ai-tool-for-exploring-tobacco-fossil-fuel-and-chemical-industry-archives",
@@ -8290,6 +8044,14 @@
     {
       "source": "source-intimacy-on-autopilot-why-ai-companions-demand-urgent-regulation",
       "target": "trust"
+    },
+    {
+      "source": "source-intimacy-on-autopilot-why-ai-companions-demand-urgent-regulation",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns",
+      "target": "chatbots"
     },
     {
       "source": "source-investigating-ai-chatbot-emotional-support-among-people-with-mental-health-concerns",
@@ -8302,6 +8064,10 @@
     {
       "source": "source-invisible-agents-uninformed-patients-towards-responsible-deployment-of-autonomous-ai-diagnostic-agents-in-sub-saharan-africa",
       "target": "trust"
+    },
+    {
+      "source": "source-invisible-agents-uninformed-patients-towards-responsible-deployment-of-autonomous-ai-diagnostic-agents-in-sub-saharan-africa",
+      "target": "chatbots"
     },
     {
       "source": "source-invisible-impact-of-empathy-on-behavioral-change",
@@ -8324,6 +8090,18 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-irwoz-2-0-llm-driven-dialogue-dataset-industrial-robot-conversations",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-knowledge-guided-agentic-framework-mitigating-patient-context-ambiguity-health-queries",
+      "target": "chatbots"
+    },
+    {
       "source": "source-knowledge-guided-agentic-framework-mitigating-patient-context-ambiguity-health-queries",
       "target": "human-ai-interaction"
     },
@@ -8334,6 +8112,10 @@
     {
       "source": "source-language-assumes-consciousness",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-layered-security-framework-against-prompt-injection-in-rag-based-chatbots",
+      "target": "chatbots"
     },
     {
       "source": "source-layered-security-framework-against-prompt-injection-in-rag-based-chatbots",
@@ -8356,12 +8138,24 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-llm-mediated-human-ai-interaction-in-search-and-rescue-impact-of-expertise-on-attentional-allocation",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-lm-based-personalized-travel-planner",
+      "target": "chatbots"
+    },
+    {
       "source": "source-long-term-measurements-towards-a-longitudinal-understanding-of-human-ai-interactions",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-long-term-measurements-towards-a-longitudinal-understanding-of-human-ai-interactions",
       "target": "trust"
+    },
+    {
+      "source": "source-long-term-measurements-towards-a-longitudinal-understanding-of-human-ai-interactions",
+      "target": "chatbots"
     },
     {
       "source": "source-longitudinal-review-trust-healthcare",
@@ -8385,11 +8179,19 @@
     },
     {
       "source": "source-many-teens-turning-ai-chatbots-friendship-emotional-support",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-many-teens-turning-ai-chatbots-friendship-emotional-support",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-many-teens-turning-ai-chatbots-friendship-emotional-support",
       "target": "trust"
+    },
+    {
+      "source": "source-maya-conscious-interview",
+      "target": "chatbots"
     },
     {
       "source": "source-maya-conscious-interview",
@@ -8409,6 +8211,10 @@
     },
     {
       "source": "source-measuring-llm-sycophancy-under-sustained-multi-turn-pressure",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-measuring-llm-sycophancy-under-sustained-multi-turn-pressure",
       "target": "trust"
     },
     {
@@ -8417,7 +8223,15 @@
     },
     {
       "source": "source-medpress-a-multi-turn-benchmark-for-patient-pressure-induced-medical-sycophancy-in-llms",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-medpress-a-multi-turn-benchmark-for-patient-pressure-induced-medical-sycophancy-in-llms",
       "target": "trust"
+    },
+    {
+      "source": "source-memfit-efficient-long-term-agentic-memory",
+      "target": "chatbots"
     },
     {
       "source": "source-memfit-efficient-long-term-agentic-memory",
@@ -8444,6 +8258,10 @@
       "target": "trust"
     },
     {
+      "source": "source-microsoft-trustworthy-ai",
+      "target": "chatbots"
+    },
+    {
       "source": "source-mind-perception-influences-perceived-ai-companionability",
       "target": "human-ai-interaction"
     },
@@ -8454,6 +8272,10 @@
     {
       "source": "source-mind-the-accuracy-approval-gap-how-users-evaluate-sycophantic-ai-in-everyday-tasks",
       "target": "trust"
+    },
+    {
+      "source": "source-mind-the-accuracy-approval-gap-how-users-evaluate-sycophantic-ai-in-everyday-tasks",
+      "target": "chatbots"
     },
     {
       "source": "source-mind-the-context-continual-learning-of-socially-appropriate-robot-actions-via-environmental-social-disentanglement",
@@ -8470,6 +8292,10 @@
     {
       "source": "source-mindeval2-clinically-grounded-patients-and-rubrics-for-evaluating-language-models-in-mental-health-support",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-mindset-energy-based-schema-evolution-for-long-conversational-agent-memory",
+      "target": "chatbots"
     },
     {
       "source": "source-mindset-energy-based-schema-evolution-for-long-conversational-agent-memory",
@@ -8492,8 +8318,16 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-moonwalk-mediating-operations-with-intent-evidence-action-alignment-across-junior-supervisor-review-workflows-in-animation-vfx-pre-production",
+      "target": "chatbots"
+    },
+    {
       "source": "source-muvap-turn-taking-prediction",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-muvap-turn-taking-prediction",
+      "target": "chatbots"
     },
     {
       "source": "source-navigating-human-robot-interaction-challenges-in-aged-care-homes",
@@ -8508,8 +8342,16 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-new-research-highlights-heightened-dangers-ai-companion-use-teens",
+      "target": "chatbots"
+    },
+    {
       "source": "source-new-research-third-of-kids-depend-on-ai-for-serious-conversations",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-new-research-third-of-kids-depend-on-ai-for-serious-conversations",
+      "target": "chatbots"
     },
     {
       "source": "source-no-one-to-blame-a-framework-of-constitutive-ai-unaccountability",
@@ -8550,6 +8392,14 @@
     {
       "source": "source-one-frozen-simulator-is-not-enough-simulator-collapse-in-multi-agent-rl",
       "target": "trust"
+    },
+    {
+      "source": "source-one-frozen-simulator-is-not-enough-simulator-collapse-in-multi-agent-rl",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens",
+      "target": "chatbots"
     },
     {
       "source": "source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens",
@@ -8576,6 +8426,14 @@
       "target": "trust"
     },
     {
+      "source": "source-people-prefer-ai-to-human-advice-in-multi-turn-conversations-but-neither-changes-incentivised-behaviour",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-persistent-retrieval-for-conversational-agents-a-study-of-retrieval-efficiency",
+      "target": "chatbots"
+    },
+    {
       "source": "source-perso-investigating-facets-of-llms-social-intelligence-in-real-world-persuasion-scenarios",
       "target": "human-ai-interaction"
     },
@@ -8592,12 +8450,20 @@
       "target": "trust"
     },
     {
+      "source": "source-personality-quantization-layer-wise-mbti-analysis-quantized-llms",
+      "target": "chatbots"
+    },
+    {
       "source": "source-persuarl-reinforcement-learning-driven-multi-expert-selection-for-persuasive-dialogue-generation-in-insurance",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-persuarl-reinforcement-learning-driven-multi-expert-selection-for-persuasive-dialogue-generation-in-insurance",
       "target": "trust"
+    },
+    {
+      "source": "source-persuarl-reinforcement-learning-driven-multi-expert-selection-for-persuasive-dialogue-generation-in-insurance",
+      "target": "chatbots"
     },
     {
       "source": "source-persuasion-paradox-explanations",
@@ -8620,6 +8486,10 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis",
+      "target": "chatbots"
+    },
+    {
       "source": "source-plus-tips-on-getting-started-with-ai-safely",
       "target": "human-ai-interaction"
     },
@@ -8636,6 +8506,10 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-post-training-zero-shot-tts-for-fine-grained-emotion-and-duration-control-via-natural-language",
+      "target": "chatbots"
+    },
+    {
       "source": "source-problem-humanoid-robot",
       "target": "human-ai-interaction"
     },
@@ -8664,6 +8538,10 @@
       "target": "chatbots"
     },
     {
+      "source": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability",
+      "target": "chatbots"
+    },
+    {
       "source": "source-provenance-aware-belief-updating-in-human-ai-feedback-loops",
       "target": "human-ai-interaction"
     },
@@ -8686,6 +8564,10 @@
     {
       "source": "source-psychological-competence-as-a-missing-dimension-in-ai-evaluation",
       "target": "trust"
+    },
+    {
+      "source": "source-psychological-competence-as-a-missing-dimension-in-ai-evaluation",
+      "target": "chatbots"
     },
     {
       "source": "source-psychological-needs-predict-ai-acceptance",
@@ -8732,6 +8614,14 @@
       "target": "trust"
     },
     {
+      "source": "source-public-perceptions-of-ai-driven-decision-making-in-healthcare",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-qualitati",
+      "target": "chatbots"
+    },
+    {
       "source": "source-qualitati",
       "target": "human-ai-interaction"
     },
@@ -8742,6 +8632,10 @@
     {
       "source": "source-realcompanion-benchmarking-human-understanding-from-reasoning-over-longitudinal-real-world-conversations",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-realcompanion-benchmarking-human-understanding-from-reasoning-over-longitudinal-real-world-conversations",
+      "target": "chatbots"
     },
     {
       "source": "source-realcompanion-benchmarking-human-understanding-from-reasoning-over-longitudinal-real-world-conversations",
@@ -8758,6 +8652,10 @@
     {
       "source": "source-resist-and-update-counterfactual-report-coordinates-for-incentive-compatible-llms",
       "target": "persuasion-and-influence"
+    },
+    {
+      "source": "source-resist-and-update-counterfactual-report-coordinates-for-incentive-compatible-llms",
+      "target": "chatbots"
     },
     {
       "source": "source-rethinking-legibility-in-social-robot-hallway-navigation-impact-of-intent-representation-and-human-distraction",
@@ -8782,6 +8680,10 @@
     {
       "source": "source-rethinking-penetration-testing-for-ai-enabled-systems-from-resource-compromise-to-behavioral-objective-violation",
       "target": "explainability"
+    },
+    {
+      "source": "source-rethinking-penetration-testing-for-ai-enabled-systems-from-resource-compromise-to-behavioral-objective-violation",
+      "target": "chatbots"
     },
     {
       "source": "source-retrieval-grounded-multilingual-llm-assistance-for-island-smallholder-farmers",
@@ -8833,6 +8735,10 @@
     },
     {
       "source": "source-risks-of-ai-companion-chatbots-as-mental-health-support",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-risks-of-ai-companion-chatbots-as-mental-health-support",
       "target": "human-ai-interaction"
     },
     {
@@ -8854,6 +8760,14 @@
     {
       "source": "source-robots-avatars-chatbots-dynamics",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-robots-avatars-chatbots-dynamics",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-same-question-different-answers-auditing-persona-dependent-variation-in-six-llms-on-smoking-cessation-advice",
+      "target": "chatbots"
     },
     {
       "source": "source-same-question-different-answers-auditing-persona-dependent-variation-in-six-llms-on-smoking-cessation-advice",
@@ -8913,6 +8827,10 @@
     },
     {
       "source": "source-seeking-help-in-the-digital-age-a-cross-platform-analysis-of-online-support-systems-for-technology-facilitated-abuse-victims",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-seeking-help-in-the-digital-age-a-cross-platform-analysis-of-online-support-systems-for-technology-facilitated-abuse-victims",
       "target": "trust"
     },
     {
@@ -8936,8 +8854,16 @@
       "target": "explainability"
     },
     {
+      "source": "source-simxai-a-simple-drop-in-layer-increases-interaction-quality-and-understanding-in-conversational-xai",
+      "target": "chatbots"
+    },
+    {
       "source": "source-softbank-robotics-home",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-specificity-bias-and-the-wikipedia-paradox-an-xai-analysis-of-ai-text-detectors-under-domain-shift",
+      "target": "chatbots"
     },
     {
       "source": "source-steer-clear-of-ai-companion-toys-for-kids",
@@ -8996,6 +8922,10 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-sycophancy-suppression-can-impair-rational-updating-anti-sycophancy-should-preserve-the-ability-to-update",
+      "target": "chatbots"
+    },
+    {
       "source": "source-synthetic-contact-with-ai-reduces-cross-partisan-animosity",
       "target": "chatbots"
     },
@@ -9024,12 +8954,20 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-teens-turn-to-ai-for-friendship",
+      "target": "chatbots"
+    },
+    {
       "source": "source-the-case-for-vibe-modeling-a-missing-step-in-ai-based-trustworthy-software-development",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-the-case-for-vibe-modeling-a-missing-step-in-ai-based-trustworthy-software-development",
       "target": "trust"
+    },
+    {
+      "source": "source-the-complexities-of-patient-centred-conversational-artificial-intelligence",
+      "target": "chatbots"
     },
     {
       "source": "source-the-complexities-of-patient-centred-conversational-artificial-intelligence",
@@ -9057,6 +8995,10 @@
     },
     {
       "source": "source-the-innocent-courier-covert-exfiltration-through-legitimate-llm-web-fetching",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-the-innocent-courier-covert-exfiltration-through-legitimate-llm-web-fetching",
       "target": "human-ai-interaction"
     },
     {
@@ -9078,6 +9020,10 @@
     {
       "source": "source-the-model-in-the-middle-toward-ai-native-real-time-communication",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-the-model-in-the-middle-toward-ai-native-real-time-communication",
+      "target": "chatbots"
     },
     {
       "source": "source-the-model-in-the-middle-toward-ai-native-real-time-communication",
@@ -9132,12 +9078,24 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-they-looked-inside-claudes-ai-s-mind-it-got-weird",
+      "target": "chatbots"
+    },
+    {
       "source": "source-this-is-openclaw-on-steroids",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-this-is-so-claude-towards-a-theory-of-the-recognition-of-ai-character-without-reidentification",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-this-is-so-claude-towards-a-theory-of-the-recognition-of-ai-character-without-reidentification",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-tokwatt-an-open-boundary-annotated-database-of-ai-inference-energy-from-chat-answers-to-agents",
+      "target": "chatbots"
     },
     {
       "source": "source-toward-personalized-social-robots-for-child-well-being-data-requirement-principles-from-a-recommender-system-perspective",
@@ -9162,6 +9120,10 @@
     {
       "source": "source-towards-an-extensible-benchmark-for-spoken-dialogue-with-social-robots",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-towards-an-extensible-benchmark-for-spoken-dialogue-with-social-robots",
+      "target": "chatbots"
     },
     {
       "source": "source-towards-developing-a-multimodal-chat-assistant-for-university-stakeholders-rag-based-approach",
@@ -9197,6 +9159,10 @@
     },
     {
       "source": "source-training-language-models-in-simulation-for-psychiatric-intake",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-training-language-models-in-simulation-for-psychiatric-intake",
       "target": "trust"
     },
     {
@@ -9206,6 +9172,10 @@
     {
       "source": "source-trajectory-observatory",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-trajectory-safety-observatory-vulnerable-user",
+      "target": "chatbots"
     },
     {
       "source": "source-trajectory-safety-observatory-vulnerable-user",
@@ -9246,6 +9216,10 @@
     {
       "source": "source-two-sided-receptivity-conversational-ai-agents-online-dating",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-two-sided-receptivity-conversational-ai-agents-online-dating",
+      "target": "chatbots"
     },
     {
       "source": "source-two-sided-receptivity-conversational-ai-agents-online-dating",
@@ -9304,8 +9278,16 @@
       "target": "trust"
     },
     {
+      "source": "source-useful-but-unwieldy-how-software-engineers-perceive-the-design-of-chain-of-thought-explanations-in-coding-agents",
+      "target": "chatbots"
+    },
+    {
       "source": "source-user-perception-of-digital-product-advisors-adapting-to-their-knowledge-levels",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-user-perception-of-digital-product-advisors-adapting-to-their-knowledge-levels",
+      "target": "chatbots"
     },
     {
       "source": "source-user-perception-of-digital-product-advisors-adapting-to-their-knowledge-levels",
@@ -9314,6 +9296,10 @@
     {
       "source": "source-using-ai-based-learning-assistants-in-higher-education",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-using-ai-based-learning-assistants-in-higher-education",
+      "target": "chatbots"
     },
     {
       "source": "source-verichat-an-agentic-conversational-ai-assistant-for-hardware-security-verification",
@@ -9341,11 +9327,19 @@
     },
     {
       "source": "source-voice-based-conversational-agents-as-ai-care-assistants-evaluating-personalization-intervention-delivery-fidelity-and-privacy-expectations-in-older-adults-care",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-voice-based-conversational-agents-as-ai-care-assistants-evaluating-personalization-intervention-delivery-fidelity-and-privacy-expectations-in-older-adults-care",
       "target": "trust"
     },
     {
       "source": "source-voice-design-confirmation-bias-ai-self-diagnosis",
       "target": "trust"
+    },
+    {
+      "source": "source-voice-design-confirmation-bias-ai-self-diagnosis",
+      "target": "chatbots"
     },
     {
       "source": "source-what-could-a-healthy-ai-companion-look-like",
@@ -9354,6 +9348,10 @@
     {
       "source": "source-what-could-a-healthy-ai-companion-look-like",
       "target": "trust"
+    },
+    {
+      "source": "source-what-could-a-healthy-ai-companion-look-like",
+      "target": "chatbots"
     },
     {
       "source": "source-what-do-ai-chatbots-do-after-users-decline-therapeutic-redirection-for-suicide-thoughts",
@@ -9449,6 +9447,10 @@
     },
     {
       "source": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction",
+      "target": "chatbots"
+    },
+    {
+      "source": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction",
       "target": "explainability"
     },
     {
@@ -9504,6 +9506,10 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-who-thinks-first-designing-productive-friction-with-engage-to-unlock-genai",
+      "target": "chatbots"
+    },
+    {
       "source": "source-why-ai-companions-and-young-people-can-make-for-a-dangerous-mix",
       "target": "trust"
     },
@@ -9526,6 +9532,10 @@
     {
       "source": "source-wise-machines-metacognition",
       "target": "agentic-knowledgeable-self-awareness"
+    },
+    {
+      "source": "source-worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement",
+      "target": "chatbots"
     },
     {
       "source": "source-worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement",
