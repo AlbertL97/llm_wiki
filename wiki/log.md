@@ -5121,3 +5121,30 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-11 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies.md
+- raw/raw_from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies.md
+- wiki/medical-ai.md
+- wiki/human-ai-interaction.md
+- wiki/chatbots.md
+- wiki/source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail.md
+- wiki/trust.md
+- wiki/explainability.md
+- wiki/measurement-tools.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies" and created summary page wiki/source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies.md.
+- Ingested "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail" and created summary page wiki/source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

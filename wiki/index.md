@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-10
+**Last updated**: 2026-12-11
 
 ## Orientation
 
@@ -11,6 +11,7 @@
 ## Source summaries
 
 - [[source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt]] — Summary of A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt.
+- [[source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies]] — Summary of A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies.
 - [[source-a-new-human-likeness-and-comfort-index-for-robot-movements-along-prescribed-paths]] — Summary of A New Human-Likeness and Comfort Index for Robot Movements Along Prescribed Paths.
 - [[source-a-reliability-study-of-explainable-ai-for-freight-mode-classification]] — Summary of A Reliability Study of Explainable AI for Freight Mode Classification.
 - [[source-a-systematic-and-validated-translation-of-the-perceived-empathy-of-technology-scale-to-chinese]] — Summary of A Systematic and Validated Translation of the Perceived Empathy of Technology Scale to Chinese.
@@ -130,6 +131,7 @@
 - [[source-free-energy-gated-plasticity-for-real-time-online-motor-learning-in-physical-human-robot-interaction]] — Summary of Free-Energy-Gated Plasticity for Real-Time Online Motor Learning in Physical Human--Robot Interaction.
 - [[source-from-interpretability-methods-to-interpretable-models]] — Summary of From Interpretability Methods to Interpretable Models.
 - [[source-from-observation-to-intervention-identifiability-of-latent-user-bias-in-human-ai-interaction]] — Summary of From Observation to Intervention: Identifiability of Latent User Bias in Human-AI Interaction.
+- [[source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail]] — Summary of From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail.
 - [[source-from-small-talk-to-rapport-exploring-robot-self-disclosure-in-collaborative-tasks]] — Summary of From Small Talk to Rapport: Exploring Robot Self-Disclosure in Collaborative Tasks.
 - [[source-from-values-to-benchmarks-evaluating-large-language-models-for-governmental-use-in-dutch]] — Summary of From Values to Benchmarks: Evaluating Large Language Models for Governmental Use in Dutch.
 - [[source-furhat-robotics]] — Summary of Furhat social robots, customizable back-projected faces, multi-user tracking, and SDK Creator.

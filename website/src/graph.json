@@ -155,6 +155,13 @@
       "summary": ""
     },
     {
+      "id": "source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies",
+      "name": "Source Summary: A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-a-new-human-likeness-and-comfort-index-for-robot-movements-along-prescribed-paths",
       "name": "Source Summary: A New Human-Likeness and Comfort Index for Robot Movements Along Prescribed Paths",
       "val": 1.5,
@@ -1263,6 +1270,13 @@
     {
       "id": "source-from-interpretability-methods-to-interpretable-models",
       "name": "From Interpretability Methods to Interpretable Models",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail",
+      "name": "From Predicting to Deciding: A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3695,7 +3709,23 @@
     },
     {
       "source": "chatbots",
+      "target": "trust"
+    },
+    {
+      "source": "chatbots",
+      "target": "explainability"
+    },
+    {
+      "source": "chatbots",
       "target": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail"
     },
     {
       "source": "explainability",
@@ -4012,6 +4042,10 @@
     {
       "source": "explainability",
       "target": "source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms"
+    },
+    {
+      "source": "explainability",
+      "target": "source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail"
     },
     {
       "source": "human-ai-interaction",
@@ -4396,6 +4430,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail"
     },
     {
       "source": "human-robot-interaction",
@@ -5238,6 +5280,10 @@
       "target": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models"
     },
     {
+      "source": "measurement-tools",
+      "target": "source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail"
+    },
+    {
       "source": "medical-ai",
       "target": "source-healthcare-human-ai-interaction"
     },
@@ -5456,6 +5502,10 @@
     {
       "source": "medical-ai",
       "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
+    },
+    {
+      "source": "medical-ai",
+      "target": "source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies"
     },
     {
       "source": "mental-health",
@@ -6444,6 +6494,10 @@
     {
       "source": "source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt",
       "target": "qualitative-methods"
+    },
+    {
+      "source": "source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies",
+      "target": "trust"
     },
     {
       "source": "source-a-new-human-likeness-and-comfort-index-for-robot-movements-along-prescribed-paths",
@@ -7664,6 +7718,10 @@
     {
       "source": "source-from-interpretability-methods-to-interpretable-models",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail",
+      "target": "trust"
     },
     {
       "source": "source-from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction",
