@@ -1,13 +1,14 @@
 # Agentic Knowledgeable Self-Awareness
 
-**Summary**: A metacognitive faculty enabling AI agents to introspectively evaluate their knowledge state and dynamically select between fast, slow, or knowledge-augmented reasoning pathways.
+**Summary**: A metacognitive faculty enabling AI agents to introspectively evaluate their knowledge state and dynamically select between fast, slow, or knowledge-augmented reasoning pathways. This faculty is also explored in the context of user control over AI memory.
 
 **Sources**:
 - Agentic Knowledgeable Self-Awareness.md
 - Sheila Macrine_ An Agency Continuum_ From Carbon to Silicon, and Beyond (ECSU OIST).md
 - raw_event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents.md
+- raw_memctrl-do-users-have-control-over-their-agents-memory.md
 
-**Last updated**: 2026-10-10
+**Last updated**: 2026-12-12
 
 ---
 
@@ -16,6 +17,8 @@
 **Agentic Knowledgeable Self-Awareness** represents a major shift from rigid behaviorist agentic planning by giving AI agents explicit control over *how* and *when* to execute different reasoning strategies (source: Agentic Knowledgeable Self-Awareness.md). Rather than always executing a fixed sequence, an agent with this faculty introspectively monitors its situational competence, evaluates its own uncertainty, and selects the most appropriate reasoning modality.
 
 This faculty is crucial for developing more sophisticated conversational agents that can maintain persistent and personalized interactions. Novel memory frameworks, such as QGMem, organize past interactions into event-indexed units and consolidate them into dynamic memory traces (source: raw_event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents.md). These frameworks utilize query-aware graphs to form compact working memories, which enhance an agent's ability to retrieve relevant information, perform multi-hop reasoning, resolve conflicts, and generate answers, thereby creating more persistent and personalized conversational AI (source: raw_event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents.md).
+
+Furthermore, the ability of an agent to manage its own memory is a key aspect of its sophisticated functioning and user trust (source: raw_memctrl-do-users-have-control-over-their-agents-memory.md). Users actively seek to control AI memory, requesting that information be forgotten or disregarded. However, current AI memory systems and production chatbots demonstrate significant failures in reliably implementing these memory control instructions (source: raw_memctrl-do-users-have-control-over-their-agents-memory.md). A consistent trade-off exists between the utility of AI systems and their ability to provide robust memory control, with production chatbots failing to respect restricted information in a considerable percentage of evaluated cases (39.4%-64.7%) (source: raw_memctrl-do-users-have-control-over-their-agents-memory.md). Understanding and enhancing faithful memory control is vital for user trust and effective human-AI interaction (source: raw_memctrl-do-users-have-control-over-their-agents-memory.md).
 
 ### 1. Tripartite Reasoning Model (KnowSelf)
 Under the **KnowSelf** framework, reasoning is operationalized into three distinct pathways (source: Agentic Knowledgeable Self-Awareness.md):
@@ -61,7 +64,7 @@ Using active inference and the free energy principle, intelligence is defined as
 - **S0 (Systemic)**: No internal model of preferences. A mimic (e.g. current LLMs) that performs given tasks but lacks intrinsic homeostatic drives (source: Sheila Macrine_ An Agency Continuum_ From Carbon to Silicon, and Beyond (ECSU OIST).md).
 - **S1 (Sentient)**: Simple generative model of preferred internal states for homeostasis (e.g., a bacterium). It operates exclusively in the immediate present.
 - **S2 (Sophisticated)**: Capability for planning and "what-if" thinking, modeling outcomes across future states (e.g. corvids caching food).
-- **S3 (Sapient/Symbolic)**: Possesses theory of mind (models other agents' beliefs and intentions) and communicates via language and shared social norms (e.g., humans).
+- **S3 (Sapient/Symbolic)**: Possesses theory of mind (models other beliefs and intentions) and communicates via language and shared social norms (e.g., humans).
 - **S4 (Shared)**: Emergent, planetary-scale collective intelligence of networked S3 agents (humans and AI coordinating) (source: Sheila Macrine_ An Agency Continuum_ From Carbon to Silicon, and Beyond (ECSU OIST).md).
 
 ### 5. Spiky Signatures of Agency
@@ -77,3 +80,4 @@ Mapping different entities reveals distinct signatures across the nine dimension
 - [[metacognitive-agent-architectures]]
 - [[source-agency-continuum]]
 - [[source-event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents]]
+- [[source-memctrl-do-users-have-control-over-their-agents-memory]]

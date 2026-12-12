@@ -91,8 +91,9 @@
 - raw_classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring.md
 - raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md
 - raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md
+- raw_beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md
 
-**Last updated**: 2026-12-08
+**Last updated**: 2026-12-12
 
 ---
 
@@ -309,6 +310,8 @@ The current discourse surrounding artificial intelligence often falls into a deb
 **PhysioBind: Multimodal Alignment and Generation of Human Physiological and Motion Data**
 The PhysioBind system offers a novel approach to integrating diverse human data streams for enhanced AI understanding. It successfully aligns and generates data from 3D keypoints sequences, Electromyography (EMG), Inertial Measurement Unit (IMU), and text into a shared embedding space (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md). This multimodal fusion allows for cross-modal analysis and generation of human physiological and motion data. Crucially, PhysioBind incorporates Explainable AI (XAI) support, providing interpretable insights into human movement patterns and states (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md). The system employs advanced techniques, including unpaired cross-modal training, to overcome data scarcity challenges. Its strong performance in downstream tasks, matching or surpassing existing benchmarks, signifies its potential for applications requiring deep human-motion understanding in HRI contexts (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md).
 
+**Explainable AI and Abductive Reasoning**: Explainable AI (XAI) is paramount for building trust and enabling the adoption of complex AI systems. Abductive reasoning, a crucial component for generating understandable explanations, is known for its computational complexity. This research introduces a novel approach to improve the efficiency of abductive reasoning by bounding the maximum degree of variables within the knowledge base (source: raw_beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md). This degree-bounding strategy allows for a new algorithm that solves abduction in $c^n$ time for any fixed degree bound, a significant improvement over exhaustive search. For knowledge bases with a degree bound of 2, abduction can be solved even more efficiently in $1.3247^n$ time (source: raw_beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md). By making explanation generation more computationally feasible, these advancements directly contribute to more transparent and trustworthy human-AI and human-robot interactions.
+
 ## Related pages
 
 - [[human-robot-interaction]]
@@ -414,3 +417,4 @@ The PhysioBind system offers a novel approach to integrating diverse human data 
 - [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]]
 - [[source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support]]
 - [[source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction]]
+- [[source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning]]

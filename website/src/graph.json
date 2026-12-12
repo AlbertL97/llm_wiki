@@ -5,7 +5,7 @@
       "name": "Agentic Knowledgeable Self-Awareness",
       "val": 3,
       "group": 1,
-      "summary": "A metacognitive faculty enabling AI agents to introspectively evaluate their knowledge state and dynamically select between fast, slow, or knowledge-augmented reasoning pathways."
+      "summary": "A metacognitive faculty enabling AI agents to introspectively evaluate their knowledge state and dynamically select between fast, slow, or knowledge-augmented reasoning pathways. This faculty is also explored in the context of user control over AI memory."
     },
     {
       "id": "agentic-social-networks",
@@ -549,6 +549,13 @@
     {
       "id": "source-avcc-audio-visual-conversation-corpus-for-turn-taking-prediction-with-a-human-benchmark",
       "name": "AVCC: Audio-Visual Conversation Corpus for Turn-Taking Prediction with a Human Benchmark",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning",
+      "name": "Beating Exhaustive Search for Degree-Bounded Abductive Reasoning",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -1758,6 +1765,13 @@
       "summary": ""
     },
     {
+      "id": "source-memctrl-do-users-have-control-over-their-agents-memory",
+      "name": "MemCtrl: Do users have control over their agent's memory?",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-memfit-efficient-long-term-agentic-memory",
       "name": "MemFit: Efficient Long-Term Agentic Memory",
       "val": 1.5,
@@ -2928,6 +2942,10 @@
       "target": "source-event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents"
     },
     {
+      "source": "agentic-knowledgeable-self-awareness",
+      "target": "source-memctrl-do-users-have-control-over-their-agents-memory"
+    },
+    {
       "source": "agentic-social-networks",
       "target": "source-the-front-page-of-the-agent-internet"
     },
@@ -3728,6 +3746,10 @@
       "target": "source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail"
     },
     {
+      "source": "chatbots",
+      "target": "source-memctrl-do-users-have-control-over-their-agents-memory"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4046,6 +4068,14 @@
     {
       "source": "explainability",
       "target": "source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail"
+    },
+    {
+      "source": "explainability",
+      "target": "source-memctrl-do-users-have-control-over-their-agents-memory"
+    },
+    {
+      "source": "explainability",
+      "target": "source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning"
     },
     {
       "source": "human-ai-interaction",
@@ -4440,6 +4470,14 @@
       "target": "source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-memctrl-do-users-have-control-over-their-agents-memory"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning"
+    },
+    {
       "source": "human-robot-interaction",
       "target": "human-robot-interaction"
     },
@@ -4830,6 +4868,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning"
     },
     {
       "source": "introspective-awareness",
@@ -6980,6 +7022,10 @@
       "target": "chatbots"
     },
     {
+      "source": "source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning",
+      "target": "trust"
+    },
+    {
       "source": "source-bees-chatgpt-consciousness",
       "target": "chatbots"
     },
@@ -8285,6 +8331,10 @@
     },
     {
       "source": "source-medpress-a-multi-turn-benchmark-for-patient-pressure-induced-medical-sycophancy-in-llms",
+      "target": "trust"
+    },
+    {
+      "source": "source-memctrl-do-users-have-control-over-their-agents-memory",
       "target": "trust"
     },
     {

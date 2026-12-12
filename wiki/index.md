@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-11
+**Last updated**: 2026-12-12
 
 ## Orientation
 
@@ -52,6 +52,7 @@
 - [[source-bees-chatgpt-consciousness]] — Summary of the ScienceDaily article and trends in cognitive sciences on bees, ChatGPT, and structural indicators of consciousness.
 - [[source-behavioral-signatures-large-language-models]] — Summary of article outlining how Large Language Models exhibit unique, reproducible tendencies in communication style.
 - [[source-bencodic-a-large-scale-contextual-cyberbullying-corpus-for-bengali-political-news-discourse]] — Summary of BenCoDiC: A Large-Scale Contextual Cyberbullying Corpus for Bengali Political News Discourse FULL VERSION.
+- [[source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning]] — Summary of Beating Exhaustive Search for Degree-Bounded Abductive Reasoning.
 - [[source-beyond-large-language-models-a-mental-world-model-framework]] — Summary of Beyond Large Language Models: A Mental World Model Framework for Mental Modeling, Simulation, Evolution, and Interpretability.
 - [[source-beyond-proxy-metrics-mllms-as-human-surrogates-for-explainable-ai-evaluation]] — Summary of Beyond Proxy Metrics: MLLMs as Human Surrogates for Explainable AI Evaluation.
 - [[source-beyond-fluent-responses-finding-user-dissatisfaction-in-human-ai-interactions]] — Summary of Beyond Fluent Responses: Finding User Dissatisfaction in Human-AI Interactions.
@@ -182,6 +183,7 @@
 - [[source-medpress-a-multi-turn-benchmark-for-patient-pressure-induced-medical-sycophancy-in-llms]] — Summary of MedPRESS: A Multi-turn Benchmark for Patient-Pressure-Induced Medical Sycophancy in LLMs.
 - [[source-mental-health-risks-of-ai-companion-chatbots]] — Summary of The risks of AI companion chatbots as mental health support.
 - [[source-mental-models-in-human-ai-interaction-methods-and-challenges-in-the-generative-and-agentic-ai-era-workshop]] — Summary of [MM/AI] Mental Models in Human-AI Interaction: Methods and Challenges in the Generative and Agentic AI Era (Workshop).
+- [[source-memctrl-do-users-have-control-over-their-agents-memory]] — Summary of MemCtrl: Do users have control over their agent's memory?.
 - [[source-microsoft-trustworthy-ai]] — Summary of Microsoft's Trustworthy AI capabilities, covering Azure safety evaluations, groundedness correction, and confidential VMs.
 - [[source-mindeval2-clinically-grounded-patients-and-rubrics-for-evaluating-language-models-in-mental-health-support]] — Summary of MindEval2: Clinically Grounded Patients and Rubrics for Evaluating Language Models in Mental Health Support.
 - [[source-mind-the-accuracy-approval-gap-how-users-evaluate-sycophantic-ai-in-everyday-tasks]] — Summary of Mind the Accuracy-Approval Gap: How Users Evaluate Sycophantic AI in Everyday Tasks.

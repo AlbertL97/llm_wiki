@@ -5148,3 +5148,30 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-12 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_memctrl-do-users-have-control-over-their-agents-memory.md
+- raw/raw_beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-memctrl-do-users-have-control-over-their-agents-memory.md
+- wiki/chatbots.md
+- wiki/trust.md
+- wiki/human-ai-interaction.md
+- wiki/explainability.md
+- wiki/agentic-knowledgeable-self-awareness.md
+- wiki/source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md
+- wiki/human-robot-interaction.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "MemCtrl: Do users have control over their agent's memory?" and created summary page wiki/source-memctrl-do-users-have-control-over-their-agents-memory.md.
+- Ingested "Beating Exhaustive Search for Degree-Bounded Abductive Reasoning" and created summary page wiki/source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.
