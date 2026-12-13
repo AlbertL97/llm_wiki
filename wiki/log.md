@@ -5175,3 +5175,31 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-13 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md
+- raw/raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md
+- wiki/medical-ai.md
+- wiki/explainability.md
+- wiki/human-ai-interaction.md
+- wiki/measurement-tools.md
+- wiki/mental-health.md
+- wiki/source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md
+- wiki/chatbots.md
+- wiki/ai-companions.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Gender-Aware Explainable AI for Parkinson's Disease Detection from Speech: A Speaker-Level Re-evaluation with Bias Mitigation" and created summary page wiki/source-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md.
+- Ingested "Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction" and created summary page wiki/source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

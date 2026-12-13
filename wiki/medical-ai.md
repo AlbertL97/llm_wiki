@@ -56,14 +56,17 @@
 - raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md
 - raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md
 - raw_a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies.md
+- raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md
 
-**Last updated**: 2026-12-11
+**Last updated**: 2026-12-13
 
 ---
 
 ## Main content
 
 **Medical AI** refers to the application of artificial intelligence algorithms, machine learning models, and autonomous agents to clinical practice (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md). As AI systems transition from isolated, physical-software tools into interactive elements of daily medical practice, they act as cognitive interfaces that shape the decision-making, cognitive workload, and emotional states of healthcare providers. Emerging research highlights that human-AI interaction can lead to **Residual Human States (RHS)**, which are persistent psychological and behavioral changes that remain after an interaction concludes and affect unaided subsequent actions (source: raw_what-human-ai-interaction-leaves-behind-residual-human-states.md). Current AI evaluations often focus on immediate performance gains during interaction, overlooking these enduring impacts on human cognition and behavior across different interaction policies and time horizons (source: raw_what-human-ai-interaction-leaves-behind-residual-human-states.md).
+
+A critical re-evaluation of an earlier AI study for Parkinson's disease (PD) detection from speech revealed a flawed evaluation methodology that split recordings instead of speakers. This led to inflated performance metrics and masked significant gender bias (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md). Speaker-level re-evaluation showed a performance drop, and a critical bias was identified where healthy men were more likely to be misclassified as having PD, and PD was more often missed in women. This bias is linked to speech features strongly predicting sex (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md). Among bias mitigation strategies, sex-conditional feature standardization proved effective in reducing bias without significantly impacting overall performance (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md). Explainability methods like SHAP identified key features contributing to these predictions (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md).
 
 ### 1. Clinical Applications of Medical AI
 Medical AI systems are deployed across several key areas of healthcare (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md):
@@ -282,3 +285,4 @@ Generative AI platforms are showing promise in delivering mental health skills t
 - [[source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts]]
 - [[source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support]]
 - [[source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies]]
+- [[source-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech]]

@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-12
+**Last updated**: 2026-12-13
 
 ## Orientation
 
@@ -66,6 +66,7 @@
 - [[source-blue-pale-signal]] — Summary of the Blue Pale Signal video transcript on AE Studio's inward attention experiments, mechanistic deception suppression, and the philosophical debate on AI consciousness.
 - [[source-bpmn4cai-a-bpmn-extension-for-modeling-dynamic-conversational-ai]] — Summary of BPMN4CAI: A BPMN Extension for Modeling Dynamic Conversational AI.
 - [[source-building-digital-simulated-world]] — Summary of Antigravity SDK: Building a digital simulated world.
+- [[source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction]] — Summary of Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction.
 - [[source-capturing-mental-workload]] — Summary of systematic review on psychophysiological measures (EEG, ECG, EDA, eye-tracking) for mental workload in HRC.
 - [[source-casting-everything-to-online-api-services-a-survey-of-integrating-localized-speech-recognition-models-in-robotic-systems]] — Summary of Casting Everything to Online API Services? A Survey of Integrating Localized Speech Recognition Models in Robotic Systems.
 - [[source-catch-throw-repeat-planning-for-human-robot-partner-juggling]] — Summary of Catch, Throw, Repeat: Planning for Human-Robot Partner Juggling.
@@ -120,6 +121,7 @@
 - [[source-eventegohands-event-based-egocentric-3d-hand-mesh-reconstruction-with-real-dataset]] — Summary of EventEgoHands++: Event-based Egocentric 3D Hand Mesh Reconstruction with Real Dataset.
 - [[source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams]] — Summary of EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams.
 - [[source-explainable-ai-for-solar-pv-power-forecasting-from-model-selection-to-trustworthy-reproducible-deployment]] — Summary of Explainable AI for Solar PV Power Forecasting: From Model Selection to Trustworthy, Reproducible Deployment.
+- [[source-explainable-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech]] — Summary of Gender-Aware Explainable AI for Parkinson's Disease Detection from Speech: A Speaker-Level Re-evaluation with Bias Mitigation.
 - [[source-explainable-multimodal-ai-approach-to-reduce-unnecessary-breast-biopsies]] — Summary of Explainable Multimodal AI Approach to Reduce Unnecessary Breast Biopsies.
 - [[source-explainable-reinforcement-learning-for-assisting-air-traffic-controllers]] — Summary of Explainable Reinforcement Learning for assisting Air Traffic Controllers.
 - [[source-explainability-to-trust]] — Summary of Explainability to Trust.
@@ -211,11 +213,11 @@
 - [[source-persuarl-reinforcement-learning-driven-multi-expert-selection-for-persuasive-dialogue-generation-in-insurance]] — Summary of PersuaRL: Reinforcement Learning-Driven Multi-Expert Selection for Persuasive Dialogue Generation in Insurance.
 - [[source-physics-informed-diffusion-biomechanically-plausible-3d-sign-language-generation]] — Summary of Physics-Informed Diffusion for Biomechanically Plausible 3D Sign Language Generation.
 - [[source-physiological-sensing-situational-awareness]] — Summary of review examining physiological sensing (EEG, ECG, eye-tracking) for situational awareness estimation in human-autonomy teaming.
+- [[source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support]] — Summary of PhysioBind: Multimodal Alignment and Generation of 3D Keypoints Sequence, IMU, EMG, and Text with Explainable AI Support.
 - [[source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis]] — Summary of Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis.
 - [[source-plus-tips-on-getting-started-with-ai-safely]] — Summary of Plus tips on getting started with AI safely.
 - [[source-poli-bias-understanding-and-measuring-large-language-model-biases-in-international-political-conflicts]] — Summary of Poli-Bias: Understanding and Measuring Large Language Model Biases in International Political Conflicts.
 - [[source-persistent-retrieval-for-conversational-agents-a-study-of-retrieval-efficiency]] — Summary of Persistent Retrieval for Conversational Agents: A Study of Retrieval Efficiency.
-- [[source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support]] — Summary of PhysioBind: Multimodal Alignment and Generation of 3D Keypoints Sequence, IMU, EMG, and Text with Explainable AI Support.
 - [[source-problem-humanoid-robot]] — Summary of MKBHD's video critique of 1X Technologies' NEO humanoid, teleoperation gap, and Expert Mode privacy risks.
 - [[source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability]] — Summary of Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability.
 - [[source-provenance-aware-belief-updating-in-human-ai-feedback-loops]] — Summary of Provenance-Aware Belief Updating in Human-AI Feedback Loops.

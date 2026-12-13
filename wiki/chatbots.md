@@ -169,14 +169,19 @@
 - raw_a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies.md
 - raw_from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail.md
 - raw_memctrl-do-users-have-control-over-their-agents-memory.md
+- raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md
 
-**Last updated**: 2026-12-12
+**Last updated**: 2026-12-13
 
 ---
 
 ## Main content
 
 **Chatbots** (or conversational agents) are software applications engineered to simulate human-like conversations using natural language processing (NLP), speech synthesis, and Large Language Models (LLMs) (sources: From robots to chatbots_ unveiling the dynamics of human-AI interaction.md; Message Humanness as a Predictor of AI’s Perception as Human_ Secondary Data Analysis of the HeartBot Study.md). As these systems transition from simple, rule-based information retrieval engines into advanced, generative dialogue systems, they are increasingly integrated into customer service, education, mental health support, and clinical care. The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dynamics of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Research into AI companions specifically examines the emotional vulnerability users may experience and its impact on their overall well-being (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).
+
+### Real-Time Communication and AI-Native Interaction Stacks
+
+Emerging research introduces **Cadence**, an AI-native real-time communication stack designed to redefine human-AI interaction (source: raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md). This system moves beyond traditional turn-based dialogues to enable continuous, full-duplex conversations, conceptualizing the AI as a dynamic, stateful middlebox within a human-centric feedback loop (source: raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md). Cadence optimizes communication by coordinating network transport, model serving, and playback control across stages, leading to significant improvements in responsiveness and AI accuracy (source: raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md). Key achievements include reductions in playback deadline misses by up to 49.0% and improvements in model accuracy by up to 57.1%, while maintaining low response latency (source: raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md). This development has profound implications for creating more natural and engaging AI companions and enhancing the overall user experience in various AI applications (source: raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md).
 
 ### User Control Over AI Memory
 
@@ -389,3 +394,4 @@ Consumer-facing health chatbots, particularly those for symptom assessment, ofte
 *   [[source-a-multimodal-interaction-design-agenda-for-future-remote-patient-care-technologies]]
 *   [[source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail]]
 *   [[source-memctrl-do-users-have-control-over-their-agents-memory]]
+*   [[source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction]]
