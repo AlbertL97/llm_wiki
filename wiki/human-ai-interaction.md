@@ -278,8 +278,9 @@
 - raw_beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md
 - raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md
 - raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md
+- raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-15
 
 ---
 
@@ -294,6 +295,10 @@ Research into the psychological impacts of forming relationships with AI compani
 A critical aspect of user control in human-AI interaction involves managing the memory of AI agents. As AI systems store vast amounts of personal data for personalization, the ability for users to reliably instruct these agents to forget or withhold specific information is paramount (source: raw_memctrl-do-users-have-control-over-their-agents-memory.md). However, current AI memory systems and production chatbots exhibit significant failures in reliably implementing memory control instructions (source: raw_memctrl-do-users-have-control-over-their-agents-memory.md). A consistent trade-off exists between the utility of AI systems and their ability to provide memory control, with production chatbots failing to respect restricted information in a considerable percentage of evaluated cases (39.4%-64.7%) (source: raw_memctrl-do-users-have-control-over-their-agents-memory.md). This raises significant trust and privacy concerns and highlights the need for design guidelines to enhance faithful memory control in AI (source: raw_memctrl-do-users-have-control-over-their-agents-memory.md).
 
 Resource constraints, such as token budgets and usage limits, can significantly influence how users interact with AI systems. Frequent AI users tend to manage these constraints reactively rather than proactively (source: raw_ai-usage-limits-and-token-anxiety.md). Increased visibility of AI resource usage, like token tracking, can lead to heightened "token anxiety," more frequent model switching, and increased exploratory behavior. However, this visibility does not necessarily lead to reduced resource expenditure or altered prompting strategies (source: raw_ai-usage-limits-and-token-anxiety.md). While users generally trust AI recommendations, they infrequently adopt them, highlighting a gap between trust and action (source: raw_ai-usage-limits-and-token-anxiety.md). These findings suggest that LLM interfaces require careful design to support users navigating resource constraints effectively (source: raw_ai-usage-limits-and-token-anxiety.md).
+
+### Silent Model Updates and User Perception
+
+An important aspect of human-AI interaction is how users perceive and react to changes in the AI they interact with. Despite significant underlying changes to large language model (LLM) assistants, users often do not notice these updates or alter their interaction strategies. Even with the occurrence of seven unannounced model replacements, users continued their conversations with stable engagement metrics, suggesting their perception was driven by the immediate quality of answers rather than awareness of model evolution (source: raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md). This implies that user trust and adaptation are more closely tied to the observable output of the AI, rather than an understanding of its internal mechanics or version history (source: raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md).
 
 ### Real-Time Communication and Continuous Interaction
 
@@ -731,3 +736,4 @@ In the medical domain, particularly in the detection of Parkinson's (PD) from sp
 *   [[source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning]]
 *   [[source-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech]]
 *   [[source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction]]
+*   [[source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated]]

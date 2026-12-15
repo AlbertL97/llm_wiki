@@ -5203,3 +5203,31 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-15 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md
+- raw/raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md
+- wiki/human-robot-interaction.md
+- wiki/chatbots.md
+- wiki/source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md
+- wiki/human-ai-interaction.md
+- wiki/trust.md
+- wiki/explainability.md
+- wiki/persuasion-and-influence.md
+- wiki/measurement-tools.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution" and created summary page wiki/source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md.
+- Ingested "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated" and created summary page wiki/source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

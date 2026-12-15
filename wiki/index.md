@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-15
 
 ## Orientation
 
@@ -175,6 +175,7 @@
 - [[source-knowledge-guided-agentic-framework-mitigating-patient-context-ambiguity-health-queries]] — Summary of A knowledge-guided agentic framework for mitigating patient-context ambiguity in health queries.
 - [[source-language-assumes-consciousness]] — Summary of Gerad Meilan's video transcript on non-dual SVO syntax, Hopi process grammar, E-Prime, geocentric orientations, Sphoṭa theory, and conscious realism.
 - [[source-layered-security-framework-against-prompt-injection-in-rag-based-chatbots]] — Summary of A Layered Security Framework Against Prompt Injection in RAG-Based Chatbots.
+- [[source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution]] — Summary of LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution.
 - [[source-llm-council-synthetic-cognitive-systems]] — Summary of article on Simple Multi-Model Consensus (LLM-councils) evolving into tailored synthetic cognitive systems.
 - [[source-llm-mediated-human-ai-interaction-in-search-and-rescue-impact-of-expertise-on-attentional-allocation]] — Summary of LLM-Mediated Human-AI Interaction in Search and Rescue: Impact of Expertise on Attentional Allocation.
 - [[source-long-term-measurements-towards-a-longitudinal-understanding-of-human-ai-interactions]] — Summary of Long-term Measurements: Towards a Longitudinal Understanding of Human-AI Interactions.
@@ -309,6 +310,7 @@
 - [[source-why-ai-will-replace-your-therapist]] — Summary of HealthyGamerGG clinical panel comparing human psychotherapeutic diagnostics against ChatGPT's validation.
 - [[source-will-ai-mess-my-rtl-a-snapshot-based-approach-to-verifying-ai-written-rtl]] — Summary of Will AI mess my RTL? A snapshot-based approach to verifying AI-written RTL.
 - [[source-wise-machines-metacognition]] — Summary of the wise machines paper detailing the smartness vs. wisdom framework, input-seeking, and outcome-monitoring.
+- [[source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated]] — Summary of Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated.
 - [[source-xalign-a-human-centric-visual-analytics-approach-to-understanding-ai-explanations]] — Summary of XALIGN: A Human-centric Visual Analytics Approach to Understanding AI Explanations.
 - [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]] — Summary of Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring.
 - [[source-ai-usage-limits-and-token-anxiety]] — Summary of AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations.

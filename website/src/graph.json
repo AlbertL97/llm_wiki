@@ -1702,6 +1702,13 @@
       "summary": ""
     },
     {
+      "id": "source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution",
+      "name": "LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-llm-council-synthetic-cognitive-systems",
       "name": "Synthetic Cognitive Systems and the Evolution of LLM-Councils",
       "val": 1.5,
@@ -2906,6 +2913,13 @@
       "summary": ""
     },
     {
+      "id": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated",
+      "name": "Source Summary: Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-xai-evaluation-cards-a-practical-method-for-designing-human-centred-xai-evaluations",
       "name": "XAI Evaluation Cards: A Practical Method for Designing Human-Centred XAI Evaluations",
       "val": 1.5,
@@ -3772,6 +3786,14 @@
       "target": "source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction"
     },
     {
+      "source": "chatbots",
+      "target": "source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4102,6 +4124,10 @@
     {
       "source": "explainability",
       "target": "source-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech"
+    },
+    {
+      "source": "explainability",
+      "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
     },
     {
       "source": "human-ai-interaction",
@@ -4512,6 +4538,10 @@
       "target": "source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
+    },
+    {
       "source": "human-robot-interaction",
       "target": "human-robot-interaction"
     },
@@ -4906,6 +4936,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution"
     },
     {
       "source": "introspective-awareness",
@@ -5362,6 +5396,10 @@
     {
       "source": "measurement-tools",
       "target": "source-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
     },
     {
       "source": "medical-ai",
@@ -6334,6 +6372,10 @@
     {
       "source": "persuasion-and-influence",
       "target": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models"
+    },
+    {
+      "source": "persuasion-and-influence",
+      "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
     },
     {
       "source": "qualitative-methods",
@@ -8274,6 +8316,10 @@
     {
       "source": "source-layered-security-framework-against-prompt-injection-in-rag-based-chatbots",
       "target": "trust"
+    },
+    {
+      "source": "source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution",
+      "target": "human-ai-interaction"
     },
     {
       "source": "source-llm-council-synthetic-cognitive-systems",

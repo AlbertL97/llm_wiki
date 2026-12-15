@@ -55,7 +55,7 @@
 - raw_long-term-measurements-towards-a-longitudinal-understanding-of-human-ai-interactions.md
 - raw_delusioneval-measuring-delusion-linked-behaviors-in-ai-chatbots.md
 - raw_benchmarking-the-benchmarks-evaluating-benchmarks-for-conversational-agents.md
-- raw_echo-a-locally-deployable-agentic-health-assistant-with-temporal-memory-safety-guardrails-and-speech-assessment.md
+- raw_echo-a-locally-deployable-agent-ic-health-assistant-with-temporal-memory-safety-guardrails-and-speech-assessment.md
 - raw_user-perception-of-digital-product-advisors-adapting-to-their-knowledge-levels.md
 - raw_from-values-to-benchmarks-evaluating-large-language-models-for-governmental-use-in-dutch.md
 - raw_circuitreason-1k-benchmarking-long-horizon-visual-to-symbolic-reasoning-in-electrical-circuits.md
@@ -170,14 +170,20 @@
 - raw_from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail.md
 - raw_memctrl-do-users-have-control-over-their-agents-memory.md
 - raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md
+- raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md
+- raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-15
 
 ---
 
 ## Main content
 
 **Chatbots** (or conversational agents) are software applications engineered to simulate human-like conversations using natural language processing (NLP), speech synthesis, and Large Language Models (LLMs) (sources: From robots to chatbots_ unveiling the dynamics of human-AI interaction.md; Message Humanness as a Predictor of AI’s Perception as Human_ Secondary Data Analysis of the HeartBot Study.md). As these systems transition from simple, rule-based information retrieval engines into advanced, generative dialogue systems, they are increasingly integrated into customer service, education, mental health support, and clinical care. The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dynamics of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Research into AI companions specifically examines the emotional vulnerability users may experience and its impact on their overall well-being (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).
+
+### Silent Model Updates and User Perception
+
+A notable aspect of user interaction with AI assistants, particularly LLM-based chatbots, concerns their awareness of underlying model updates. Research indicates that users rarely detect or adapt their interaction strategies when the AI assistant's model is silently updated, even when these updates result in significant changes to its responses (source: raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md). Users tend to focus on the immediate quality and nature of the AI's answers rather than an awareness of the underlying model's evolving capabilities (source: raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md). Core engagement metrics, such as conversation continuation rates, remain largely unchanged after these silent updates, suggesting that users perceive the assistant's utility consistently regardless of the model version (source: raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md). Past user experience with previous AI versions does not appear to enable users to distinguish between different underlying models or significantly alter their interaction patterns with updated versions (source: raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md). However, analyses of the AI's response content have proven effective in identifying the timing of these silent updates (source: raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md). These findings highlight that users adapt to the functional output of AI assistants, rather than to the underlying system architecture, with implications for understanding user trust, adaptation, and the subtle shifts in user experience that can occur without explicit user awareness (source: raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md).
 
 ### Real-Time Communication and AI-Native Interaction Stacks
 
@@ -380,6 +386,17 @@ A significant concern in healthcare is the impact of AI-driven advice on patient
 
 Consumer-facing health chatbots, particularly those for symptom assessment, often depend on idealized patient simulations for development and validation (source: raw_the-complexities-of-patient-centred-conversational-artificial-intelligence.md). However, analysis of real patient-chatbot interactions reveals substantial variability in communication patterns and emotional expression among users (source: raw_the-complexities-of-patient-centred-conversational-artificial-intelligence.md). Creating a patient simulator that models clinical content, emotional state, conversational strategy, and communication style is crucial. In evaluations, human graders could barely differentiate between simulated and real patient conversations (55% accuracy), highlighting the sophistication of such models (source: raw_the-complexities-of-patient-centred-conversational-artificial-intelligence.md). Crucially, when evaluating the triage accuracy of LLMs across various patient personae, the communication style of the patient significantly impacted the outcomes (source: raw_the-complexities-of-patient-centred-conversational-artificial-intelligence.md). This under-
 
+### LinkAgent 1.0: Bridging Continuous Interaction and Long-Horizon Execution
+
+Robots operating in real-world environments must adeptly manage continuous interactions with multiple users, adapt to evolving task requirements, and execute long-horizon tasks that involve environmental feedback. Key challenges include accurately attributing multi-user requirements amidst speaker switching and interruptions, maintaining conversational threads, and tracking task dependencies and mid-task adaptations in complex execution scenarios (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md).
+
+To address these challenges, the **LinkAgent 1.0** framework has been introduced. This embodied multi-agent system integrates continuous human-robot interaction with long-horizon embodied task execution through two primary agents (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md):
+
+*   The **Omni Agent** is responsible for tracking associations between users, topics, and tasks. It accurately attributes multi-user requirements, resumes interrupted conversational threads, and routes subsequent user inputs to appropriate active tasks (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md).
+*   The **Task Agent** manages the long-horizon execution as a hierarchical task graph. It enables dynamic replanning of actions based on visual observations, task memory, and goal verification, and feeds execution status back to inform subsequent dialogue (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md).
+
+LinkAgent 1.0 has demonstrated strong performance across various benchmarks. In voice interaction, it achieved 79.12% on FDB v3 and 85.00% timing recall on RealTalk-CN, outperforming models like Gemini Live and Qwen3.8 Omni Flash Realtime, respectively (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). For voice-based service tasks, it reached an average success rate of 58.11% on $τ^2$-Bench Voice and VitaBench, surpassing the integrated baseline Qwen-Audio-Agent (52.14%) (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). In long-horizon embodied tasks, it achieved success rates of 31.67% on Navigate-and-Report and 36.11% on Fetch-and-Deliver in TARSphere-Bench, outperforming previous baselines (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). The framework's practical viability has been validated through deployments on a humanoid robot in hotel reception and guided tour scenarios, showcasing its real-time capability to coordinate continuous interaction with complex task execution (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). This advancement represents a significant step towards creating more capable and interactive robots that can effectively integrate natural language interaction with embodied tasks (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md).
+
 ---
 
 ## Related pages
@@ -395,3 +412,5 @@ Consumer-facing health chatbots, particularly those for symptom assessment, ofte
 *   [[source-from-predicting-to-deciding-a-causal-agentic-framework-for-conversational-intervention-analysis-in-retail]]
 *   [[source-memctrl-do-users-have-control-over-their-agents-memory]]
 *   [[source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction]]
+*   [[source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution]]
+*   [[source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated]]
