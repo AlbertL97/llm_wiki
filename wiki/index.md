@@ -245,6 +245,7 @@
 - [[source-sejnowski-consciousness]] — Summary of Terry Sejnowski's Eye on AI interview on Boltzmann machines, cortex-only LLMs, and lack of self-generating activity.
 - [[source-shape-ai-healthcare]] — Summary of medRxiv preprint on the development and validation of the SHAPE-AI clinical survey.
 - [[source-simxai-a-simple-drop-in-layer-increases-interaction-quality-and-understanding-in-conversational-xai]] — Summary of SimXAI: A Simple Drop-in Layer Increases Interaction Quality and Understanding in Conversational XAI.
+- [[source-socialbut-not-too-social-robots-gating-human-social-behavior]] — Summary of Social but Not Too Social: What Robots Reveal About the Gating of Human Social Behavior.
 - [[source-socialrl-refining-llms-social-intelligence-through-multi-turn-reinforcement-learning-and-reward-design]] — Summary of SocialRL: Refining LLMs' Social Intelligence through Multi-turn Reinforcement Learning and Reward Design.
 - [[source-softbank-robotics-home]] — Summary of SoftBank Robotics Home landing page discussing cobotics service integration and employee—customer experience.
 - [[source-source-agentic-knowledgeable-self-awareness]] — Summary of the article on agentic self-awareness, KnowSelf framework, ALPC logic, and metacognitive feedback loops.

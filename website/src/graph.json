@@ -1786,6 +1786,13 @@
       "summary": ""
     },
     {
+      "id": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots",
+      "name": "Source Summary: Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-medpress-a-multi-turn-benchmark-for-patient-pressure-induced-medical-sycophancy-in-llms",
       "name": "MedPRESS: A Multi-turn Benchmark for Patient-Pressure-Induced Medical Sycophancy in LLMs",
       "val": 1.5,
@@ -2320,6 +2327,13 @@
     {
       "id": "source-simxai-a-simple-drop-in-layer-increases-interaction-quality-and-understanding-in-conversational-xai",
       "name": "SimXAI: A Simple Drop-in Layer Increases Interaction Quality and Understanding in Conversational XAI",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-social-but-not-too-social-robots-gating-human-social-behavior",
+      "name": "Social but Not Too Social: What Robots Reveal About the Gating of Human Social Behavior",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3405,6 +3419,14 @@
       "target": "source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction"
     },
     {
+      "source": "ai-companions",
+      "target": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots"
+    },
+    {
+      "source": "ai-companions",
+      "target": "source-social-but-not-too-social-robots-gating-human-social-behavior"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -3749,6 +3771,14 @@
       "target": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction"
     },
     {
+      "source": "anthropomorphism",
+      "target": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots"
+    },
+    {
+      "source": "anthropomorphism",
+      "target": "source-social-but-not-too-social-robots-gating-human-social-behavior"
+    },
+    {
       "source": "chatbots",
       "target": "chatbots"
     },
@@ -3803,6 +3833,10 @@
     {
       "source": "chatbots",
       "target": "source-confidence-routed-cascades-for-llm-prompt-detection"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots"
     },
     {
       "source": "explainability",
@@ -4561,6 +4595,14 @@
       "target": "source-confidence-routed-cascades-for-llm-prompt-detection"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-social-but-not-too-social-robots-gating-human-social-behavior"
+    },
+    {
       "source": "human-robot-interaction",
       "target": "human-robot-interaction"
     },
@@ -4959,6 +5001,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-social-but-not-too-social-robots-gating-human-social-behavior"
     },
     {
       "source": "introspective-awareness",
@@ -5957,6 +6003,10 @@
       "target": "source-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech"
     },
     {
+      "source": "mental-health",
+      "target": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots"
+    },
+    {
       "source": "metacognitive-agent-architectures",
       "target": "source-agentic-knowledgeable-self-awareness"
     },
@@ -6395,6 +6445,10 @@
     {
       "source": "persuasion-and-influence",
       "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
+    },
+    {
+      "source": "persuasion-and-influence",
+      "target": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots"
     },
     {
       "source": "qualitative-methods",
@@ -8437,6 +8491,10 @@
       "target": "trust"
     },
     {
+      "source": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots",
+      "target": "trust"
+    },
+    {
       "source": "source-medpress-a-multi-turn-benchmark-for-patient-pressure-induced-medical-sycophancy-in-llms",
       "target": "human-ai-interaction"
     },
@@ -9079,6 +9137,10 @@
     {
       "source": "source-simxai-a-simple-drop-in-layer-increases-interaction-quality-and-understanding-in-conversational-xai",
       "target": "chatbots"
+    },
+    {
+      "source": "source-social-but-not-too-social-robots-gating-human-social-behavior",
+      "target": "trust"
     },
     {
       "source": "source-softbank-robotics-home",

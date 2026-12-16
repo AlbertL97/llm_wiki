@@ -5253,3 +5253,32 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-16 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md
+- raw/raw_social-but-not-too-social-robots-gating-human-social-behavior.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-mechanistic-understanding-delusional-belief-formation-ai-chatbots.md
+- wiki/chatbots.md
+- wiki/human-ai-interaction.md
+- wiki/mental-health.md
+- wiki/trust.md
+- wiki/anthropomorphism.md
+- wiki/persuasion-and-influence.md
+- wiki/ai-companions.md
+- wiki/source-social-but-not-too-social-robots-gating-human-social-behavior.md
+- wiki/human-robot-interaction.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study" and created summary page wiki/source-mechanistic-understanding-delusional-belief-formation-ai-chatbots.md.
+- Ingested "Social but Not Too Social: What Robots Reveal About the Gating of Human Social Behavior" and created summary page wiki/source-social-but-not-too-social-robots-gating-human-social-behavior.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

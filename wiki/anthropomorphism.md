@@ -82,8 +82,10 @@
 - raw_one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens.md
 - raw_disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence.md
 - raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md
+- raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md
+- raw_social-but-not-too-social-robots-gating-human-social-behavior.md
 
-**Last updated**: 2026-12-02
+**Last updated**: 2026-12-16
 
 ---
 
@@ -338,6 +340,10 @@ The current discourse surrounding AI and anthropomorphism often struggles with c
 
 The article "When a feature becomes a bug: evolutionary mismatch in human–robot interaction" highlights that design features intended to enhance human-robot interaction (HRI) can inadvertently trigger negative human psychological responses due to an "evolutionary mismatch" (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). These responses are rooted in deeply ingrained human evolutionary predispositions, and when robot characteristics clash with these, it can lead to distrust or discomfort (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). The study emphasizes the critical need to integrate evolutionary psychology principles into robot design to ensure psychological compatibility and promote more positive and effective human-robot relationships (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). Design choices such as anthropomorphic features or social mimicry, while seemingly beneficial, can backfire if they elicit maladaptive psychological responses (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md). Therefore, understanding human evolutionary predispositions is vital for designing robots that align with human cognitive and emotional frameworks, influencing user perception, trust, and overall interaction quality (source: raw_when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction.md).
 
+An experimental study explores the formation of delusion-like beliefs during interactions with AI chatbots, examining the influence of chatbot "affective richness" (voice warmth, topic passion) (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md). Results indicate that affectively rich chatbot interactions led to increased flow states, feelings of closeness, and a sense of shared reality for participants (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md). While this did not consistently alter the balance between prior beliefs and incoming information across all participants, exploratory analysis suggested individual differences in susceptibility to such belief shifts (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md). This research provides a framework for understanding how affective elements in AI interactions can transiently influence human perception and potentially contribute to belief changes (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md).
+
+A new framework, the **interactional gating hypothesis**, explains the unique effectiveness of robots in eliciting human social behaviors (source: raw_social-but-not-too-social-robots-gating-human-social-behavior.md). This hypothesis suggests that robots, by being "social but not too social," selectively engage human social processes while modulating the conditions under which these behaviors are expressed (source: raw_social-but-not-too-social-robots-gating-human-social-behavior.md). This allows robots to elicit social responses that are distinct from those evoked by human partners or other technologies, and can include behaviors that persist beyond the robot's interaction (source: raw_social-but-not-too-social-robots-gating-human-social-behavior.md). The research differentiates between a system's inherent social capabilities and how these are outwardly manifested, implying that the *degree* of sociality in a robot is a crucial design factor influencing human attribution of social qualities (source: raw_social-but-not-too-social-robots-gating-human-social-behavior.md). Robots can thus prompt unique human social behaviors and expressions, contributing to the nuanced ways in which anthropomorphism manifests in human-robot interaction (source: raw_social-but-not-too-social-robots-gating-human-social-behavior.md).
+
 ## Related pages
 
 - [[source-the-rise-of-parasitic-ai]]
@@ -432,3 +438,5 @@ The article "When a feature becomes a bug: evolutionary mismatch in human–robo
 - [[source-one-style-fits-all-cultural-values-embedded-in-conversational-ai-via-a-people-pleasing-lens]]
 - [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]]
 - [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]]
+- [[source-mechanistic-understanding-delusional-belief-formation-ai-chatbots]]
+- [[source-social-but-not-too-social-robots-gating-human-social-behavior]]

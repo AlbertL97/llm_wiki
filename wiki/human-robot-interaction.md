@@ -93,8 +93,9 @@
 - raw_what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction.md
 - raw_beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md
 - raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md
+- raw_social-but-not-too-social-robots-gating-human-social-behavior.md
 
-**Last updated**: 2026-12-15
+**Last updated**: 2026-12-16
 
 ---
 
@@ -317,6 +318,9 @@ The PhysioBind system offers a novel approach to integrating diverse human data 
 Robots operating in real-world service contexts face challenges in managing continuous, multi-user interactions, adapting to evolving task requirements, and executing long-horizon tasks that involve environmental feedback. Issues such as speaker switching, misattributed requirements due to interruptions, lost topics, and difficulties in tracking task dependencies, adapting mid-task, and verifying goals in long-execution scenarios are significant hurdles (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md).
 To address these challenges, **LinkAgent 1.0** has been developed as an embodied multi-agent framework. It comprises two core agents: the **Omni Agent**, which tracks associations between users, topics, and tasks to ensure accurate requirement attribution, resume interrupted threads, and route inputs appropriately, and the **Task Agent**, which manages long-horizon execution through a hierarchical task graph, enabling dynamic replanning based on observations and goal verification, and feeding execution status back to inform dialogue (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md).
 LinkAgent 1.0 demonstrates superior performance in voice interaction benchmarks, outperforming models like Gemini Live and Qwen3.8 Omni Flash Realtime (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). It also achieves higher success rates in voice-based service tasks and long-horizon embodied tasks compared to existing baselines such as Codex, OpenClaw, and PhyAgentOS (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). Practical validation through deployment on the AgiBot A3 Ultra humanoid robot in hotel and guided tour scenarios highlights its real-world viability for coordinating continuous interaction with long-horizon execution in real-time (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). This framework represents a significant advancement in developing more capable and interactive robots by effectively integrating natural language interaction with complex embodied task execution (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md).
+
+**Social but Not Too Social: The Interactional Gating Hypothesis**
+The **interactional gating hypothesis** offers a new perspective on why robots are uniquely effective in eliciting human social behaviors. This hypothesis suggests that robots, by striking a balance of being "social but not too social," selectively engage human social processes while also modulating the conditions under which these behaviors are expressed (source: raw_social-but-not-too-social-robots-gating-human-social-behavior.md). This nuanced approach allows robots to elicit social responses that differ from those evoked by human partners or other technologies, and importantly, can lead to social behaviors that persist even after the interaction with the robot has ended (source: raw_social-but-not-too-social-robots-gating-human-social-behavior.md). This framework helps differentiate between a system's inherent social capabilities and its actual behavioral expression, providing valuable insights for understanding the mechanisms of human social behavior, assessing the social capacities of AI and robots, and designing systems that can effectively facilitate human social expression (source: raw_social-but-not-too-social-robots-gating-human-social-behavior.md).
 
 ### 1. HRI in Emergency and Disaster Response
 Emergency response (ER) and disaster recovery settings represent high-stress environments that stress-test human-robot cooperation:
@@ -568,3 +572,4 @@ The PhysioBind system offers a novel approach to integrating diverse human data 
 - [[source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction]]
 - [[source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning]]
 - [[source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution]]
+- [[source-social-but-not-too-social-robots-gating-human-social-behavior]]
