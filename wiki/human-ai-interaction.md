@@ -279,8 +279,9 @@
 - raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md
 - raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md
 - raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md
+- raw_confidence-routed-cascades-for-llm-prompt-detection.md
 
-**Last updated**: 2026-12-15
+**Last updated**: 2026-12-16
 
 ---
 
@@ -628,6 +629,10 @@ A novel framework has been introduced that integrates causal inference technique
 
 In the medical domain, particularly in the detection of Parkinson's (PD) from speech, explainable AI (XAI) plays a crucial role in ensuring fairness and transparency. A re-evaluation of a prior study revealed significant flaws in its original methodology, which used speaker-independent evaluation and masked considerable gender bias (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md). The re-analysis showed that healthy men were more prone to misclassification as having PD, while PD was more often missed in women (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md). This bias was linked to speech features strongly correlating with sex (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md). To mitigate this bias, **sex-conditional feature standardization** proved effective, reducing the equalized-odds difference without significantly impacting overall model performance (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md). Explainability was achieved using SHAP attributions, which identified key features contributing to the predictions (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md). This work underscores the importance of rigorous speaker-level evaluation and bias mitigation strategies when developing AI for healthcare applications to ensure equitable and trustworthy human-AI interaction (source: raw_gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech.md).
 
+### Confidence-Routed Cascades for LLM Prompt Detection
+
+Ensuring the safety and reliability of human-AI interaction, particularly with large language models (LLMs), necessitates robust methods for detecting harmful or malicious prompts. A novel two-stage cascade system has been developed that leverages a lightweight encoder model (UltraBERT-150M) to efficiently assess most prompts. Prompts with low confidence scores from the encoder are then deferred to a more powerful, but slower and costlier, LLM-based model (JEV) for final determination (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md). This confidence-routed approach significantly reduces latency and operational costs while maintaining or even improving detection accuracy for unsafe and jailbreak prompts (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md). The system demonstrated substantial performance gains, with an F1 score increase of up to 84.8 compared to the encoder alone (79.8), and matched the LLM-based model's performance (81.0) with a modest deferral budget (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md). Furthermore, this method achieved a 6.6x reduction in mean prompt latency and showed marked improvements in detecting jailbreak prompts, particularly when relying on the encoder's confidence signal for deferral (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md). These advancements are critical for building safer and more efficient LLM-powered applications, enhancing trust in human-AI interactions (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md).
+
 ## Related pages
 
 *   [[human-ai-interaction]]
@@ -737,3 +742,4 @@ In the medical domain, particularly in the detection of Parkinson's (PD) from sp
 *   [[source-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech]]
 *   [[source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction]]
 *   [[source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated]]
+*   [[source-confidence-routed-cascades-for-llm-prompt-detection]]

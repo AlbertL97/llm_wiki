@@ -172,14 +172,19 @@
 - raw_cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction.md
 - raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md
 - raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md
+- raw_confidence-routed-cascades-for-llm-prompt-detection.md
 
-**Last updated**: 2026-12-15
+**Last updated**: 2026-12-16
 
 ---
 
 ## Main content
 
 **Chatbots** (or conversational agents) are software applications engineered to simulate human-like conversations using natural language processing (NLP), speech synthesis, and Large Language Models (LLMs) (sources: From robots to chatbots_ unveiling the dynamics of human-AI interaction.md; Message Humanness as a Predictor of AI’s Perception as Human_ Secondary Data Analysis of the HeartBot Study.md). As these systems transition from simple, rule-based information retrieval engines into advanced, generative dialogue systems, they are increasingly integrated into customer service, education, mental health support, and clinical care. The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dynamics of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Research into AI companions specifically examines the emotional vulnerability users may experience and its impact on their overall well-being (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md).
+
+### Secure and Efficient Prompt Detection for Chatbots
+
+Ensuring the safety and security of chatbot interactions is paramount, particularly in preventing the propagation of unsafe or malicious prompts. A novel approach introduces a **confidence-routed cascade system** designed for fast and robust detection of unsafe and jailbreak prompts (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md). This system utilizes a lightweight encoder model (UltraBERT-150M) to quickly assess the majority of prompts. Only those prompts that receive low confidence scores from the encoder are then passed to a more powerful, but computationally intensive, LLM-based classifier (JEV) for further analysis (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md). This cascading architecture significantly reduces latency and operational costs while maintaining high detection accuracy. The system demonstrated a notable increase in F1 score, achieving up to 84.8% compared to the encoder alone (79.8%) and matching or exceeding the LLM-based model's performance (81.0%) with a 10% deferral budget (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md). This approach led to a 6.6-fold reduction in mean prompt latency and showed substantial improvements in detecting jailbreak prompts, especially when deferrals were guided by low encoder confidence (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md). These findings highlight the effectiveness of confidence signals in guiding prompt analysis and underscore the potential for efficient guardrail design in conversational AI (source: raw_confidence-routed-cascades-for-llm-prompt-detection.md).
 
 ### Silent Model Updates and User Perception
 
@@ -414,3 +419,4 @@ LinkAgent 1.0 has demonstrated strong performance across various benchmarks. In 
 *   [[source-cadence-rethinking-real-time-communication-for-full-duplex-omni-model-interaction]]
 *   [[source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution]]
 *   [[source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated]]
+*   [[source-confidence-routed-cascades-for-llm-prompt-detection]]

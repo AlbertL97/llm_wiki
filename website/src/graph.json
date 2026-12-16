@@ -813,6 +813,13 @@
       "summary": ""
     },
     {
+      "id": "source-confidence-routed-cascades-for-llm-prompt-detection",
+      "name": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-conscious-turing-machine",
       "name": "Source: The Conscious Turing Machine (CTM), a formally defined Theoretical model of Consciousness",
       "val": 1.5,
@@ -3794,6 +3801,10 @@
       "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
     },
     {
+      "source": "chatbots",
+      "target": "source-confidence-routed-cascades-for-llm-prompt-detection"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4128,6 +4139,10 @@
     {
       "source": "explainability",
       "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
+    },
+    {
+      "source": "explainability",
+      "target": "source-confidence-routed-cascades-for-llm-prompt-detection"
     },
     {
       "source": "human-ai-interaction",
@@ -4540,6 +4555,10 @@
     {
       "source": "human-ai-interaction",
       "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-confidence-routed-cascades-for-llm-prompt-detection"
     },
     {
       "source": "human-robot-interaction",
@@ -7360,6 +7379,10 @@
     {
       "source": "source-conceptsmile-auditing-the-trustworthiness-of-concept-based-explainable-ai",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-confidence-routed-cascades-for-llm-prompt-detection",
+      "target": "trust"
     },
     {
       "source": "source-conscious-turing-machine",
