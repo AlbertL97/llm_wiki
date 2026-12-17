@@ -94,8 +94,9 @@
 - raw_beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md
 - raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md
 - raw_social-but-not-too-social-robots-gating-human-social-behavior.md
+- raw_force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md
 
-**Last updated**: 2026-12-16
+**Last updated**: 2026-12-17
 
 ---
 
@@ -465,6 +466,8 @@ The PhysioBind system offers a novel approach to integrating diverse human data 
 
 **Explainable AI and Abductive Reasoning**: Explainable AI (XAI) is paramount for building trust and enabling the adoption of complex AI systems. Abductive reasoning, a crucial component for generating understandable explanations, is known for its computational complexity. This research introduces a novel approach to improve the efficiency of abductive reasoning by bounding the maximum degree of variables within the knowledge base (source: raw_beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md). This degree-bounding strategy allows for a new algorithm that solves abduction in $c^n$ time for any fixed degree bound, a significant improvement over exhaustive search. For knowledge bases with a degree bound of 2, abduction can be solved even more efficiently in $1.3247^n$ time (source: raw_beating-exhaustive-search-for-degree-bounded-abductive-reasoning.md). By making explanation generation more computationally feasible, these advancements directly contribute to more transparent and trustworthy human-AI and human-robot interactions.
 
+**Cooperative Dual-Arm Manipulation without Force Sensors**: A significant advancement in physical human-robot interaction (pHRI) for cooperative dual-arm manipulation has been introduced, which crucially eliminates the need for expensive and noisy force/torque sensors. This is achieved through a learning-based framework that estimates interaction forces using neural networks. An adapted Cartesian admittance controller then uses these estimated forces, with its stiffness dynamically adjusted online by a Proximal Policy Optimization (PPO) reinforcement learning policy (source: raw_force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md). The PPO policy is trained in a simulated environment and then transferred to physical robots, demonstrating the feasibility of integrating sensorless force estimation with learning-based compliance adaptation (source: raw_force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md). This offers a more cost-effective and adaptable solution for cooperative manipulation, potentially leading to safer and more natural human-robot collaboration (source: raw_force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md).
+
 ## Related pages
 
 - [[human-robot-interaction]]
@@ -573,3 +576,4 @@ The PhysioBind system offers a novel approach to integrating diverse human data 
 - [[source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning]]
 - [[source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution]]
 - [[source-social-but-not-too-social-robots-gating-human-social-behavior]]
+- [[source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations]]

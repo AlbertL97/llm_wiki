@@ -1282,6 +1282,13 @@
       "summary": ""
     },
     {
+      "id": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations",
+      "name": "Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-free-energy-gated-plasticity-for-real-time-online-motor-learning-in-physical-human-robot-interaction",
       "name": "Source Summary: Free-Energy-Gated Plasticity for Real-Time Online Motor Learning in Physical Human--Robot Interaction",
       "val": 1.5,
@@ -2187,6 +2194,13 @@
     {
       "id": "source-realcompanion-benchmarking-human-understanding-from-reasoning-over-longitudinal-real-world-conversations",
       "name": "RealCompanion: Benchmarking Human Understanding from Reasoning over Longitudinal Real-World Conversations",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development",
+      "name": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3779,6 +3793,10 @@
       "target": "source-social-but-not-too-social-robots-gating-human-social-behavior"
     },
     {
+      "source": "anthropomorphism",
+      "target": "source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development"
+    },
+    {
       "source": "chatbots",
       "target": "chatbots"
     },
@@ -4177,6 +4195,10 @@
     {
       "source": "explainability",
       "target": "source-confidence-routed-cascades-for-llm-prompt-detection"
+    },
+    {
+      "source": "explainability",
+      "target": "source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development"
     },
     {
       "source": "human-ai-interaction",
@@ -4603,6 +4625,14 @@
       "target": "source-social-but-not-too-social-robots-gating-human-social-behavior"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations"
+    },
+    {
       "source": "human-robot-interaction",
       "target": "human-robot-interaction"
     },
@@ -5005,6 +5035,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-social-but-not-too-social-robots-gating-human-social-behavior"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations"
     },
     {
       "source": "introspective-awareness",
@@ -5465,6 +5499,14 @@
     {
       "source": "measurement-tools",
       "target": "source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations"
     },
     {
       "source": "medical-ai",
@@ -7919,6 +7961,10 @@
       "target": "chatbots"
     },
     {
+      "source": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations",
+      "target": "trust"
+    },
+    {
       "source": "source-free-energy-gated-plasticity-for-real-time-online-motor-learning-in-physical-human-robot-interaction",
       "target": "trust"
     },
@@ -8920,6 +8966,10 @@
     },
     {
       "source": "source-realcompanion-benchmarking-human-understanding-from-reasoning-over-longitudinal-real-world-conversations",
+      "target": "trust"
+    },
+    {
+      "source": "source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development",
       "target": "trust"
     },
     {

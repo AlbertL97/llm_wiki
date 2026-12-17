@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-16
+**Last updated**: 2026-12-17
 
 ## Orientation
 
@@ -231,6 +231,7 @@
 - [[source-psychology-the-dangers-of-the-ai-companion]] — Summary of PSYCHOLOGY: THE DANGERS OF THE AI COMPANION.
 - [[source-psychology-trust-smashing]] — Summary of Smashing Magazine UX guide outlining the four pillars of trust, qualitative/quantitative metrics, and trust repair in AI.
 - [[source-qualitati]] — Summary of the Qualitati platform, detailing automated qualitative surveys, voice interviewing, and emotional audio analysis.
+- [[source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development]] — Summary of Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development.
 - [[source-realcompanion-benchmarking-human-understanding-from-reasoning-over-longitudinal-real-world-conversations]] — Summary of RealCompanion: Benchmarking Human Understanding from Reasoning over Longitudinal Real-World Conversations.
 - [[source-real-virtual-humans]] — Summary of portal clipping for the Max Planck Institute's Real Virtual Humans research group.
 - [[source-revisiting-explainable-ai-through-model-independent-concept-dictionaries]] — Summary of Revisiting Explainable AI through Model-Independent Concept Dictionaries.

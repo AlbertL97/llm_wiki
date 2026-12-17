@@ -5282,3 +5282,30 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-17 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development.md
+- raw/raw_force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development.md
+- wiki/trust.md
+- wiki/human-ai-interaction.md
+- wiki/measurement-tools.md
+- wiki/explainability.md
+- wiki/anthropomorphism.md
+- wiki/source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md
+- wiki/human-robot-interaction.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development" and created summary page wiki/source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development.md.
+- Ingested "Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations" and created summary page wiki/source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.
