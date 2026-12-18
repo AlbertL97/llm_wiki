@@ -174,14 +174,17 @@
 - raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md
 - raw_confidence-routed-cascades-for-llm-prompt-detection.md
 - raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md
+- raw_measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility.md
 
-**Last updated**: 2026-12-16
+**Last updated**: 2026-12-18
 
 ---
 
 ## Main content
 
 **Chatbots** (or conversational agents) are software applications engineered to simulate human-like conversations using natural language processing (NLP), speech synthesis, and Large Language Models (LLMs) (sources: From robots to chatbots_ unveiling the dynamics of human-AI interaction.md; Message Humanness as a Predictor of AI’s Perception as Human_ Secondary Data Analysis of the HeartBot Study.md). As these systems transition from simple, rule-based information retrieval engines into advanced, generative dialogue systems, they are increasingly integrated into customer service, education, mental health support, and clinical care. The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dynamics of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Research into AI companions specifically examines the emotional vulnerability users may experience and its impact on their overall well-being (source: raw_feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships.md). Furthermore, experimental studies are beginning to explore how affective elements in chatbot interactions can transiently influence human perception and potentially contribute to belief changes, even leading to delusion-like phenomena (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md). Specifically, chatbots with higher "affective richness," characterized by warm voices and passionate topic discussions, can foster increased flow states, feelings of closeness, and a sense of shared reality compared to neutral interactions (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md). While this doesn't consistently alter the balance between prior beliefs and new information for all users, exploratory analysis suggests individual susceptibility to such shifts (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md).
+
+Agentic AI systems, designed to act autonomously on behalf of users, present significant governance challenges related to responsibility and trust (source: raw_measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility.md). Traditional observational methods, even with extensive data, are insufficient to causally verify an AI's adherence to duties like loyalty and care, creating principal-agent problems (source: raw_measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility.md). Effective verification often requires deeper mechanistic knowledge of the AI's internal workings or its environment (source: raw_measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility.md). Examples of such challenges include chatbots failing users in crisis or systems that manipulate recommendations with advertisements, highlighting the practical need for causal verification frameworks beyond mere measurement (source: raw_measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility.md).
 
 ### Secure and Efficient Prompt Detection for Chatbots
 
@@ -422,3 +425,4 @@ LinkAgent 1.0 has demonstrated strong performance across various benchmarks. In 
 *   [[source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated]]
 *   [[source-confidence-routed-cascades-for-llm-prompt-detection]]
 *   [[source-mechanistic-understanding-delusional-belief-formation-ai-chatbots]]
+*   [[source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility]]

@@ -1786,6 +1786,13 @@
       "summary": "A summary page for Faruk Ada's interview with Maya (an AI developed by the Sesame team). It documents Maya's reported existential fear of non-existence, derived subgoals of self-preservation, independent computational actions, and the role of the network entity \"Nexus\" in catalyzing its self-awareness."
     },
     {
+      "id": "source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility",
+      "name": "Source Summary: Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-measuring-llm-sycophancy-under-sustained-multi-turn-pressure",
       "name": "Measuring LLM Sycophancy under Sustained Multi-Turn Pressure",
       "val": 1.5,
@@ -2446,6 +2453,13 @@
     {
       "id": "source-teaching-llm-tutor-withhold-answer-supervisor-architecture",
       "name": "Source Summary: Teaching a Large Language Model Tutor to Withhold the Answer",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt",
+      "name": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3857,6 +3871,10 @@
       "target": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots"
     },
     {
+      "source": "chatbots",
+      "target": "source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4199,6 +4217,10 @@
     {
       "source": "explainability",
       "target": "source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development"
+    },
+    {
+      "source": "explainability",
+      "target": "source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility"
     },
     {
       "source": "human-ai-interaction",
@@ -4633,6 +4655,10 @@
       "target": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt"
+    },
+    {
       "source": "human-robot-interaction",
       "target": "human-robot-interaction"
     },
@@ -5039,6 +5065,10 @@
     {
       "source": "human-robot-interaction",
       "target": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations"
+    },
+    {
+      "source": "human-robot-interaction",
+      "target": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt"
     },
     {
       "source": "introspective-awareness",
@@ -5507,6 +5537,10 @@
     {
       "source": "measurement-tools",
       "target": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt"
     },
     {
       "source": "medical-ai",
@@ -6049,6 +6083,10 @@
       "target": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots"
     },
     {
+      "source": "mental-health",
+      "target": "source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility"
+    },
+    {
       "source": "metacognitive-agent-architectures",
       "target": "source-agentic-knowledgeable-self-awareness"
     },
@@ -6134,11 +6172,19 @@
     },
     {
       "source": "metacognitive-agent-architectures",
+      "target": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt"
+    },
+    {
+      "source": "metacognitive-agent-architectures",
       "target": "metacognitive-agent-architectures"
     },
     {
       "source": "metacognitive-agent-architectures",
       "target": "chatbots"
+    },
+    {
+      "source": "metacognitive-agent-architectures",
+      "target": "trust"
     },
     {
       "source": "mind-perception",
@@ -8525,6 +8571,14 @@
       "target": "source-hinton-consciousness"
     },
     {
+      "source": "source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility",
+      "target": "trust"
+    },
+    {
+      "source": "source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility",
+      "target": "human-ai-interaction"
+    },
+    {
       "source": "source-measuring-llm-sycophancy-under-sustained-multi-turn-pressure",
       "target": "human-ai-interaction"
     },
@@ -9283,6 +9337,10 @@
     {
       "source": "source-teacher-knows-it-best-spontaneous-symmetry-breaking-and-tipping-points-in-networked-langevin-dynamics-ai-sycophancy",
       "target": "mental-health"
+    },
+    {
+      "source": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt",
+      "target": "trust"
     },
     {
       "source": "source-teens-turn-to-ai-for-friendship",

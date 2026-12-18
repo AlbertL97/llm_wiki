@@ -284,8 +284,9 @@
 - raw_social-but-not-too-social-robots-gating-human-social-behavior.md
 - raw_reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development.md
 - raw_force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md
+- raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md
 
-**Last updated**: 2026-12-17
+**Last updated**: 2026-12-18
 
 ---
 
@@ -294,6 +295,10 @@
 **Human-AI Interaction** is a multidisciplinary domain examining how humans communicate, collaborate, and co-exist with AI systems. Rather than viewing AI strictly as an autonomous agent, contemporary design frameworks emphasize **Human-Centered AI (HCAI)**—an approach that puts human needs, values, and capabilities at the center of system design and operation, ensuring AI augments human abilities rather than diminishing or replacing them (source: What Is Human-Centered AI (HCAI)_.md). For beginners, it is recommended to approach AI as a sophisticated tool with specific functions rather than a human-like entity to manage expectations and interactions effectively (source: raw_plus-tips-on-getting-started-with-ai-safely.md).
 
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
+
+### Co-adaptation in Human-AI Teams
+
+Research into human-AI teaming highlights a significant challenge: while teams often outperform individual humans, they tend to underperform the better of the two members (human or AI). This suggests that effective co-adaptation between humans and AI is difficult to achieve (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). A proposed framework models co-adaptation as a process where each partner updates their mental model of the other (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). A key insight is the concept of "curl," a rotational component in the team's joint update that arises from disagreements in these mental models. Large disagreements can lead to oscillations or even outward spirals, resulting in instability and performance degradation (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). This framework suggests that misaligned mental models are central to the observed underperformance and proposes mechanisms like unilateral robot correction to improve settling at larger step sizes (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). The authors propose a "model-dependent teaming index" to quantify team adaptation beyond simple task performance (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). This research has the potential to explain phenomena such as over-reliance, sycophancy, and algorithm aversion in human-AI teams (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md).
 
 ### Recursive Self-Improvement and AI Development Risks
 
@@ -763,3 +768,4 @@ In the realm of physical human-robot interaction (pHRI), cooperative manipulatio
 *   [[source-social-but-not-too-social-robots-gating-human-social-behavior]]
 *   [[source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development]]
 *   [[source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations]]
+*   [[source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt]]

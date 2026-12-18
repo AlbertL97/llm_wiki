@@ -106,8 +106,9 @@
 - raw_would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated.md
 - raw_reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development.md
 - raw_force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md
+- raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md
 
-**Last updated**: 2026-12-17
+**Last updated**: 2026-12-18
 
 ---
 
@@ -392,6 +393,9 @@ The evaluation of Explainable AI (XAI) techniques faces significant limitations 
 ### 23. Prompt Geometry and Model-Centric Prompt Distances
 A new approach called "Prompt Geometry" is introduced to understand the sensitivity of Large Language Models (LLMs) to variations in prompt wording from the model's internal perspective (source: raw_prompt-geometry-pullback-fisher-metrics-for-llm-interpretability.md). This method treats LLMs as smooth maps from prompt embeddings to next-token distributions and employs pullback operations on output metrics, such as the Fisher Information Metric, to define intrinsic prompt distances (source: raw_prompt-geometry-pullback-fisher-metrics-for-llm-interpretability.md). Three "pullback" metrics were developed, which significantly outperform traditional model-agnostic distances (e.g., Euclidean, cosine, KL divergence) in predicting prompt sensitivity (source: raw_prompt-geometry-pullback-fisher-metrics-for-llm-interpretability.md). The Fisher pullback metric, especially when integrated along the path between prompts, demonstrated high effectiveness, achieving an 0.84 correlation in predicting prompt variations, far exceeding the 0.21 correlation of standard methods (source: raw_prompt-geometry-pullback-fisher-metrics-for-llm-interpretability.md). This geometric approach offers a robust tool for LLM interpretability and prompt engineering, enabling the identification of fragile regions within the prompt space, such as by observing that function-word substitutions are particularly disruptive (source: raw_prompt-geometry-pullback-fisher-metrics-for-llm-interpretability.md).
 
+### 24. Teaming Without Capitulation: Measuring Co-Adaptation in Human-AI Teams
+Empirical evidence suggests that human-AI teams often underperform compared to their best individual member, indicating challenges in co-adaptation (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). A new framework for human-machine teaming focuses on co-adaptation through mental models of each other. A key insight is the "curl," a rotational component in joint updates arising from disagreements in mental models, which can lead to oscillations or outward spirals in performance (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). The framework distinguishes between settling, model repair, and continued responsiveness, and proposes a "model-dependent teaming index" to quantify adaptation alongside task performance (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). This research highlights the need for experiments to validate these dynamics and suggests their potential to explain phenomena like over-reliance and sycophancy (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md).
+
 ## Related pages
 
 - [[agentic-knowledgeable-self-awareness]]
@@ -510,3 +514,4 @@ A new approach called "Prompt Geometry" is introduced to understand the sensitiv
 - [[source-would-you-notice-how-users-respond-when-a-large-language-model-assistant-is-silently-updated]]
 - [[source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development]]
 - [[source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations]]
+- [[source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt]]

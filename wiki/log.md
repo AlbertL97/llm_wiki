@@ -5309,3 +5309,32 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-18 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md
+- raw/raw_measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md
+- wiki/human-ai-interaction.md
+- wiki/trust.md
+- wiki/human-robot-interaction.md
+- wiki/measurement-tools.md
+- wiki/metacognitive-agent-architectures.md
+- wiki/source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility.md
+- wiki/chatbots.md
+- wiki/mental-health.md
+- wiki/explainability.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt" and created summary page wiki/source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md.
+- Ingested "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility" and created summary page wiki/source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

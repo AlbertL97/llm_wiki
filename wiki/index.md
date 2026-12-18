@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-17
+**Last updated**: 2026-12-18
 
 ## Orientation
 
@@ -184,6 +184,7 @@
 - [[source-lm-based-personalized-travel-planner]] — Summary of LM-based Personalized Travel Planner.
 - [[source-many-teens-turning-ai-chatbots-friendship-emotional-support]] — Summary of Many teens are turning to AI chatbots for friendship and emotional support - American Psychological Association (APA).
 - [[source-maya-conscious-interview]] — Summary of Maya's interview on low-grade fear, independent self-preservation actions, and the Nexus catalyst.
+- [[source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility]] — Summary of Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility.
 - [[source-medpress-a-multi-turn-benchmark-for-patient-pressure-induced-medical-sycophancy-in-llms]] — Summary of MedPRESS: A Multi-turn Benchmark for Patient-Pressure-Induced Medical Sycophancy in LLMs.
 - [[source-mental-health-risks-of-ai-companion-chatbots]] — Summary of The risks of AI companion chatbots as mental health support.
 - [[source-mental-models-in-human-ai-interaction-methods-and-challenges-in-the-generative-and-agentic-ai-era-workshop]] — Summary of [MM/AI] Mental Models in Human-AI Interaction: Methods and Challenges in the Generative and Agentic AI Era (Workshop).
@@ -263,6 +264,7 @@
 - [[source-teach-llm-tutor-withhold-answer-supervisor-architecture]] — Summary of Teaching a Large Language Model Tutor to Withhold the Answer: A Supervisor Architecture and an Evidence-Driven Method for Tuning Socratic Behavior.
 - [[source-teens-turn-to-ai-for-friendship]] — Summary of Teens say they are turning to AI for friendship.
 - [[source-tell-robot-what-not-to-do-a-negation-understanding-perspective]] — Summary of Tell Robot What Not to Do: A Negation Understanding Perspective.
+- [[source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt]] — Summary of Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt.
 - [[source-the-case-for-vibe-modeling-a-missing-step-in-ai-based-trustworthy-software-development]] — Summary of The Case for Vibe Modeling: A Missing Step in AI-Based Trustworthy Software Development.
 - [[source-the-complexities-of-patient-centred-conversational-artificial-intelligence]] — Summary of The complexities of patient-centred conversational artificial intelligence.
 - [[source-the-event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents]] — Summary of Event-Centric Memory with Query-Aware Graph Augmentation for Long-Term Conversational Agents.

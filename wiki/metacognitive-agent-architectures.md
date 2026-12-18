@@ -24,8 +24,9 @@
 - raw_context-as-a-resource.md
 - raw_lm-based-personalized-travel-planner.md
 - raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md
+- raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md
 
-**Last updated**: 2026-11-27
+**Last updated**: 2026-12-18
 
 ---
 
@@ -145,7 +146,11 @@ Metacognitive architectures are being advanced through hierarchical multi-agent 
 
 ### 23. Evaluating Self-Evolving Agents in Long-Horizon Task Streams
 
-Assessing the self-evolving capabilities of LLM agents in dynamic, long-horizon, and interdependent task streams is crucial for their development into autonomous systems. The **EvoLink-Bench** benchmark has been introduced to address limitations in existing evaluation methodologies (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md). This benchmark covers diverse workflows, including daily office tasks, multi-turn dialogues, and research processes, focusing on both language-expressible knowledge acquisition/revision (Level 1) and task-level execution capabilities based on feedback (Level 2) (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md). Key findings indicate that no single agent framework consistently outperforms others across all evolution aspects, and simple task retries offer limited recovery from failures (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md). Furthermore, merely maintaining persistent states does not guarantee improved future performance; effective utilization of this persistent information is critical (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md). The research also highlights that mechanisms for evolving knowledge and task capabilities appear to be distinct, and evolutionary processes are not uniformly effective across different domains (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md).
+Assessing the self-evolving capabilities of LLM agents in dynamic, long-horizon, and interdependent task streams is crucial for their development into autonomous systems. The **EvoLink-Bench** benchmark has been introduced to address limitations in existing evaluation methodologies (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md). This benchmark covers diverse workflows, including daily office tasks, multi-turn dialogues, and research processes, focusing on both language-expressible knowledge acquisition/revision (Level 1) and task-level execution based on feedback (Level 2) (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md). Key findings indicate that no single agent framework consistently outperforms others across all evolution aspects, and simple task retries offer limited recovery from failures (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md). Furthermore, merely maintaining persistent states does not guarantee improved future performance; effective utilization of this persistent information is critical (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md). The research also highlights that mechanisms for evolving knowledge and task capabilities appear to be distinct, and evolutionary processes are not uniformly effective across different domains (source: raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md).
+
+### 24. Co-adaptation Dynamics in Human-AI Teams
+
+Research into human-AI teaming reveals a common challenge: teams often underperform the best individual member, despite surpassing the human alone (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). This underperformance stems from difficulties in co-adaptation, where humans and AI systems struggle to effectively learn from and adjust to each other. A proposed mathematical framework views teams as partners with mental models of each other, where adaptation occurs through model updates (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). A key dynamic identified is the "curl," a rotational component arising from disagreements in partners' mental models, even when goals are aligned. Significant disagreement can lead to oscillations or outward spirals, destabilizing the team (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). This framework suggests that addressing misaligned mental models and managing the "curl" is crucial for effective teaming. Potential solutions include unilateral correction mechanisms by the AI, allowing for larger adaptation steps without altering individual models, and a "model-dependent teaming index" to quantify adaptation beyond mere task performance (source: raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md). This work has implications for understanding phenomena like over-reliance and sycophancy in human-AI interactions.
 
 ## Related pages
 
@@ -172,6 +177,9 @@ Assessing the self-evolving capabilities of LLM agents in dynamic, long-horizon,
 - [[source-context-as-a-resource]]
 - [[source-lm-based-personalized-travel-planner]]
 - [[source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams]]
+- [[source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt]]
 - [[human-ai-interaction]]
 - [[metacognitive-agent-architectures]]
 - [[chatbots]]
+- [[trust]]
+- [[human-robot-interaction]]
