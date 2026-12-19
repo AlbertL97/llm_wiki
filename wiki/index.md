@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-18
+**Last updated**: 2026-12-19
 
 ## Orientation
 
@@ -53,6 +53,7 @@
 - [[source-behavioral-signatures-large-language-models]] — Summary of article outlining how Large Language Models exhibit unique, reproducible tendencies in communication style.
 - [[source-bencodic-a-large-scale-contextual-cyberbullying-corpus-for-bengali-political-news-discourse]] — Summary of BenCoDiC: A Large-Scale Contextual Cyberbullying Corpus for Bengali Political News Discourse FULL VERSION.
 - [[source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning]] — Summary of Beating Exhaustive Search for Degree-Bounded Abductive Reasoning.
+- [[source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets]] — Summary of Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets.
 - [[source-beyond-large-language-models-a-mental-world-model-framework]] — Summary of Beyond Large Language Models: A Mental World Model Framework for Mental Modeling, Simulation, Evolution, and Interpretability.
 - [[source-beyond-proxy-metrics-mllms-as-human-surrogates-for-explainable-ai-evaluation]] — Summary of Beyond Proxy Metrics: MLLMs as Human Surrogates for Explainable AI Evaluation.
 - [[source-beyond-fluent-responses-finding-user-dissatisfaction-in-human-ai-interactions]] — Summary of Beyond Fluent Responses: Finding User Dissatisfaction in Human-AI Interactions.

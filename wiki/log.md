@@ -5338,3 +5338,32 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-19 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_feeling-understood-by-ai-misjudges-moral-values.md
+- raw/raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-feeling-understood-by-ai-misjudges-moral-values.md
+- wiki/chatbots.md
+- wiki/human-ai-interaction.md
+- wiki/trust.md
+- wiki/anthropomorphism.md
+- wiki/mind-perception.md
+- wiki/ai-companions.md
+- wiki/source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md
+- wiki/persuasion-and-influence.md
+- wiki/explainability.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values" and created summary page wiki/source-feeling-understood-by-ai-misjudges-moral-values.md.
+- Ingested "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets" and created summary page wiki/source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

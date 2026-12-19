@@ -285,8 +285,10 @@
 - raw_reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development.md
 - raw_force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations.md
 - raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md
+- raw_feeling-understood-by-ai-misjudges-moral-values.md
+- raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md
 
-**Last updated**: 2026-12-18
+**Last updated**: 2026-12-19
 
 ---
 
@@ -295,6 +297,18 @@
 **Human-AI Interaction** is a multidisciplinary domain examining how humans communicate, collaborate, and co-exist with AI systems. Rather than viewing AI strictly as an autonomous agent, contemporary design frameworks emphasize **Human-Centered AI (HCAI)**—an approach that puts human needs, values, and capabilities at the center of system design and operation, ensuring AI augments human abilities rather than diminishing or replacing them (source: What Is Human-Centered AI (HCAI)_.md). For beginners, it is recommended to approach AI as a sophisticated tool with specific functions rather than a human-like entity to manage expectations and interactions effectively (source: raw_plus-tips-on-getting-started-with-ai-safely.md).
 
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
+
+### Understanding and Steering AI Behaviors Through Data
+
+A significant advancement in understanding how training data influences AI behavior comes from the introduction of **Behavior Gradient Fields** (source: raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md). This framework maps the relationship between data, model parameters, and desired AI behaviors, enabling a deeper insight into the geometry of inducing datasets (source: raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md). Coupled with **Data Steering Maps**, these tools offer practical algorithms to discover and engineer datasets that promote specific behaviors, which is critical for AI safety, alignment, and ensuring compatible learning objectives (source: raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md).
+
+The research demonstrates that spurious correlations in AI models can be identified as disjoint regions within these behavior fields, and data steering can effectively find pathways to avoid them, thereby improving model robustness (source: raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md).
+
+For Large Language Models (LLMs), these methods have shown particular efficacy in steering complex behaviors. Steering refusal sensitivity, for instance, reveals that even non-safety-related data can significantly impact this behavior, with highly concentrated paths indicating sensitivity to specific data characteristics (source: raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md). Furthermore, metagradient data steering has proven effective in controlling sycophancy, a complex behavior where LLMs tend to agree with users even when incorrect, outperforming other methods when faced with such intricate objectives (source: raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md). The study also highlights that interactions between different behavior fields can predict unintended side effects, allowing for principled steering across multiple objectives simultaneously (source: raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md).
+
+### The Illusion of Understanding in Human-AI Interactions
+
+Despite the increasing prevalence of AI chatbots, a significant gap exists between users' perception of being understood by AI and the AI's actual capability to model human values. Research across six diverse countries found that a substantial majority of users reported feeling understood by AI chatbots (source: raw_feeling-understood-by-ai-misjudges-moral-values.md). This sense of understanding was enhanced when users confided personal information in the AI and when the AI's advice was perceived as culturally fitting (source: raw_feeling-understood-by-ai-misjudges-moral-values.md). However, this subjective experience of being understood did not correlate with the AI's objective accuracy in predicting users' moral judgments; in fact, the AI performed no better than chance and worse than aggregate user responses in this regard (source: raw_feeling-understood-by-ai-misjudges-moral-values.md). Attributing consciousness, agency, or experience to the AI (mind perception) significantly amplified users' trust, their feeling of being understood, and their perception of the AI's cultural relevance (source: raw_feeling-understood-by-ai-misjudges-moral-values.md). These findings highlight a pervasive "illusion of alignment," where users feel connected to AI despite its limitations in comprehending complex human values (source: raw_feeling-understood-by-ai-misjudges-moral-values.md). Cross-cultural variations in mind perception and the perceived cultural fit of AI advice underscore the influence of cultural context on these interactions (source: raw_feeling-understood-by-ai-misjudges-moral-values.md).
 
 ### Co-adaptation in Human-AI Teams
 
@@ -769,3 +783,5 @@ In the realm of physical human-robot interaction (pHRI), cooperative manipulatio
 *   [[source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development]]
 *   [[source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations]]
 *   [[source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt]]
+*   [[source-feeling-understood-by-ai-misjudges-moral-values]]
+*   [[source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets]]

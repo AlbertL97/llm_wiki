@@ -568,6 +568,13 @@
       "summary": "A summary page for the ScienceDaily article documenting the New York Declaration on Animal Consciousness, the precautionary principle of sentience, and the cognitive science framework for structural (rather than behavioral) indicators of AI consciousness."
     },
     {
+      "id": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets",
+      "name": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-behavioral-signatures-large-language-models",
       "name": "Behavioral Signatures of Large Language Models",
       "val": 1.5,
@@ -1249,6 +1256,13 @@
     {
       "id": "source-extracting-system-prompt-of-llm-services-in-complex-agentic-settings-hierarchical-optimization-and-reliable-evaluation-metrics",
       "name": "Extracting System Prompt of LLM Services in Complex (Agentic) Settings: Hierarchical Optimization and Reliable Evaluation Metrics",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-feeling-understood-by-ai-misjudges-moral-values",
+      "name": "Source Summary: Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3455,6 +3469,14 @@
       "target": "source-social-but-not-too-social-robots-gating-human-social-behavior"
     },
     {
+      "source": "ai-companions",
+      "target": "source-feeling-understood-by-ai-misjudges-moral-values"
+    },
+    {
+      "source": "ai-companions",
+      "target": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -3811,6 +3833,10 @@
       "target": "source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development"
     },
     {
+      "source": "anthropomorphism",
+      "target": "source-feeling-understood-by-ai-misjudges-moral-values"
+    },
+    {
       "source": "chatbots",
       "target": "chatbots"
     },
@@ -3873,6 +3899,10 @@
     {
       "source": "chatbots",
       "target": "source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-feeling-understood-by-ai-misjudges-moral-values"
     },
     {
       "source": "explainability",
@@ -4221,6 +4251,10 @@
     {
       "source": "explainability",
       "target": "source-measurement-is-not-enough-causal-verification-of-agentic-ai-responsibility"
+    },
+    {
+      "source": "explainability",
+      "target": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets"
     },
     {
       "source": "human-ai-interaction",
@@ -4657,6 +4691,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-feeling-understood-by-ai-misjudges-moral-values"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets"
     },
     {
       "source": "human-robot-interaction",
@@ -6311,6 +6353,10 @@
       "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
     },
     {
+      "source": "mind-perception",
+      "target": "source-feeling-understood-by-ai-misjudges-moral-values"
+    },
+    {
       "source": "persuasion-and-influence",
       "target": "source-a-better-future-with-technology"
     },
@@ -6537,6 +6583,10 @@
     {
       "source": "persuasion-and-influence",
       "target": "source-mechanistic-understanding-delusional-belief-formation-ai-chatbots"
+    },
+    {
+      "source": "persuasion-and-influence",
+      "target": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets"
     },
     {
       "source": "qualitative-methods",
@@ -7295,6 +7345,10 @@
       "target": "source-unfinishable-map"
     },
     {
+      "source": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets",
+      "target": "trust"
+    },
+    {
       "source": "source-behavioral-signatures-large-language-models",
       "target": "human-ai-interaction"
     },
@@ -7981,6 +8035,10 @@
     {
       "source": "source-extracting-system-prompt-of-llm-services-in-complex-agentic-settings-hierarchical-optimization-and-reliable-evaluation-metrics",
       "target": "chatbots"
+    },
+    {
+      "source": "source-feeling-understood-by-ai-misjudges-moral-values",
+      "target": "trust"
     },
     {
       "source": "source-feeling-vulnerable-with-my-ai-companion-examining-well-being-in-human-ai-relationships",
