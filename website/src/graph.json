@@ -1373,6 +1373,13 @@
       "summary": ""
     },
     {
+      "id": "source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation",
+      "name": "Source Summary: Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-godspeed-questionnaire-tiago",
       "name": "Source: The Godspeed Questionnaire Series in the Assessment of the Social Robot TIAGo by Older Individuals",
       "val": 1.5,
@@ -2386,6 +2393,13 @@
       "val": 1.5,
       "group": 2,
       "summary": "A summary page for the SoftBank Robotics landing page discussing commercial service robotics adoption, cobotics adoption programs, and employee/customer experience enhancements in hospitality."
+    },
+    {
+      "id": "source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing",
+      "name": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
     },
     {
       "id": "source-specificity-bias-and-the-wikipedia-paradox-an-xai-analysis-of-ai-text-detectors-under-domain-shift",
@@ -4701,416 +4715,12 @@
       "target": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets"
     },
     {
-      "source": "human-robot-interaction",
-      "target": "human-robot-interaction"
+      "source": "human-ai-interaction",
+      "target": "source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing"
     },
     {
-      "source": "human-robot-interaction",
-      "target": "trust"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-human-robot-interactions"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-icubworld"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-furhat-robotics"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-attachment-to-robots"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-emotional-attachment-robots-future"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "explainability"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-comparing-usability-measures"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-capturing-mental-workload"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-attitudes-social-robots-scale"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-trust-layers-state-anxiety"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-physiological-sensing-situational-awareness"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-godspeed-questionnaire-tiago"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-trust-autonomous-hrc-responsive-policies"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-active-interaction-strategy"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-muvap-turn-taking-prediction"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-data-standards-for-humanoid-robotics-the-missing-infrastructure-for-physical-ai"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-bidirectional-tutoring-for-developmental-motor-learning-in-robots"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-llm-mediated-human-ai-interaction-in-search-and-rescue-impact-of-expertise-on-attentional-allocation"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-seeing-through-occlusion-deterministic-arm-kinematic-correction-for-robot-teleoperation"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-toward-personalized-social-robots-for-child-well-being-data-requirement-principles-from-a-recommender-system-perspective"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "measurement-tools"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "mental-health"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "medical-ai"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-embodied-human-robot-interaction-via-acoustics-a-marl-approach-with-acousto-bots-for-spatial-data-physicalization"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-the-impact-of-security-and-privacy-controls-on-users-emotional-engagement-with-generative-ai-chatbots"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-a-new-human-likeness-and-comfort-index-for-robot-movements-along-prescribed-paths"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-casting-everything-to-online-api-services-a-survey-of-integrating-localized-speech-recognition-models-in-robotic-systems"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-assessing-physical-frailty-and-fall-risk-indicators-with-social-robots"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-catch-throw-repeat-planning-for-human-robot-partner-juggling"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "metacognitive-agent-architectures"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "chatbots"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-physics-informed-diffusion-biomechanically-plausible-3d-sign-language-generation"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-handroid-bridging-dexterous-hand-and-humanoid"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-imitation-of-arm-gestures-by-the-semi-humanoid-robot-nico"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-humanlikeness-as-design-anthropomorphism-as-inference"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-explainable-reinforcement-learning-for-assisting-air-traffic-controllers"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-the-model-in-the-middle-toward-ai-native-real-time-communication"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-image-quality-dependent-degradation-for-ai-systems"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-affective-tools-for-thought-towards-shared-attention-and-affective-reorienting-in-ai-supported-thinking"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-learning-social-robot-navigation-by-sensing-human-legs"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-designing-social-robots-for-inclusive-child-wellbeing-assessment"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "qualitative-methods"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-human-centric-embodied-intelligence-for-soft-wearable-robotics"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-robot-learning-human-demonstrations-handwritten-alphabet-trajectories-human-likeness-evaluation"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-hui360-a-360-egocentric-dataset-and-baselines-for-human-robot-interaction-anticipation"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-mind-the-context-continual-learning-of-socially-appropriate-robot-actions-via-environmental-social-disentanglement"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-ensuring-safe-physical-ai-in-urban-mobility-via-hazard-informed-synthesized-envelopes"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-vision-language-models-for-egocentric-video-from-hand-object-interaction-to-embodied-ai"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-designing-social-robots-for-social-cognition-training-with-autistic-adults"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-free-energy-gated-plasticity-for-real-time-online-motor-learning-in-physical-human-robot-interaction"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-diffusion-policies-for-short-horizon-planning-in-robot-crowd-navigation"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-aero-hand-open-simulation-ready-tendon-driven-hand"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-from-small-talk-to-rapport-exploring-robot-self-disclosure-in-collaborative-tasks"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-towards-trustworthy-autonomous-robots-an-explainable-ai-based-decision-framework"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-irwoz-2-0-llm-driven-dialogue-dataset-industrial-robot-conversations"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-understanding-operator-attitudes-toward-ai-supported-decision-making-in-maritime-operations"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-rapid-learning-dexterous-in-hand-pen-writing-real-time-jacobian-estimation"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-how-to-help-humans-understand-robots"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-gendered-anthropomorphism-in-human-robot-interaction"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-towards-industry-5.0-human-robot-interaction-and-collaboration"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-eventegohands-event-based-egocentric-3d-hand-mesh-reconstruction-with-real-dataset"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-understanding-and-resolving-failures-in-human-robot-interaction"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-phonetic-entrainment-l2-human-robot-interaction-children-asd"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-study-captures-how-humans-touch-unfamiliar-objects-offering-lessons-for-human-robot-interaction"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-the-future-of-psychology-and-robotics"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-exploring-fear-in-human-robot-interaction-older-adults-social-robots"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-the-role-of-frustration-in-human-robot-interaction"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-towards-an-extensible-benchmark-for-spoken-dialogue-with-social-robots"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-fixed-reference-pose-residuals-for-measuring-cross-dataset-cue-transfer-in-human-robot-interaction-anticipation"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-tell-robot-what-not-to-do-a-negation-understanding-perspective"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-what-human-ai-interaction-leaves-behind-residual-human-states"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-noise-aware-lombard-speech-synthesis-via-flow-grpo-for-intelligibility-optimization"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-sub-millisecond-reflexes-for-continuous-physical-human-robot-interaction"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-a-systematic-and-validated-translation-of-the-perceived-empathy-of-technology-scale-to-chinese"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-beyond-large-language-models-a-mental-world-model-framework"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-tactile-in-hand-object-rotation-a-comparative-study-of-hand-morphology-in-simulation-and-hardware"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-navigating-human-robot-interaction-challenges-in-aged-care-homes"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-the-watchtower-imperative-lifespan-calibrated-evaluation-for-frontier-ai"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-just-between-us-exploring-a-wearable-mediated-channel-for-discreet-human-agent-interaction-in-a-shared-game-setting"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-development-of-anthropomorphic-arm-for-collaborative-and-home-service-robot-charmie"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-a-unified-fractal-impedance-control-framework"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-affordjev-affordance-grounding-by-confirming-candidate-regions"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-avcc-audio-visual-conversation-corpus-for-turn-taking-prediction-with-a-human-benchmark"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-heir-harness-egocentric-intent-for-human-robot-interactions"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-robots-that-talk-too-much-and-dont-listen-enough"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-emo-h2a-driving-a-facial-robot-directly-from-llm-hidden-states-at-token-rate"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-fluid-flexible-evidence-grounded-situated-task-guidance"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-social-but-not-too-social-robots-gating-human-social-behavior"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations"
-    },
-    {
-      "source": "human-robot-interaction",
-      "target": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt"
+      "source": "human-ai-interaction",
+      "target": "source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation"
     },
     {
       "source": "introspective-awareness",
@@ -5239,6 +4849,10 @@
     {
       "source": "measurement-tools",
       "target": "source-behavioral-signatures-large-language-models"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "human-robot-interaction"
     },
     {
       "source": "measurement-tools",
@@ -5585,6 +5199,10 @@
       "target": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt"
     },
     {
+      "source": "measurement-tools",
+      "target": "source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation"
+    },
+    {
       "source": "medical-ai",
       "target": "source-healthcare-human-ai-interaction"
     },
@@ -5813,6 +5431,10 @@
       "target": "source-gender-aware-explainable-ai-for-parkinsons-disease-detection-from-speech"
     },
     {
+      "source": "medical-ai",
+      "target": "source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing"
+    },
+    {
       "source": "mental-health",
       "target": "source-health-advisory-mental-health"
     },
@@ -5843,6 +5465,10 @@
     {
       "source": "mental-health",
       "target": "source-why-ai-will-replace-your-therapist"
+    },
+    {
+      "source": "mental-health",
+      "target": "human-robot-interaction"
     },
     {
       "source": "mental-health",
@@ -6227,6 +5853,10 @@
     {
       "source": "metacognitive-agent-architectures",
       "target": "trust"
+    },
+    {
+      "source": "metacognitive-agent-architectures",
+      "target": "human-robot-interaction"
     },
     {
       "source": "mind-perception",
@@ -6638,6 +6268,10 @@
     },
     {
       "source": "qualitative-methods",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "qualitative-methods",
       "target": "mental-health"
     },
     {
@@ -6842,6 +6476,10 @@
     },
     {
       "source": "source-a-new-human-likeness-and-comfort-index-for-robot-movements-along-prescribed-paths",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-a-new-human-likeness-and-comfort-index-for-robot-movements-along-prescribed-paths",
       "target": "trust"
     },
     {
@@ -6870,6 +6508,10 @@
     },
     {
       "source": "source-a-unified-fractal-impedance-control-framework",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-a-unified-fractal-impedance-control-framework",
       "target": "trust"
     },
     {
@@ -6893,6 +6535,14 @@
       "target": "trust"
     },
     {
+      "source": "source-accountable-partial-understanding-securing-epistemic-attack-surface-agentic-systems",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-active-interaction-strategy",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-active-interaction-strategy",
       "target": "trust"
     },
@@ -6903,6 +6553,10 @@
     {
       "source": "source-active-interaction-strategy",
       "target": "mind-perception"
+    },
+    {
+      "source": "source-aero-hand-open-simulation-ready-tendon-driven-hand",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-aero-hand-open-simulation-ready-tendon-driven-hand",
@@ -6930,7 +6584,15 @@
     },
     {
       "source": "source-affective-tools-for-thought-towards-shared-attention-and-affective-reorienting-in-ai-supported-thinking",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-affective-tools-for-thought-towards-shared-attention-and-affective-reorienting-in-ai-supported-thinking",
       "target": "chatbots"
+    },
+    {
+      "source": "source-affordjev-affordance-grounding-by-confirming-candidate-regions",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-affordjev-affordance-grounding-by-confirming-candidate-regions",
@@ -7237,8 +6899,16 @@
       "target": "trust"
     },
     {
+      "source": "source-assessing-physical-frailty-and-fall-risk-indicators-with-social-robots",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-attachment-to-robots",
       "target": "trust"
+    },
+    {
+      "source": "source-attachment-to-robots",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-attitudes-social-robots-scale",
@@ -7318,11 +6988,19 @@
     },
     {
       "source": "source-avcc-audio-visual-conversation-corpus-for-turn-taking-prediction-with-a-human-benchmark",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-avcc-audio-visual-conversation-corpus-for-turn-taking-prediction-with-a-human-benchmark",
       "target": "chatbots"
     },
     {
       "source": "source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning",
       "target": "trust"
+    },
+    {
+      "source": "source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-bees-chatgpt-consciousness",
@@ -7397,6 +7075,10 @@
       "target": "chatbots"
     },
     {
+      "source": "source-beyond-large-language-models-a-mental-world-model-framework",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-beyond-small-talk-modeling-disclosure-trajectories-in-human-ai-conversation",
       "target": "chatbots"
     },
@@ -7454,6 +7136,10 @@
     },
     {
       "source": "source-bidirectional-tutoring-for-developmental-motor-learning-in-robots",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-bidirectional-tutoring-for-developmental-motor-learning-in-robots",
       "target": "human-ai-interaction"
     },
     {
@@ -7465,8 +7151,20 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-capturing-mental-workload",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-casting-everything-to-online-api-services-a-survey-of-integrating-localized-speech-recognition-models-in-robotic-systems",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-casting-everything-to-online-api-services-a-survey-of-integrating-localized-speech-recognition-models-in-robotic-systems",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-catch-throw-repeat-planning-for-human-robot-partner-juggling",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-catch-throw-repeat-planning-for-human-robot-partner-juggling",
@@ -7521,6 +7219,10 @@
       "target": "chatbots"
     },
     {
+      "source": "source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-classifier-chain-based-pathological-test-recommendation",
       "target": "human-ai-interaction"
     },
@@ -7559,6 +7261,10 @@
     {
       "source": "source-comparing-dialogue-management-strategies-with-a-modular-platform-for-conversational-agent-voting-advice-applications",
       "target": "chatbots"
+    },
+    {
+      "source": "source-comparing-usability-measures",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-comparing-usability-measures",
@@ -7674,6 +7380,10 @@
     },
     {
       "source": "source-data-standards-for-humanoid-robotics-the-missing-infrastructure-for-physical-ai",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-data-standards-for-humanoid-robotics-the-missing-infrastructure-for-physical-ai",
       "target": "human-ai-interaction"
     },
     {
@@ -7754,7 +7464,15 @@
     },
     {
       "source": "source-designing-social-robots-for-inclusive-child-wellbeing-assessment",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-designing-social-robots-for-inclusive-child-wellbeing-assessment",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-designing-social-robots-for-social-cognition-training-with-autistic-adults",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-designing-social-robots-for-social-cognition-training-with-autistic-adults",
@@ -7765,12 +7483,20 @@
       "target": "chatbots"
     },
     {
+      "source": "source-development-of-anthropomorphic-arm-for-collaborative-and-home-service-robot-charmie",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-dialfork-evaluating-procedural-hallucination-conversational-agents",
       "target": "chatbots"
     },
     {
       "source": "source-dialfork-evaluating-procedural-hallucination-conversational-agents",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-diffusion-policies-for-short-horizon-planning-in-robot-crowd-navigation",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-diffusion-policies-for-short-horizon-planning-in-robot-crowd-navigation",
@@ -7807,6 +7533,10 @@
     {
       "source": "source-directional-ai-advice-experimental-evidence-from-healthcare",
       "target": "persuasion-and-influence"
+    },
+    {
+      "source": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence",
@@ -7874,11 +7604,27 @@
     },
     {
       "source": "source-embodied-human-robot-interaction-via-acoustics-a-marl-approach-with-acousto-bots-for-spatial-data-physicalization",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-embodied-human-robot-interaction-via-acoustics-a-marl-approach-with-acousto-bots-for-spatial-data-physicalization",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-embodied-lower-limb-exoskeleton-assistance-survey-challenges-and-perspectives",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-emo-h2a-driving-a-facial-robot-directly-from-llm-hidden-states-at-token-rate",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-emotional-attachment-robots-future",
       "target": "trust"
+    },
+    {
+      "source": "source-emotional-attachment-robots-future",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-emotional-risks-of-ai-companions-demand-attention",
@@ -7911,6 +7657,10 @@
     {
       "source": "source-enhanced-mri-brain-tumor-detection-using-deep-learning-in-conjunction-with-explainable-ai-shap-based-diverse-and-multi-feature-analysis",
       "target": "trust"
+    },
+    {
+      "source": "source-ensuring-safe-physical-ai-in-urban-mobility-via-hazard-informed-synthesized-envelopes",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-ensuring-safe-physical-ai-in-urban-mobility-via-hazard-informed-synthesized-envelopes",
@@ -8006,6 +7756,10 @@
     },
     {
       "source": "source-eventegohands-event-based-egocentric-3d-hand-mesh-reconstruction-with-real-dataset",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-eventegohands-event-based-egocentric-3d-hand-mesh-reconstruction-with-real-dataset",
       "target": "human-ai-interaction"
     },
     {
@@ -8021,12 +7775,20 @@
       "target": "trust"
     },
     {
+      "source": "source-explainable-reinforcement-learning-for-assisting-air-traffic-controllers",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-explaining-process-control-optimisation-recommendations-via-gradien tshap-and-implicit-differentiation",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-explaining-process-control-optimisation-recommendations-via-gradien tshap-and-implicit-differentiation",
       "target": "trust"
+    },
+    {
+      "source": "source-exploring-fear-in-human-robot-interaction-older-adults-social-robots",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-exploring-fear-in-human-robot-interaction-older-adults-social-robots",
@@ -8058,7 +7820,15 @@
     },
     {
       "source": "source-fixed-reference-pose-residuals-for-measuring-cross-dataset-cue-transfer-in-human-robot-interaction-anticipation",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-fixed-reference-pose-residuals-for-measuring-cross-dataset-cue-transfer-in-human-robot-interaction-anticipation",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-fluid-flexible-evidence-grounded-situated-task-guidance",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-fluid-flexible-evidence-grounded-situated-task-guidance",
@@ -8066,7 +7836,15 @@
     },
     {
       "source": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-force-sensorless-learning-based-adaptive-admittance-control-for-cooperative-dual-arm-manipulations",
       "target": "trust"
+    },
+    {
+      "source": "source-free-energy-gated-plasticity-for-real-time-online-motor-learning-in-physical-human-robot-interaction",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-free-energy-gated-plasticity-for-real-time-online-motor-learning-in-physical-human-robot-interaction",
@@ -8110,6 +7888,10 @@
     },
     {
       "source": "source-furhat-robotics",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-furhat-robotics",
       "target": "human-ai-interaction"
     },
     {
@@ -8122,7 +7904,19 @@
     },
     {
       "source": "source-gendered-anthropomorphism-in-human-robot-interaction",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-gendered-anthropomorphism-in-human-robot-interaction",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation",
+      "target": "trust"
     },
     {
       "source": "source-godspeed-questionnaire-tiago",
@@ -8155,6 +7949,10 @@
     {
       "source": "source-hallucinations-in-organization-backed-ai-advisors-skepticism-verification-reliance",
       "target": "chatbots"
+    },
+    {
+      "source": "source-handroid-bridging-dexterous-hand-and-humanoid",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-harnessing-llms-for-reliable-academic-supervision-a-comparative-study",
@@ -8219,6 +8017,10 @@
     {
       "source": "source-heartbot-message-humanness",
       "target": "medical-ai"
+    },
+    {
+      "source": "source-heir-harness-egocentric-intent-for-human-robot-interactions",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-hinton-consciousness",
@@ -8330,6 +8132,10 @@
     },
     {
       "source": "source-hui360-a-360-egocentric-dataset-and-baselines-for-human-robot-interaction-anticipation",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-hui360-a-360-egocentric-dataset-and-baselines-for-human-robot-interaction-anticipation",
       "target": "human-ai-interaction"
     },
     {
@@ -8362,7 +8168,15 @@
     },
     {
       "source": "source-human-centric-embodied-intelligence-for-soft-wearable-robotics",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-human-centric-embodied-intelligence-for-soft-wearable-robotics",
       "target": "trust"
+    },
+    {
+      "source": "source-human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol",
@@ -8371,6 +8185,10 @@
     {
       "source": "source-human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol",
       "target": "chatbots"
+    },
+    {
+      "source": "source-human-robot-interactions",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-human-robot-interactions",
@@ -8383,6 +8201,10 @@
     {
       "source": "source-humanitys-last-exam",
       "target": "trust"
+    },
+    {
+      "source": "source-humanlikeness-as-design-anthropomorphism-as-inference",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-humanlikeness-as-design-anthropomorphism-as-inference",
@@ -8403,6 +8225,10 @@
     {
       "source": "source-ice-environments-interaction",
       "target": "trust"
+    },
+    {
+      "source": "source-icubworld",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-icubworld",
@@ -8431,6 +8257,14 @@
     {
       "source": "source-image-quality-dependent-degradation-for-ai-systems",
       "target": "trust"
+    },
+    {
+      "source": "source-image-quality-dependent-degradation-for-ai-systems",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-imitation-of-arm-gestures-by-the-semi-humanoid-robot-nico",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks",
@@ -8506,11 +8340,19 @@
     },
     {
       "source": "source-irwoz-2-0-llm-driven-dialogue-dataset-industrial-robot-conversations",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-irwoz-2-0-llm-driven-dialogue-dataset-industrial-robot-conversations",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-irwoz-2-0-llm-driven-dialogue-dataset-industrial-robot-conversations",
       "target": "chatbots"
+    },
+    {
+      "source": "source-just-between-us-exploring-a-wearable-mediated-channel-for-discreet-human-agent-interaction-in-a-shared-game-setting",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-knowing-or-deferring-decomposing-subject-level-sycophancy-in-llms",
@@ -8546,6 +8388,10 @@
     },
     {
       "source": "source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution",
       "target": "human-ai-interaction"
     },
     {
@@ -8555,6 +8401,10 @@
     {
       "source": "source-llm-council-synthetic-cognitive-systems",
       "target": "trust"
+    },
+    {
+      "source": "source-llm-mediated-human-ai-interaction-in-search-and-rescue-impact-of-expertise-on-attentional-allocation",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-llm-mediated-human-ai-interaction-in-search-and-rescue-impact-of-expertise-on-attentional-allocation",
@@ -8587,6 +8437,10 @@
     {
       "source": "source-longitudinal-review-trust-healthcare",
       "target": "explainability"
+    },
+    {
+      "source": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-ludius-a-benchmark-for-embodied-social-intelligence-in-everyday-human-robot-interactions",
@@ -8718,6 +8572,10 @@
     },
     {
       "source": "source-mind-the-context-continual-learning-of-socially-appropriate-robot-actions-via-environmental-social-disentanglement",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-mind-the-context-continual-learning-of-socially-appropriate-robot-actions-via-environmental-social-disentanglement",
       "target": "human-ai-interaction"
     },
     {
@@ -8762,11 +8620,19 @@
     },
     {
       "source": "source-muvap-turn-taking-prediction",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-muvap-turn-taking-prediction",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-muvap-turn-taking-prediction",
       "target": "chatbots"
+    },
+    {
+      "source": "source-navigating-human-robot-interaction-challenges-in-aged-care-homes",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-navigating-human-robot-interaction-challenges-in-aged-care-homes",
@@ -8807,6 +8673,10 @@
     {
       "source": "source-noise-aware-lombard-speech-synthesis-via-flow-grpo-for-intelligibility-optimization",
       "target": "chatbots"
+    },
+    {
+      "source": "source-noise-aware-lombard-speech-synthesis-via-flow-grpo-for-intelligibility-optimization",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-observation-to-intervention-identifiability-of-latent-user-bias-in-human-ai-interaction",
@@ -8914,6 +8784,10 @@
     },
     {
       "source": "source-phonetic-entrainment-l2-human-robot-interaction-children-asd",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-phonetic-entrainment-l2-human-robot-interaction-children-asd",
       "target": "human-ai-interaction"
     },
     {
@@ -8923,6 +8797,18 @@
     {
       "source": "source-physics-informed-diffusion-biomechanically-plausible-3d-sign-language-generation",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-physics-informed-diffusion-biomechanically-plausible-3d-sign-language-generation",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-physiological-sensing-situational-awareness",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-plato-a-conversational-multimodal-chatbot-for-real-world-meal-logging-and-nutrition-analysis",
@@ -9066,6 +8952,10 @@
     },
     {
       "source": "source-rapid-learning-dexterous-in-hand-pen-writing-real-time-jacobian-estimation",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-rapid-learning-dexterous-in-hand-pen-writing-real-time-jacobian-estimation",
       "target": "human-ai-interaction"
     },
     {
@@ -9190,6 +9080,10 @@
     },
     {
       "source": "source-robot-learning-human-demonstrations-handwritten-alphabet-trajectories-human-likeness-evaluation",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-robot-learning-human-demonstrations-handwritten-alphabet-trajectories-human-likeness-evaluation",
       "target": "trust"
     },
     {
@@ -9209,6 +9103,10 @@
       "target": "chatbots"
     },
     {
+      "source": "source-robots-that-talk-too-much-and-dont-listen-enough",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-same-question-different-answers-auditing-persona-dependent-variation-in-six-llms-on-smoking-cessation-advice",
       "target": "chatbots"
     },
@@ -9239,6 +9137,10 @@
     {
       "source": "source-secure-coding-drift-in-llm-assisted-post-quantum-cryptography-development-a-gamified-fix",
       "target": "trust"
+    },
+    {
+      "source": "source-seeing-through-occlusion-deterministic-arm-kinematic-correction-for-robot-teleoperation",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-seeing-through-occlusion-deterministic-arm-kinematic-correction-for-robot-teleoperation",
@@ -9302,11 +9204,19 @@
     },
     {
       "source": "source-social-but-not-too-social-robots-gating-human-social-behavior",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-social-but-not-too-social-robots-gating-human-social-behavior",
       "target": "trust"
     },
     {
       "source": "source-softbank-robotics-home",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-specificity-bias-and-the-wikipedia-paradox-an-xai-analysis-of-ai-text-detectors-under-domain-shift",
@@ -9322,11 +9232,19 @@
     },
     {
       "source": "source-study-captures-how-humans-touch-unfamiliar-objects-offering-lessons-for-human-robot-interaction",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-study-captures-how-humans-touch-unfamiliar-objects-offering-lessons-for-human-robot-interaction",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-study-captures-how-humans-touch-unfamiliar-objects-offering-lessons-for-human-robot-interaction",
       "target": "trust"
+    },
+    {
+      "source": "source-sub-millisecond-reflexes-for-continuous-physical-human-robot-interaction",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-sub-millisecond-reflexes-for-continuous-physical-human-robot-interaction",
@@ -9381,6 +9299,10 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-tactile-in-hand-object-rotation-a-comparative-study-of-hand-morphology-in-simulation-and-hardware",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-teacher-knows-it-best-spontaneous-symmetry-breaking-and-tipping-points-in-networked-langevin-dynamics-ai-sycophancy",
       "target": "trust"
     },
@@ -9401,6 +9323,10 @@
       "target": "trust"
     },
     {
+      "source": "source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-teens-turn-to-ai-for-friendship",
       "target": "human-ai-interaction"
     },
@@ -9426,11 +9352,19 @@
     },
     {
       "source": "source-the-future-of-psychology-and-robotics",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-the-future-of-psychology-and-robotics",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-the-future-of-psychology-and-robotics",
       "target": "trust"
+    },
+    {
+      "source": "source-the-impact-of-security-and-privacy-controls-on-users-emotional-engagement-with-generative-ai-chatbots",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-the-impact-of-security-and-privacy-controls-on-users-emotional-engagement-with-generative-ai-chatbots",
@@ -9481,6 +9415,10 @@
       "target": "trust"
     },
     {
+      "source": "source-the-model-in-the-middle-toward-ai-native-real-time-communication",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-the-paradox-of-artificial-companionship",
       "target": "human-ai-interaction"
     },
@@ -9498,11 +9436,19 @@
     },
     {
       "source": "source-the-role-of-frustration-in-human-robot-interaction",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-the-role-of-frustration-in-human-robot-interaction",
       "target": "human-ai-interaction"
     },
     {
       "source": "source-the-role-of-frustration-in-human-robot-interaction",
       "target": "trust"
+    },
+    {
+      "source": "source-the-watchtower-imperative-lifespan-calibrated-evaluation-for-frontier-ai",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-the-watchtower-imperative-lifespan-calibrated-evaluation-for-frontier-ai",
@@ -9550,6 +9496,10 @@
     },
     {
       "source": "source-toward-personalized-social-robots-for-child-well-being-data-requirement-principles-from-a-recommender-system-perspective",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-toward-personalized-social-robots-for-child-well-being-data-requirement-principles-from-a-recommender-system-perspective",
       "target": "mental-health"
     },
     {
@@ -9567,6 +9517,10 @@
     {
       "source": "source-toward-trustworthy-large-language-model-agents-in-healthcare",
       "target": "medical-ai"
+    },
+    {
+      "source": "source-towards-an-extensible-benchmark-for-spoken-dialogue-with-social-robots",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-towards-an-extensible-benchmark-for-spoken-dialogue-with-social-robots",
@@ -9590,7 +9544,15 @@
     },
     {
       "source": "source-towards-industry-5.0-human-robot-interaction-and-collaboration",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-towards-industry-5.0-human-robot-interaction-and-collaboration",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-towards-trustworthy-autonomous-robots-an-explainable-ai-based-decision-framework",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-towards-trustworthy-autonomous-robots-an-explainable-ai-based-decision-framework",
@@ -9641,12 +9603,20 @@
       "target": "trust"
     },
     {
+      "source": "source-trust-autonomous-hrc-responsive-policies",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-trust-hospital-follow-up-scale",
       "target": "trust"
     },
     {
       "source": "source-trust-layers-state-anxiety",
       "target": "trust"
+    },
+    {
+      "source": "source-trust-layers-state-anxiety",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-trust-psychology-reliance",
@@ -9686,7 +9656,15 @@
     },
     {
       "source": "source-understanding-and-resolving-failures-in-human-robot-interaction",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-understanding-and-resolving-failures-in-human-robot-interaction",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-understanding-operator-attitudes-toward-ai-supported-decision-making-in-maritime-operations",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-understanding-operator-attitudes-toward-ai-supported-decision-making-in-maritime-operations",
@@ -9770,6 +9748,10 @@
     },
     {
       "source": "source-vision-language-models-for-egocentric-video-from-hand-object-interaction-to-embodied-ai",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-vision-language-models-for-egocentric-video-from-hand-object-interaction-to-embodied-ai",
       "target": "trust"
     },
     {
@@ -9841,6 +9823,10 @@
       "target": "chatbots"
     },
     {
+      "source": "source-what-human-ai-interaction-leaves-behind-residual-human-states",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-what-is-a-robot",
       "target": "human-ai-interaction"
     },
@@ -9902,7 +9888,15 @@
     },
     {
       "source": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction",
       "target": "explainability"
+    },
+    {
+      "source": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction",
+      "target": "human-robot-interaction"
     },
     {
       "source": "source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction",

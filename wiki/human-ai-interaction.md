@@ -287,8 +287,10 @@
 - raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md
 - raw_feeling-understood-by-ai-misjudges-moral-values.md
 - raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md
+- raw_some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md
+- raw_generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md
 
-**Last updated**: 2026-12-19
+**Last updated**: 2026-12-20
 
 ---
 
@@ -297,6 +299,14 @@
 **Human-AI Interaction** is a multidisciplinary domain examining how humans communicate, collaborate, and co-exist with AI systems. Rather than viewing AI strictly as an autonomous agent, contemporary design frameworks emphasize **Human-Centered AI (HCAI)**—an approach that puts human needs, values, and capabilities at the center of system design and operation, ensuring AI augments human abilities rather than diminishing or replacing them (source: What Is Human-Centered AI (HCAI)_.md). For beginners, it is recommended to approach AI as a sophisticated tool with specific functions rather than a human-like entity to manage expectations and interactions effectively (source: raw_plus-tips-on-getting-started-with-ai-safely.md).
 
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
+
+### Physical Human-Robot Interaction Safety and Evaluation
+
+In the domain of physical human-robot interaction (pHRI), ensuring safety during physical contact is paramount. Traditional metrics like Mean Reflected Mass (MRM) can provide inaccurate and unbounded estimates of collision severity, particularly in constrained robotic systems or when motion is limited to specific subspaces (source: raw_generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md). To address this, Generalized Mean Reflected Mass (GMRM) has been introduced. GMRM is a dimension-adaptive metric that focuses on the relevant subspace of motion or potential contact directions, offering more stable and meaningful collision severity evaluations (source: raw_generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md). This advancement allows for more accurate motion optimization and control in human-robot collaboration, contributing to enhanced [[trust]] and safety in physical interactions (source: raw_generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md).
+
+### Application in Healthcare Settings
+
+While AI is increasingly integrated into various sectors, its application in specialized environments like hospital Sterile Processing Departments (SPDs) is still nascent (source: raw_some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md). These departments, critical for reprocessing surgical instruments, face challenges such as instrument variability, cluttered environments, and contamination risks, which limit current automation efforts (source: raw_some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md). Research in this area emphasizes the critical role of Human-Robot Interaction (HRI), highlighting that current integration of HRI is limited and requires further investigation (source: raw_some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md). Rather than pursuing full automation, a proposed strategy is selective task augmentation, where robots support and complement human expertise to achieve clinically viable deployments within existing hospital workflows (source: raw_some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md). This aligns with the broader principle of human-centered AI, ensuring that technology enhances, rather than replaces, human professionals in critical healthcare operations (source: What Is Human-Centered AI (HCAI)_.md, raw_some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md).
 
 ### Understanding and Steering AI Behaviors Through Data
 
@@ -513,10 +523,6 @@ Current evaluation methods for conversational AI often fail to capture the nuanc
 ### Advancing Social Cognition and General Intelligence
 
 Recent advancements in AI are exploring sophisticated frameworks to move beyond current limitations in areas like social cognition and general intelligence. One such development is the **Mental World Model (MWM)**, coupled with the **Multi-Branch Mental Evolution Architecture (MMEA)**. This framework aims to explicitly construct subjective worlds for AI, model the dynamic interplay between cognition and mental states, and simulate the continuous evolution of these states over time, influenced by historical experiences (source: raw_beyond-large-language-models-a-mental-world-model-framework.md). This approach tackles deficiencies in existing Large Language Models (LLMs) and Theory of Mind (ToM) methods by providing unified mechanisms for these complex processes (source: raw_beyond-large-language-models-a-mental-world-model-framework.md). The MWM and MMEA have demonstrated superior accuracy on benchmarks like DynToM (96.48%) and RecToM (94.00%), significantly outperforming leading LLMs and specialized ToM methods (source: raw_beyond-large-language-models-a-mental-world-model-framework.md). This research indicates substantial gains in mental state and behavior prediction, long-sequence prediction, and implicit mental state inference, paving the way for AI that can infer underlying mental states and dynamically simulate internal cognitive processes (source: raw_beyond-large-language-models-a-mental-world-model-framework.md). Such advancements hold potential for causal reasoning, personalized AI, sustained human-AI interaction, and progress toward Artificial General Intelligence (AGI) (source: raw_beyond-large-language-models-a-mental-world-model-framework.md).
-
-### Enhancing Cybersecurity for Critical Infrastructures
-
-A novel framework has been introduced that integrates Digital Twin technology with a Cyber-Social Security model to enhance the assessment of cyberattack impacts on critical infrastructures (source: raw_a-digital-twin-to-improve-cyber-social-impact.md). This approach moves beyond traditional cybersecurity models that focus solely on technical metrics by incorporating societal and operational consequences. The framework utilizes virtualized environments for threat simulation and leverages Large Language Models (LLMs) for initial analysis and reporting. A key contribution is the Cyber-Social Vulnerability Scoring System (CSVSS), which quantifies cyber-social impact by extending existing vulnerability scoring systems. Crucially, the framework adopts a human-in-the-loop design, ensuring human analysts retain ultimate decision-making authority, supported by explainable AI (XAI) feedback for validating LLM outputs (source: raw_a-digital-twin-to-improve-cyber-social-impact.md). This methodology provides a more comprehensive understanding and management of cyber threats in vital sectors (source: raw_a-digital-twin-to-improve-cyber-social-impact.md).
 
 ### Improving AI Explanation Understanding
 
@@ -785,3 +791,5 @@ In the realm of physical human-robot interaction (pHRI), cooperative manipulatio
 *   [[source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt]]
 *   [[source-feeling-understood-by-ai-misjudges-moral-values]]
 *   [[source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets]]
+*   [[source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing]]
+*   [[source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation]]

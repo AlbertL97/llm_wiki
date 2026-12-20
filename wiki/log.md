@@ -5367,3 +5367,29 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-20 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md
+- raw/raw_generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md
+- wiki/human-robot-interaction.md
+- wiki/medical-ai.md
+- wiki/human-ai-interaction.md
+- wiki/source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md
+- wiki/trust.md
+- wiki/measurement-tools.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Some Robots Downstairs: Do robots have a place in Sterile Processing?" and created summary page wiki/source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md.
+- Ingested "Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation" and created summary page wiki/source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

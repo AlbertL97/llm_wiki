@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-19
+**Last updated**: 2026-12-20
 
 ## Orientation
 
@@ -321,6 +321,8 @@
 - [[source-classification-bayesian-latent-score-model-multivariate-functional-data-autism-spectrum-disorder-scoring]] — Summary of Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring.
 - [[source-ai-usage-limits-and-token-anxiety]] — Summary of AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations.
 - [[source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction]] — Summary of What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction.
+- [[source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing]] — Summary of Some Robots Downstairs: Do robots have a place in Sterile Processing?.
+- [[source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation]] — Summary of Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation.
 
 ## Core theoretical frameworks
 
