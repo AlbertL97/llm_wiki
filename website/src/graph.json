@@ -925,6 +925,13 @@
       "summary": ""
     },
     {
+      "id": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors",
+      "name": "Source Summary: Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
       "name": "Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL",
       "val": 1.5,
@@ -3851,6 +3858,10 @@
       "target": "source-feeling-understood-by-ai-misjudges-moral-values"
     },
     {
+      "source": "anthropomorphism",
+      "target": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors"
+    },
+    {
       "source": "chatbots",
       "target": "chatbots"
     },
@@ -3917,6 +3928,10 @@
     {
       "source": "chatbots",
       "target": "source-feeling-understood-by-ai-misjudges-moral-values"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors"
     },
     {
       "source": "explainability",
@@ -4721,6 +4736,10 @@
     {
       "source": "human-ai-interaction",
       "target": "source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors"
     },
     {
       "source": "introspective-awareness",
@@ -6219,6 +6238,10 @@
       "target": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets"
     },
     {
+      "source": "persuasion-and-influence",
+      "target": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors"
+    },
+    {
       "source": "qualitative-methods",
       "target": "source-qualitati"
     },
@@ -7448,6 +7471,10 @@
     },
     {
       "source": "source-design-and-evaluation-of-epira-an-automated-interview-system-for-case-investigation-and-contact-tracing",
+      "target": "trust"
+    },
+    {
+      "source": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors",
       "target": "trust"
     },
     {

@@ -5393,3 +5393,26 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-21 — Cloud Automation Ingestion Ingested 1 Source(s)
+
+**Source(s)**:  
+- raw/raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
+- wiki/chatbots.md
+- wiki/human-ai-interaction.md
+- wiki/trust.md
+- wiki/anthropomorphism.md
+- wiki/persuasion-and-influence.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News" and created summary page wiki/source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

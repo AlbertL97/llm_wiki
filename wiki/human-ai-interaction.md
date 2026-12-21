@@ -289,8 +289,9 @@
 - raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md
 - raw_some-robots-downstairs-do-robots-have-a-place-in-sterile-processing.md
 - raw_generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md
+- raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
 
-**Last updated**: 2026-12-20
+**Last updated**: 2026-12-21
 
 ---
 
@@ -299,6 +300,10 @@
 **Human-AI Interaction** is a multidisciplinary domain examining how humans communicate, collaborate, and co-exist with AI systems. Rather than viewing AI strictly as an autonomous agent, contemporary design frameworks emphasize **Human-Centered AI (HCAI)**—an approach that puts human needs, values, and capabilities at the center of system design and operation, ensuring AI augments human abilities rather than diminishing or replacing them (source: What Is Human-Centered AI (HCAI)_.md). For beginners, it is recommended to approach AI as a sophisticated tool with specific functions rather than a human-like entity to manage expectations and interactions effectively (source: raw_plus-tips-on-getting-started-with-ai-safely.md).
 
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
+
+### Audience Preferences for AI in Journalism
+
+Research into audience preferences for AI agents in journalism reveals a nuanced landscape. A large-scale, three-country experiment (US, UK, Switzerland) found that audiences generally preferred text-based AI agents over audiovisual personas for journalistic tasks, exhibiting less willingness to engage with the latter (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md). Furthermore, participants favored AI agents that were designed to represent real journalists over anonymous ones (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md). Features such as mood management or wit in AI agents were often perceived negatively, suggesting that audiences prioritize journalistic integrity and standards over humanlike interaction styles (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md). This suggests that for AI operating in professional contexts like journalism, "human anchoring" (credibility and adherence to norms) is more important than "human likeness" (anthropomorphism) (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md).
 
 ### Physical Human-Robot Interaction Safety and Evaluation
 
@@ -793,3 +798,4 @@ In the realm of physical human-robot interaction (pHRI), cooperative manipulatio
 *   [[source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets]]
 *   [[source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing]]
 *   [[source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation]]
+*   [[source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors]]

@@ -86,8 +86,9 @@
 - raw_social-but-not-too-social-robots-gating-human-social-behavior.md
 - raw_reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development.md
 - raw_feeling-understood-by-ai-misjudges-moral-values.md
+- raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
 
-**Last updated**: 2026-12-19
+**Last updated**: 2026-12-21
 
 ---
 
@@ -355,6 +356,8 @@ The increasing use of AI in developing other AIs, known as recursive self-improv
 **Cross-Cultural Variations**: Significant differences were observed in the attribution of consciousness and the perception of AI advice's cultural fit across the surveyed countries, highlighting the influence of cultural context on human-AI interaction (source: raw_feeling-understood-by-ai-misjudges-moral-values.md).
 **The Illusion of Alignment**: The findings suggest a prevalent gap between the user's felt sense of alignment with the AI and the AI's actual computational capabilities to understand and model complex human values (source: raw_feeling-understood-by-ai-misjudges-moral-values.md).
 
+**In the realm of journalism, audience preferences for AI interlocutors reveal a preference for adherence to journalistic norms over humanlike interaction styles.** Research across the US, UK, and Switzerland found that audiences favored text-based AI agents, and preferred personas that represented real journalists over anonymous ones (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md). Features that aimed for human likeness, such as mood management or wit, were perceived negatively (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md). This indicates that for journalistic AI, users prioritize "human anchoring" through credibility and standards rather than "human likeness" (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md).
+
 ## Related pages
 
 - [[source-the-rise-of-parasitic-ai]]
@@ -453,3 +456,4 @@ The increasing use of AI in developing other AIs, known as recursive self-improv
 - [[source-social-but-not-too-social-robots-gating-human-social-behavior]]
 - [[source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development]]
 - [[source-feeling-understood-by-ai-misjudges-moral-values]]
+- [[source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors]]

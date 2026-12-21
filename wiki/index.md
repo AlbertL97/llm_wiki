@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-20
+**Last updated**: 2026-12-21
 
 ## Orientation
 
@@ -91,6 +91,7 @@
 - [[source-data-standards-for-humanoid-robotics-the-missing-infrastructure-for-physical-ai]] — Summary of Data Standards for Humanoid Robotics: The Missing Infrastructure for Physical AI.
 - [[source-data-standards-for-humanoid-robotics-the-missing-infrastructure-for-physical-ai-1]] — Summary of Data Standards for Humanoid Robotics: The Missing Infrastructure for Physical AI.
 - [[source-design-and-evaluation-of-epira-an-automated-interview-system-for-case-investigation-and-contact-tracing]] — Summary of Design and Evaluation of Epira: An Automated Interview System for Case Investigation and Contact Tracing.
+- [[source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors]] — Summary of Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News.
 - [[source-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl]] — Summary of Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL.
 - [[source-designing-human-mediated-ai-guidance-ready-together-for-personalized-family-emergency-preparedness]] — Summary of Designing Human-mediated AI Guidance: Ready Together for Personalized Family Emergency Preparedness.
 - [[source-designing-social-robots-for-inclusive-child-wellbeing-assessment]] — Summary of Designing Social Robots for Inclusive Child Wellbeing Assessment: Insights from Communities Supporting Developmental Language Disorder and Forced Migration.
