@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-21
+**Last updated**: 2026-12-22
 
 ## Orientation
 
@@ -98,6 +98,7 @@
 - [[source-designing-social-robots-for-social-cognition-training-with-autistic-adults]] — Summary of Designing Social Robots for Social-Cognition Training with Autistic Adults.
 - [[source-detecting-student-misalignment-through-the-analysis-of-interactions-with-an-educational-chatbot]] — Summary of Detecting Student Misalignment through the Analysis of Interactions with an Educational Chatbot.
 - [[source-development-of-anthropomorphic-arm-for-collaborative-and-home-service-robot-charmie]] — Summary of Development of Anthropomorphic Arm for collaborative and Home Service Robot CHARMIE.
+- [[source-dexwla-scaling-embodied-foundation-models-for-agentic-dexterous-manipulation]] — Summary of DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation.
 - [[source-directional-ai-advice-experimental-evidence-from-healthcare]] — Summary of Directional AI Advice: Experimental Evidence from Healthcare.
 - [[source-diffusion-policies-for-short-horizon-planning-in-robot-crowd-navigation]] — Summary of Diffusion Policies for Short-Horizon Planning in Robot Crowd Navigation.
 - [[source-diffusion-tv-experiencing-diffusion-models-through-tangible-embodied-interaction]] — Summary of Diffusion TV: Experiencing Diffusion Models through Tangible, Embodied Interaction.
@@ -223,8 +224,9 @@
 - [[source-plus-tips-on-getting-started-with-ai-safely]] — Summary of Plus tips on getting started with AI safely.
 - [[source-poli-bias-understanding-and-measuring-large-language-model-biases-in-international-political-conflicts]] — Summary of Poli-Bias: Understanding and Measuring Large Language Model Biases in International Political Conflicts.
 - [[source-persistent-retrieval-for-conversational-agents-a-study-of-retrieval-efficiency]] — Summary of Persistent Retrieval for Conversational Agents: A Study of Retrieval Efficiency.
-- [[source-problem-humanoid-robot]] — Summary of MKBHD's video critique of 1X Technologies' NEO humanoid, teleoperation gap, and Expert Mode privacy risks.
+- [[source-prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction]] — Summary of Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction.
 - [[source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability]] — Summary of Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability.
+- [[source-problem-humanoid-robot]] — Summary of MKBHD's video critique of 1X Technologies' NEO humanoid, teleoperation gap, and Expert Mode privacy risks.
 - [[source-provenance-aware-belief-updating-in-human-ai-feedback-loops]] — Summary of Provenance-Aware Belief Updating in Human-AI Feedback Loops.
 - [[source-psychological-competence-as-a-missing-dimension-in-ai-evaluation]] — Summary of Psychological Competence as a Missing Dimension in AI Evaluation.
 - [[source-psychological-competence-as-a-missing-dimension-in-ai-evaluation-1]] — Summary of Psychological Competence as a Missing Dimension in AI Evaluation.

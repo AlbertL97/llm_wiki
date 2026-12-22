@@ -974,6 +974,13 @@
       "summary": ""
     },
     {
+      "id": "source-dexwla-scaling-embodied-foundation-models-for-agentic-dexterous-manipulation",
+      "name": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-dialfork-evaluating-procedural-hallucination-conversational-agents",
       "name": "DialFork: Evaluating Procedural Hallucination in Conversational Agents",
       "val": 1.5,
@@ -2145,6 +2152,13 @@
     {
       "id": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability",
       "name": "Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction",
+      "name": "Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -4286,6 +4300,10 @@
       "target": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets"
     },
     {
+      "source": "explainability",
+      "target": "source-prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction"
+    },
+    {
       "source": "human-ai-interaction",
       "target": "human-ai-interaction"
     },
@@ -4740,6 +4758,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-dexwla-scaling-embodied-foundation-models-for-agentic-dexterous-manipulation"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction"
     },
     {
       "source": "introspective-awareness",
@@ -7514,6 +7540,10 @@
       "target": "human-robot-interaction"
     },
     {
+      "source": "source-dexwla-scaling-embodied-foundation-models-for-agentic-dexterous-manipulation",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-dialfork-evaluating-procedural-hallucination-conversational-agents",
       "target": "chatbots"
     },
@@ -8892,6 +8922,10 @@
     {
       "source": "source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability",
       "target": "chatbots"
+    },
+    {
+      "source": "source-prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction",
+      "target": "trust"
     },
     {
       "source": "source-provenance-aware-belief-updating-in-human-ai-feedback-loops",
