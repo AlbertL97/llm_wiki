@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-22
+**Last updated**: 2026-12-23
 
 ## Orientation
 
@@ -173,6 +173,7 @@
 - [[source-image-quality-dependent-degradation-for-ai-systems]] — Summary of Image Quality Dependent Degradation for AI Systems.
 - [[source-in-a-lonely-world-widespread-ai-chatbots-and-companions-pose-unique-psychological-risks]] — Summary of In a lonely world, widespread AI chatbots and ‘companions’ pose unique psychological risks.
 - [[source-invisible-agents-uninformed-patients-towards-responsible-deployment-of-autonomous-ai-diagnostic-agents-in-sub-saharan-africa]] — Summary of Invisible Agents, Uninformed Patients: Towards Responsible Deployment Of Autonomous AI Diagnostic Agents In Sub-Saharan Africa.
+- [[source-iris-imagined-references-for-interaction-synthesis]] — Summary of Linker-IRIS: Imagined References for Interaction Synthesis.
 - [[source-irwoz-2-0-llm-driven-dialogue-dataset-industrial-robot-conversations]] — Summary of IRWOZ 2.0: A Large Language Model-driven Dialogue Dataset for Industrial Robot Conversations.
 - [[source-joint-decoupled-iterative-cbct-reconstruction-with-hybrid-scatter-estimation-and-voxel-adaptive-beam-hardening-correction]] — Summary of Joint-decoupled iterative CBCT reconstruction with hybrid scatter estimation and voxel-adaptive beam hardening correction.
 - [[source-just-between-us-exploring-a-wearable-mediated-channel-for-discreet-human-agent-interaction-in-a-shared-game-setting]] — Summary of Just Between Us? Exploring a Wearable-Mediated Channel for Discreet Human-Agent Interaction in a Shared Game Setting.

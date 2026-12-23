@@ -25,8 +25,9 @@
 - raw_lm-based-personalized-travel-planner.md
 - raw_evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams.md
 - raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md
+- raw_linker-iris-imagined-references-for-interaction-synthesis.md
 
-**Last updated**: 2026-12-18
+**Last updated**: 2026-12-23
 
 ---
 
@@ -95,6 +96,9 @@ Rather than relying on single-agent reasoning pathways, advanced metacognitive a
 
 ### 10. Standardized Human-Robot Collaboration Protocols
 The integration of Generative AI (GenAI) into robotic systems has highlighted fragmentation in the human-robot interaction (HRI) layer, impeding effective human-in-the-loop collaboration (source: raw_human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol.md). To address this, the adoption of a unified communication standard, such as the Agent-Client Protocol (ACP) for HRI and the Model Context Protocol (MCP) for agent execution, is proposed (source: raw_human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol.md). This approach supports a fully decoupled three-layer architecture, separating human interaction, deliberative orchestration (using GenAI agents), and physical execution (source: raw_human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol.md). Such standardization enables interoperability across heterogeneous user interfaces, facilitates robot platform upgrades without client-specific changes, and provides native support for critical collaborative HRI features like real-time observability, human authorization, and task interruption (source: raw_human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol.md). Experimental validation on physical mobile robots has demonstrated effective real-time human-in-the-loop workflows with negligible latency (source: raw_human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol.md).
+
+### 10.1 Linker-IRIS: Imagined References for Interaction Synthesis
+The Linker-IRIS architecture addresses challenges in dexterous manipulation for robots by decoupling task planning from low-level contact control (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). It utilizes an image-generation model to create "anthropomorphic task keyframes," which are visual representations of desired hand postures and contact points (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). These keyframes enable higher-level foundation models to reason about tasks at an abstract level, facilitating control without direct, high-dimensional finger joint manipulation (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). This approach leads to efficiency gains in token costs and planning time, particularly with reusable scene geometry (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). The system is embodiment-pluggable, supports various robotic hands and camera setups, and incorporates scene understanding for kinematic and stability checks before mapping keyframes to action sequences (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md).
 
 ### 11. Energy-Based Schema Evolution for Long Conversational Memory
 
@@ -178,8 +182,10 @@ Research into human-AI teaming reveals a common challenge: teams often underperf
 - [[source-lm-based-personalized-travel-planner]]
 - [[source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams]]
 - [[source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt]]
+- [[source-linker-iris-imagined-references-for-interaction-synthesis]]
 - [[human-ai-interaction]]
 - [[metacognitive-agent-architectures]]
 - [[chatbots]]
 - [[trust]]
 - [[human-robot-interaction]]
+- [[anthropomorphism]]

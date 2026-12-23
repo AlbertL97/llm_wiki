@@ -87,8 +87,9 @@
 - raw_reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development.md
 - raw_feeling-understood-by-ai-misjudges-moral-values.md
 - raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
+- raw_linker-iris-imagined-references-for-interaction-synthesis.md
 
-**Last updated**: 2026-12-21
+**Last updated**: 2026-12-23
 
 ---
 
@@ -358,6 +359,9 @@ The increasing use of AI in developing other AIs, known as recursive self-improv
 
 **In the realm of journalism, audience preferences for AI interlocutors reveal a preference for adherence to journalistic norms over humanlike interaction styles.** Research across the US, UK, and Switzerland found that audiences favored text-based AI agents, and preferred personas that represented real journalists over anonymous ones (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md). Features that aimed for human likeness, such as mood management or wit, were perceived negatively (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md). This indicates that for journalistic AI, users prioritize "human anchoring" through credibility and standards rather than "human likeness" (source: raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md).
 
+**Linker-IRIS: Imagined References for Interaction Synthesis**
+Linker-IRIS is a novel architecture for robotic manipulation that separates task planning from low-level control. It generates "anthropomorphic task keyframes" using an image-generation model, which are visual representations of desired hand postures and contact points (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). These keyframes allow higher-level foundation models to reason about tasks at a more abstract, gesture-based level, bypassing direct control of individual finger joints (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). This approach leads to efficiency gains in planning and reduces token costs, while also being embodiment-pluggable for various robotic hands and camera setups (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). The system incorporates scene understanding and maps selected keyframes to action sequences, enhancing robots' ability to perform dexterous manipulation tasks in ways that can be perceived as more human-like in their planning and execution (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md).
+
 ## Related pages
 
 - [[source-the-rise-of-parasitic-ai]]
@@ -457,3 +461,4 @@ The increasing use of AI in developing other AIs, known as recursive self-improv
 - [[source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development]]
 - [[source-feeling-understood-by-ai-misjudges-moral-values]]
 - [[source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors]]
+- [[source-linker-iris-imagined-references-for-interaction-synthesis]]

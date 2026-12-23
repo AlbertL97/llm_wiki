@@ -292,8 +292,10 @@
 - raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
 - raw_dexwla-scaling-embodied-foundation-models-for-agentic-dexterous-manipulation.md
 - raw_prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction.md
+- raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md
+- raw_linker-iris-imagined-references-for-interaction-synthesis.md
 
-**Last updated**: 2026-12-22
+**Last updated**: 2026-12-23
 
 ---
 
@@ -302,6 +304,10 @@
 **Human-AI Interaction** is a multidisciplinary domain examining how humans communicate, collaborate, and co-exist with AI systems. Rather than viewing AI strictly as an autonomous agent, contemporary design frameworks emphasize **Human-Centered AI (HCAI)**—an approach that puts human needs, values, and capabilities at the center of system design and operation, ensuring AI augments human abilities rather than diminishing or replacing them (source: What Is Human-Centered AI (HCAI)_.md). For beginners, it is recommended to approach AI as a sophisticated tool with specific functions rather than a human-like entity to manage expectations and interactions effectively (source: raw_plus-tips-on-getting-started-with-ai-safely.md).
 
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
+
+### Privacy of Conversational Third Parties (CTPs)
+
+A significant emerging concern in human-AI interaction, particularly with Large Language Model (LLM)-based conversational agents (CAs), is the privacy of individuals who are not direct participants in the conversation but are referenced within it. These individuals are termed 'conversational third parties' (CTPs) (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md). To systematically study these references, a taxonomy named DRIP has been developed, categorizing CTPs by their **Domain** (social context), **Referent** (type of third party), **Identifiability** (ease of identification), and **Purpose** (intended action regarding the CTP) (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md). Analysis of large datasets like WildChat-4.8M indicates that a substantial majority of messages (65%) involve CTPs, with over 370,000 annotations made for directly identifiable CTPs (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md). The co-variation of DRIP subcategories suggests that the context of CTP discussion influences the potential risks associated with these references (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md). The DRIP framework provides a shared vocabulary to identify high-risk CTP references and to develop targeted safeguards, emphasizing that effective evaluation and governance of CAs must consider the privacy of absent individuals mentioned in conversations (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md).
 
 ### Audience Preferences for AI in Journalism
 
@@ -689,6 +695,10 @@ The **DexWLA** architecture represents a significant advancement in agentic dext
 
 The increasing integration of AI coding assistants into software development workflows raises significant concerns regarding code security. Research indicates that participants who freely utilized AI assistants produced code with substantially worse security outcomes compared to a control group (source: raw_prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction.md). However, providing security-aware guidance on prompting and verification practices dramatically improved code security, reducing insecure submissions from 16.8% to a mere 1.1% (source: raw_prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction.md). Notably, participants across AI-assisted conditions reported similar confidence levels in their code's security, suggesting that unguided AI use may lead to an overestimation of security due to an impaired ability to accurately assess code vulnerabilities (source: raw_prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction.md). Developers who received security guidance demonstrated more active supervision of AI assistants, employing security-focused prompts and diligently verifying generated solutions, indicating that fostering active assessment rather than passive reliance is key to mitigating security risks in human-AI interaction during software development (source: raw_prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction.md).
 
+### Linker-IRIS: Imagined References for Interaction Synthesis
+
+The **Linker-IRIS** architecture introduces a novel two-layer approach to enhance robotic dexterity in manipulation tasks, aiming to overcome the challenges of controlling high-dimensional gesture spaces. It achieves this by separating task planning from low-level contact control. A key innovation is the use of an image-generation model to produce "anthropomorphic task keyframes," which visually represent desired hand postures and functional contact points for a given task (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). These keyframes allow higher-level foundation models to reason about tasks at a more abstract gesture and contact point level, bypassing the need for direct control of individual finger joints (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). This architectural separation leads to significant efficiency gains, demonstrated by reduced token costs and planning times, especially when reusing scene geometry (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). Linker-IRIS is designed for embodiment flexibility, supporting various robotic hands and camera setups, and incorporates 3D scene reconstruction to identify physically valid contact states based on kinematics, reachability, and stability (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). Ultimately, the system successfully maps selected keyframes to embodiment-specific action sequences, contributing to more sophisticated and interactive robotic capabilities in human-robot interaction (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md).
+
 ## Related pages
 
 *   [[human-ai-interaction]]
@@ -811,3 +821,5 @@ The increasing integration of AI coding assistants into software development wor
 *   [[source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors]]
 *   [[source-dexwla-scaling-embodied-foundation-models-for-agentic-dexterous-manipulation]]
 *   [[source-prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction]]
+*   [[source-understanding-third-party-privacy-in-llm-based-conversational-agents]]
+*   [[source-linker-iris-imagined-references-for-interaction-synthesis]]

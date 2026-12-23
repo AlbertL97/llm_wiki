@@ -5441,3 +5441,30 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-23 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md
+- raw/raw_linker-iris-imagined-references-for-interaction-synthesis.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-understanding-third-party-privacy-in-llm-based-conversational-agents.md
+- wiki/human-ai-interaction.md
+- wiki/trust.md
+- wiki/chatbots.md
+- wiki/source-linker-iris-imagined-references-for-interaction-synthesis.md
+- wiki/human-robot-interaction.md
+- wiki/anthropomorphism.md
+- wiki/metacognitive-agent-architectures.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents" and created summary page wiki/source-understanding-third-party-privacy-in-llm-based-conversational-agents.md.
+- Ingested "Linker-IRIS: Imagined References for Interaction Synthesis" and created summary page wiki/source-linker-iris-imagined-references-for-interaction-synthesis.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

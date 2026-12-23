@@ -1758,6 +1758,13 @@
       "summary": ""
     },
     {
+      "id": "source-linker-iris-imagined-references-for-interaction-synthesis",
+      "name": "Source Summary: Linker-IRIS: Imagined References for Interaction Synthesis",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-llm-council-synthetic-cognitive-systems",
       "name": "Synthetic Cognitive Systems and the Evolution of LLM-Councils",
       "val": 1.5,
@@ -2775,6 +2782,13 @@
     {
       "id": "source-understanding-operator-attitudes-toward-ai-supported-decision-making-in-maritime-operations",
       "name": "Understanding Operator Attitudes Toward AI-Supported Decision Making in Maritime Operations",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-understanding-third-party-privacy-in-llm-based-conversational-agents",
+      "name": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3876,6 +3890,10 @@
       "target": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors"
     },
     {
+      "source": "anthropomorphism",
+      "target": "source-linker-iris-imagined-references-for-interaction-synthesis"
+    },
+    {
       "source": "chatbots",
       "target": "chatbots"
     },
@@ -3946,6 +3964,10 @@
     {
       "source": "chatbots",
       "target": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-understanding-third-party-privacy-in-llm-based-conversational-agents"
     },
     {
       "source": "explainability",
@@ -4766,6 +4788,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-understanding-third-party-privacy-in-llm-based-conversational-agents"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-linker-iris-imagined-references-for-interaction-synthesis"
     },
     {
       "source": "introspective-awareness",
@@ -5889,6 +5919,10 @@
     },
     {
       "source": "metacognitive-agent-architectures",
+      "target": "source-linker-iris-imagined-references-for-interaction-synthesis"
+    },
+    {
+      "source": "metacognitive-agent-architectures",
       "target": "metacognitive-agent-architectures"
     },
     {
@@ -5902,6 +5936,10 @@
     {
       "source": "metacognitive-agent-architectures",
       "target": "human-robot-interaction"
+    },
+    {
+      "source": "metacognitive-agent-architectures",
+      "target": "anthropomorphism"
     },
     {
       "source": "mind-perception",
@@ -8452,6 +8490,10 @@
       "target": "human-ai-interaction"
     },
     {
+      "source": "source-linker-iris-imagined-references-for-interaction-synthesis",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-llm-council-synthetic-cognitive-systems",
       "target": "human-ai-interaction"
     },
@@ -9733,6 +9775,10 @@
     },
     {
       "source": "source-understanding-operator-attitudes-toward-ai-supported-decision-making-in-maritime-operations",
+      "target": "trust"
+    },
+    {
+      "source": "source-understanding-third-party-privacy-in-llm-based-conversational-agents",
       "target": "trust"
     },
     {

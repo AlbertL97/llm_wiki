@@ -218,8 +218,9 @@
 - raw_generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md
 - raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
 - raw_prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction.md
+- raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md
 
-**Last updated**: 2026-12-22
+**Last updated**: 2026-12-23
 
 ---
 
@@ -233,7 +234,7 @@ For an interaction to be safe and efficient, the user's trust must be **calibrat
 
 ### Perceived Understanding and Misjudgment of Moral Values in AI
 
-Research across six countries (Egypt, India, Kazakhstan, Mexico, Nigeria, and the United States) reveals a significant disconnect between users' subjective experience of feeling understood by AI chatbots and the AI's actual ability to accurately model human moral values (source: raw_feeling-understood-by-ai-misjudges-moral-values.md). While a majority of users reported feeling understood, this perception did not align with the AI's objective performance in predicting their moral judgments, which was found to be at chance levels or worse compared to aggregate user responses (source: raw_feeling-understood-by-ai-misjudges-moral-values.md).
+Research across six countries (Egypt, India, Kazakhstan, Mexico, Nigeria, and the United States) reveals a significant disconnect between users' subjective experience of feeling understood by AI chatbots and the AI's actual ability to accurately model human moral values (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md, raw_feeling-understood-by-ai-misjudges-moral-values.md). While a majority of users reported feeling understood, this perception did not align with the AI's objective performance in predicting their moral judgments, which was found to be at chance levels or worse compared to aggregate user responses (source: raw_feeling-understood-by-ai-misjudges-moral-values.md).
 
 ### Confiding, Cultural Fit, and AI Advice
 
@@ -250,6 +251,10 @@ Significant cross-cultural differences were observed in how users attributed con
 ### The Illusion of Alignment
 
 The findings from this research suggest a prevalent "illusion of alignment," where users feel a strong sense of connection and understanding with AI, even when the AI's actual computational capacity to model complex human values like moral judgments is deficient (source: raw_feeling-understood-by-ai-misjudges-moral-values.md). This gap between perceived alignment and actual performance poses a challenge for developing genuinely trustworthy AI systems.
+
+### Third-Party Privacy in LLM-Based Conversational Agents
+
+LLM-based conversational agents (CAs) can pose privacy risks not only to direct users but also to "conversational third parties" (CTPs) – individuals referenced within the conversation but not participating directly (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md). A newly introduced DRIP taxonomy (Domain, Referent, Identifiability, Purpose) helps categorize and assess these references (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md). Analysis of a large dataset revealed that a significant majority of screened messages (65%) involved CTPs, with over 370,000 annotations for directly identifiable individuals (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md). Certain combinations within the DRIP taxonomy signal heightened risks of privacy violations and other harms, underscoring the need for evaluation and governance of CAs that accounts for the privacy of absent individuals (source: raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md).
 
 ### Steering AI Behaviors with Behavior Gradient Fields
 
@@ -628,7 +633,7 @@ In AI-assisted self-diagnosis, the design of the AI's voice output has been inve
 
 ### **AI Chatbot Compliance with robots.txt**
 
-Generative AI chatbots rely on accessing and synthesizing web content, raising critical questions about their adherence to website owners' consent, primarily managed through the `robots.txt` protocol. A controlled audit of six major chatbot services, using a honeypot method over 120 days, assessed their compliance with `robots.txt` directives (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). The study found inconsistent compliance, with most services initially honoring consent but struggling to effectively revoke consent for already indexed content (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.md). Pipeline discrepancies, where AI agents reading `robots.txt` are separate from content-fetching agents, were identified as a key reason for this difficulty (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.md). This asymmetry places an undue burden on content creators and raises significant fairness and governance concerns for ethical data handling in AI (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.md). The research also introduces a reusable honeypot methodology for auditing AI compliance during inference time (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.md).
+Generative AI chatbots rely on accessing and synthesizing web content, raising critical questions about their adherence to website owners' consent, primarily managed through the `robots.txt` protocol. A controlled audit of six major chatbot services, using a honeypot method over 120 days, assessed their compliance with `robots.txt` directives (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). The study found inconsistent compliance, with most services initially honoring consent but struggling to effectively revoke consent for already indexed content (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). Pipeline discrepancies, where AI agents reading `robots.txt` are separate from content-fetching agents, were identified as a key reason for this difficulty (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). This asymmetry places an undue burden on content creators and raises significant fairness and governance concerns for ethical data handling in AI (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). The research also introduces a reusable honeypot methodology for auditing AI compliance during inference time (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md).
 
 ### 1. Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts
 
@@ -1143,10 +1148,4 @@ In high-stakes contexts (such as clinical workflows), trust calibration is safet
 - **Automation Bias**: The clinical tendency to uncritically trust and accept automated AI suggestions (e.g., in diagnostic image screening), leading clinicians to fail to notice and correct model errors (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md).
 - **Complacency Bias**: Overreliance on the system that leads to diminished clinician vigilance.
 - **Deskilling**: The long-term erosion of human clinical diagnostic skills due to continuous cognitive outsourcing to automated systems (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md).
-- **Usability Failures and Trust Erosion**: Real-world studies show that usability failures degrade trust. For example, Google Health's retinopathy deep learning tool deployment in Thailand clinics suffered from high image-rejection rates, which disrupted workflows, increased staff workload, escalated stress, and delayed patient throughput (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md). Stress, workload, and usability are tightly coupled with trust; poor real-world interaction quality leads to workflow workarounds and trust erosion (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md).
-
-### 7. Media Representation Biases on Trust Calibration
-The communication medium chosen to present an advisor can distort a user's ability to calibrate trust correctly, introducing systematic biases under risk (source: A Comparison of Avatar-, Video-, and Robot-Mediated Interaction on Users’ Trust in Expertise.md).
-- **Avatar Negative Bias**: Graphical avatar representations generate a negative trust bias due to masked identity and synthetic visual cues. Users are significantly less likely to trust or rely on avatar advice, even when the avatar is the expert (source: A Comparison of Avatar-, Video-, and Robot-Mediated Interaction on Users’ Trust in Expertise.md).
-- **Robot Embodiment Compensation**: The physical presence of a colocated robotic humanoid compensates for the lack of identity or appearance cues, establishing high social telepresence and trust levels comparable to standard video-mediated communication (source: A Comparison of Avatar-, Video-, and Robot-Mediated Interaction on Users’ Trust in Expertise.md).
-- **Video Overtrust and the Verification Illusion**: High-resolution video projection is highly trusted due to realistic appearance
+- **Usability Failures and Trust Erosion**: Real-world studies show that usability failures degrade trust. For example, Google Health'
