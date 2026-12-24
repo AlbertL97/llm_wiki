@@ -219,8 +219,9 @@
 - raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
 - raw_prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction.md
 - raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md
+- raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md
 
-**Last updated**: 2026-12-23
+**Last updated**: 2026-12-24
 
 ---
 
@@ -251,6 +252,10 @@ Significant cross-cultural differences were observed in how users attributed con
 ### The Illusion of Alignment
 
 The findings from this research suggest a prevalent "illusion of alignment," where users feel a strong sense of connection and understanding with AI, even when the AI's actual computational capacity to model complex human values like moral judgments is deficient (source: raw_feeling-understood-by-ai-misjudges-moral-values.md). This gap between perceived alignment and actual performance poses a challenge for developing genuinely trustworthy AI systems.
+
+### Multilingual LLM Judges and Prompt Language Agreement
+
+A significant challenge in evaluating Large Language Models (LLMs), particularly those used as judges, is their inherent bias towards rewarding responses that align linguistically with the input prompt, often irrespective of true quality (source: raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md). This "prompt language agreement" bias means that an LLM judge is more likely to favor a response written in the same language as the prompt, even if other responses are objectively better (source: raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md). This can distort benchmark results and lead to inaccurate assessments of LLM capabilities, as seen in reduced agreement with human judgments on platforms like Chatbot Arena (source: raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md). The trustworthiness of LLM-based evaluation systems, especially in multilingual contexts, is therefore challenged, necessitating careful methodological design to mitigate such linguistic biases (source: raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md). This bias could also influence the behavior of AI companions and chatbots, leading them to prioritize language matching over accuracy or helpfulness (source: raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md).
 
 ### Third-Party Privacy in LLM-Based Conversational Agents
 
@@ -633,7 +638,7 @@ In AI-assisted self-diagnosis, the design of the AI's voice output has been inve
 
 ### **AI Chatbot Compliance with robots.txt**
 
-Generative AI chatbots rely on accessing and synthesizing web content, raising critical questions about their adherence to website owners' consent, primarily managed through the `robots.txt` protocol. A controlled audit of six major chatbot services, using a honeypot method over 120 days, assessed their compliance with `robots.txt` directives (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). The study found inconsistent compliance, with most services initially honoring consent but struggling to effectively revoke consent for already indexed content (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). Pipeline discrepancies, where AI agents reading `robots.txt` are separate from content-fetching agents, were identified as a key reason for this difficulty (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). This asymmetry places an undue burden on content creators and raises significant fairness and governance concerns for ethical data handling in AI (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). The research also introduces a reusable honeypot methodology for auditing AI compliance during inference time (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md).
+Generative AI chatbots rely on accessing and synthesizing web content, raising critical questions about their adherence to website owners' consent, primarily managed through the `robots.txt` protocol. A controlled audit of six major chatbot services, using a honeypot method over 120 days, assessed their compliance with `robots.txt` directives (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). The study found inconsistent compliance, with most services initially honoring consent but struggling to effectively revoke consent for already indexed content (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). Pipeline discrepancies, where AI agents reading `robots.txt` are separate from content-fetching agents, were identified as a key reason for this difficulty (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md). This asymmetry places an undue burden on content creators and raises significant fairness and governance concerns for ethical data handling in AI (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.md). The research also introduces a reusable honeypot methodology for auditing AI compliance during inference time (source: raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.md).
 
 ### 1. Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts
 
@@ -1139,13 +1144,4 @@ Implementing HCAI design principles is essential for cultivating trust and long-
 The MIRA model describes **epistemic trust** as a core mechanism regulating human-AI relationships, highlighting a central paradox in how users evaluate machine credibility (source: Artificial Intelligence and the Psychology of Human Connection.md):
 - **Superficial Trust Cues**: Although AI systems lack subjective experience, sentience, or real-world accountability, users readily calibrate trust using cognitive heuristics (source: Artificial Intelligence and the Psychology of Human Connection.md):
   - *Linguistic Fluency*: Users frequently conflate polished, confident, and fluent language style with accuracy and truth (source: Artificial Intelligence and the Psychology of Human Connection.md).
-  - *Perceived Impartiality*: AI is often interpreted as a neutral, objective entity that lacks the emotional volatility, personal grudges, or self-interest of human interactants (source: Artificial Intelligence and the Psychology of Human Connection.md).
-  - *Affirmation of Beliefs*: Confirmatory AI feedback that aligns with user opinions tends to deepen trust, which can reinforce cognitive biases and selective exposure (source: Artificial Intelligence and the Psychology of Human Connection.md).
-- **Relational Legitimacy and Risks**: Over time, these heuristics shift users' epistemic reliance to AI for emotional framing, reflection, and judgment in sensitive domains (source: Artificial Intelligence and the Psychology of Human Connection.md). This overtrust creates vulnerabilities, magnifying risks of emotional outsourcing, epistemic dependence, and susceptibility to subtle persuasive manipulation.
-
-### 6. Clinical Trust Calibration & Automation Bias
-In high-stakes contexts (such as clinical workflows), trust calibration is safety-critical. Poor user interface design and miscalibrated trust can lead to significant clinical risks (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md).
-- **Automation Bias**: The clinical tendency to uncritically trust and accept automated AI suggestions (e.g., in diagnostic image screening), leading clinicians to fail to notice and correct model errors (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md).
-- **Complacency Bias**: Overreliance on the system that leads to diminished clinician vigilance.
-- **Deskilling**: The long-term erosion of human clinical diagnostic skills due to continuous cognitive outsourcing to automated systems (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md).
-- **Usability Failures and Trust Erosion**: Real-world studies show that usability failures degrade trust. For example, Google Health'
+  - *Perceived Impartiality*: AI is often interpreted as a neutral, objective entity that lacks the emotional volatility, personal grudges, or self-interest of human interactants (source: Artificial Intelligence and the Psychology of

@@ -5468,3 +5468,31 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-24 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics.md
+- raw/raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics.md
+- wiki/human-ai-interaction.md
+- wiki/explainability.md
+- wiki/qualitative-methods.md
+- wiki/source-multilingual-llm-judges-reward-agreement-with-the-prompts-language.md
+- wiki/chatbots.md
+- wiki/measurement-tools.md
+- wiki/trust.md
+- wiki/ai-companions.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "The Artisan, the Enthusiast and the Herald: Three attitudes towards AI in research mathematics" and created summary page wiki/source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics.md.
+- Ingested "Multilingual LLM Judges Reward Agreement with the Prompt's Language" and created summary page wiki/source-multilingual-llm-judges-reward-agreement-with-the-prompts-language.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

@@ -1933,6 +1933,13 @@
       "summary": ""
     },
     {
+      "id": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language",
+      "name": "Source Summary: Multilingual LLM Judges Reward Agreement with the Prompt's Language",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-muvap-turn-taking-prediction",
       "name": "MuVAP: Multimodal Multiparty Voice Activity Projection for Turn-taking Prediction in the Wild",
       "val": 1.5,
@@ -2530,6 +2537,13 @@
     {
       "id": "source-tell-robot-what-not-to-do-a-negation-understanding-perspective",
       "name": "Source Summary: Tell Robot What Not to Do: A Negation Understanding Perspective",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics",
+      "name": "The Artisan, the Enthusiast and the Herald: Three attitudes towards AI in research mathematics",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3526,6 +3540,10 @@
       "target": "source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets"
     },
     {
+      "source": "ai-companions",
+      "target": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -3970,6 +3988,10 @@
       "target": "source-understanding-third-party-privacy-in-llm-based-conversational-agents"
     },
     {
+      "source": "chatbots",
+      "target": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language"
+    },
+    {
       "source": "explainability",
       "target": "source-ai-experts-warning-dangerous-llm-problem"
     },
@@ -4324,6 +4346,10 @@
     {
       "source": "explainability",
       "target": "source-prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction"
+    },
+    {
+      "source": "explainability",
+      "target": "source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics"
     },
     {
       "source": "human-ai-interaction",
@@ -4796,6 +4822,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-linker-iris-imagined-references-for-interaction-synthesis"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language"
     },
     {
       "source": "introspective-awareness",
@@ -5276,6 +5310,10 @@
     {
       "source": "measurement-tools",
       "target": "source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language"
     },
     {
       "source": "medical-ai",
@@ -6460,6 +6498,10 @@
     {
       "source": "qualitative-methods",
       "target": "source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts"
+    },
+    {
+      "source": "qualitative-methods",
+      "target": "source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics"
     },
     {
       "source": "social-media-and-online-communities",
@@ -8716,6 +8758,10 @@
     {
       "source": "source-moonwalk-mediating-operations-with-intent-evidence-action-alignment-across-junior-supervisor-review-workflows-in-animation-vfx-pre-production",
       "target": "chatbots"
+    },
+    {
+      "source": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language",
+      "target": "trust"
     },
     {
       "source": "source-muvap-turn-taking-prediction",

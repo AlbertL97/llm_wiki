@@ -178,8 +178,9 @@
 - raw_feeling-understood-by-ai-misjudges-moral-values.md
 - raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
 - raw_understanding-third-party-privacy-in-llm-based-conversational-agents.md
+- raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md
 
-**Last updated**: 2026-12-23
+**Last updated**: 2026-12-24
 
 ---
 
@@ -417,6 +418,8 @@ To address these challenges, the **LinkAgent 1.0** framework has been introduced
 
 LinkAgent 1.0 has demonstrated strong performance across various benchmarks. In voice interaction, it achieved 79.12% on FDB v3 and 85.00% timing recall on RealTalk-CN, outperforming models like Gemini Live and Qwen3.8 Omni Flash Realtime, respectively (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). For voice-based service tasks, it reached an average success rate of 58.11% on $τ^2$-Bench Voice and VitaBench, surpassing the integrated baseline Qwen-Audio-Agent (52.14%) (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). In long-horizon embodied tasks, it achieved success rates of 31.67% on Navigate-and-Report and 36.11% on Fetch-and-Deliver in TARSphere-Bench, outperforming previous baselines (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). The framework's practical viability has been validated through deployments on a humanoid robot in hotel reception and guided tour scenarios, showcasing its real-time capability to coordinate continuous interaction with complex task execution (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md). This advancement represents a significant step towards creating more capable and interactive robots that can effectively integrate natural language interaction with embodied tasks (source: raw_linkagent-1-0-bridging-continuous-human-robot-interaction-and-long-horizon-embodied-task-execution.md).
 
+A critical issue in evaluating LLMs, particularly when used as judges, is the tendency for them to exhibit biases that do not reflect true quality. Research on multilingual LLM judges reveals a strong bias towards rewarding responses that align with the language of the input prompt, even when response quality is identical (source: raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md). This "prompt language agreement" significantly influences preference judgments and can distort benchmark results, leading to inaccurate assessments of LLM capabilities and reduced agreement with human evaluations (source: raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md). For example, translating only the prompt into English can drastically increase the likelihood of an LLM judge favoring an English response, regardless of its actual content quality (source: raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md). This highlights the need for careful methodology in AI evaluation to distinguish genuine quality from adherence to linguistic cues in prompts, impacting [[trust]] in evaluation systems and the development of more reliable [[measurement-tools]] for [[human-ai-interaction]].
+
 ---
 
 ## Related pages
@@ -440,3 +443,4 @@ LinkAgent 1.0 has demonstrated strong performance across various benchmarks. In 
 *   [[source-feeling-understood-by-ai-misjudges-moral-values]]
 *   [[source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors]]
 *   [[source-understanding-third-party-privacy-in-llm-based-conversational-agents]]
+*   [[source-multilingual-llm-judges-reward-agreement-with-the-prompts-language]]

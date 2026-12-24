@@ -34,8 +34,9 @@
 - raw_worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement.md
 - raw_a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots.txt.md
 - raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md
+- raw_the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics.md
 
-**Last updated**: 2026-12-07
+**Last updated**: 2026-12-24
 
 ---
 
@@ -97,6 +98,8 @@ Generative AI chatbots' reliance on vast amounts of web content raises critical 
 
 Research involving college students' perspectives on using general-purpose AI chatbots for mental health support reveals critical considerations beyond factual accuracy. Students emphasize that harm can stem from the ordering, emphasis, and framing of AI responses (source: raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md). A significant finding is the expectation that AI systems encountering users in crisis should actively connect them to human support (source: raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md). This "supporting connection" role involves maintaining engagement with the user, providing clear and actionable instructions for seeking help, ensuring the recommended human support is reachable and available, and calibrating the urgency of the AI's response to the situation (source: raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md). This reframes AI's role in crisis as facilitating connection rather than merely providing a referral (source: raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md). The study contributes student-led recommendations for safer implementation of AI chatbots in mental health contexts, highlighting the concept of "interactional harm" and the importance of active support in connecting users to human resources (source: raw_beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts.md).
 
+A recent study has identified three distinct attitudes towards AI integration in research mathematics, aimed at early-career mathematicians: 'The Artisan' who views AI as a tool to augment current practices; 'The Enthusiast' who sees AI as transformative for discovery; and 'The Herald' who considers AI's potential impact on the fundamental nature of mathematics (source: raw_the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics.md). This categorization provides a conceptual framework to help young researchers navigate diverse perspectives on AI's role in mathematics and stimulate community discussion (source: raw_the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics.md).
+
 ### 1. Traditional Qualitative Methodologies
 - **User Interviews**: In-depth, semi-structured conversations designed to capture the user's mental models, expectations, and lived experiences with AI systems (source: Examining human-AI interaction in real-world healthcare beyond the laboratory.md).
 - **Focus Groups**: Interactive group discussions that reveal shared beliefs, cultural attitudes, and collaborative patterns concerning AI tools. This method is also instrumental in gathering insights for designing inclusive AI applications, such as for child wellbeing assessments (source: raw_designing-social-robots-for-inclusive-child-wellbeing-assessment.md).
@@ -156,3 +159,4 @@ Modern platforms leverage specialized AI to process unstructured audio and textu
 - [[source-worth-the-wait-how-response-time-and-streaming-shape-judgments-of-generative-ai-answers-and-chatbot-engagement]]
 - [[source-a-legion-of-unruly-robots-a-honeypot-audit-of-generative-ai-chatbot-services-compliance-with-robots]]
 - [[source-beyond-the-helpline-number-how-college-students-envision-safer-use-of-general-purpose-ai-chatbots-in-mental-health-contexts]]
+- [[source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics]]

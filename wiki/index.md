@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-23
+**Last updated**: 2026-12-24
 
 ## Orientation
 
@@ -270,6 +270,7 @@
 - [[source-teens-turn-to-ai-for-friendship]] — Summary of Teens say they are turning to AI for friendship.
 - [[source-tell-robot-what-not-to-do-a-negation-understanding-perspective]] — Summary of Tell Robot What Not to Do: A Negation Understanding Perspective.
 - [[source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt]] — Summary of Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt.
+- [[source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics]] — Summary of The Artisan, the Enthusiast and the Herald: Three attitudes towards AI in research mathematics.
 - [[source-the-case-for-vibe-modeling-a-missing-step-in-ai-based-trustworthy-software-development]] — Summary of The Case for Vibe Modeling: A Missing Step in AI-Based Trustworthy Software Development.
 - [[source-the-complexities-of-patient-centred-conversational-artificial-intelligence]] — Summary of The complexities of patient-centred conversational artificial intelligence.
 - [[source-the-event-centric-memory-with-query-aware-graph-augmentation-for-long-term-conversational-agents]] — Summary of Event-Centric Memory with Query-Aware Graph Augmentation for Long-Term Conversational Agents.
