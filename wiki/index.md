@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-24
+**Last updated**: 2026-12-25
 
 ## Orientation
 
@@ -50,10 +50,10 @@
 - [[source-avatar-video-robot-trust]] — Summary of the Ye Pan & Anthony Steed paper comparing trust formation across avatar, video, and robot media representations.
 - [[source-automated-metrics-human-evaluation]] — Summary of guide comparing automated rule-based metrics and human evaluations in AI system validation.
 - [[source-bees-chatgpt-consciousness]] — Summary of the ScienceDaily article and trends in cognitive sciences on bees, ChatGPT, and structural indicators of consciousness.
+- [[source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets]] — Summary of Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets.
 - [[source-behavioral-signatures-large-language-models]] — Summary of article outlining how Large Language Models exhibit unique, reproducible tendencies in communication style.
 - [[source-bencodic-a-large-scale-contextual-cyberbullying-corpus-for-bengali-political-news-discourse]] — Summary of BenCoDiC: A Large-Scale Contextual Cyberbullying Corpus for Bengali Political News Discourse FULL VERSION.
 - [[source-beating-exhaustive-search-for-degree-bounded-abductive-reasoning]] — Summary of Beating Exhaustive Search for Degree-Bounded Abductive Reasoning.
-- [[source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets]] — Summary of Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets.
 - [[source-beyond-large-language-models-a-mental-world-model-framework]] — Summary of Beyond Large Language Models: A Mental World Model Framework for Mental Modeling, Simulation, Evolution, and Interpretability.
 - [[source-beyond-proxy-metrics-mllms-as-human-surrogates-for-explainable-ai-evaluation]] — Summary of Beyond Proxy Metrics: MLLMs as Human Surrogates for Explainable AI Evaluation.
 - [[source-beyond-fluent-responses-finding-user-dissatisfaction-in-human-ai-interactions]] — Summary of Beyond Fluent Responses: Finding User Dissatisfaction in Human-AI Interactions.
@@ -328,6 +328,8 @@
 - [[source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction]] — Summary of What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction.
 - [[source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing]] — Summary of Some Robots Downstairs: Do robots have a place in Sterile Processing?.
 - [[source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation]] — Summary of Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation.
+- [[source-security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth]] — Summary of Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth.
+- [[source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction]] — Summary of RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction.
 
 ## Core theoretical frameworks
 

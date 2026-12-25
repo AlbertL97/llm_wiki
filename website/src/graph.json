@@ -2318,6 +2318,13 @@
       "summary": ""
     },
     {
+      "id": "source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction",
+      "name": "Source Summary: RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-robot-learning-human-demonstrations-handwritten-alphabet-trajectories-human-likeness-evaluation",
       "name": "Robot Learning from Human Demonstrations: Handwritten Alphabet Trajectories and Human-Likeness Evaluation",
       "val": 1.5,
@@ -2362,6 +2369,13 @@
     {
       "id": "source-secure-coding-drift-in-llm-assisted-post-quantum-cryptography-development-a-gamified-fix",
       "name": "Secure Coding Drift in LLM-Assisted Post-Quantum Cryptography Development: A Gamified Fix",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth",
+      "name": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3542,6 +3556,10 @@
     {
       "source": "ai-companions",
       "target": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language"
+    },
+    {
+      "source": "ai-companions",
+      "target": "source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction"
     },
     {
       "source": "anthropomorphism",
@@ -4830,6 +4848,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction"
     },
     {
       "source": "introspective-awareness",
@@ -9228,6 +9254,10 @@
       "target": "trust"
     },
     {
+      "source": "source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-robot-learning-human-demonstrations-handwritten-alphabet-trajectories-human-likeness-evaluation",
       "target": "human-robot-interaction"
     },
@@ -9285,6 +9315,10 @@
     },
     {
       "source": "source-secure-coding-drift-in-llm-assisted-post-quantum-cryptography-development-a-gamified-fix",
+      "target": "trust"
+    },
+    {
+      "source": "source-security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth",
       "target": "trust"
     },
     {

@@ -5496,3 +5496,28 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-25 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth.md
+- raw/raw_roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth.md
+- wiki/trust.md
+- wiki/human-ai-interaction.md
+- wiki/source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction.md
+- wiki/human-robot-interaction.md
+- wiki/ai-companions.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth" and created summary page wiki/source-security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth.md.
+- Ingested "RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction" and created summary page wiki/source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.
