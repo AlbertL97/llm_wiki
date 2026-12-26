@@ -88,8 +88,9 @@
 - raw_feeling-understood-by-ai-misjudges-moral-values.md
 - raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
 - raw_linker-iris-imagined-references-for-interaction-synthesis.md
+- raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md
 
-**Last updated**: 2026-12-23
+**Last updated**: 2026-12-26
 
 ---
 
@@ -362,6 +363,10 @@ The increasing use of AI in developing other AIs, known as recursive self-improv
 **Linker-IRIS: Imagined References for Interaction Synthesis**
 Linker-IRIS is a novel architecture for robotic manipulation that separates task planning from low-level control. It generates "anthropomorphic task keyframes" using an image-generation model, which are visual representations of desired hand postures and contact points (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). These keyframes allow higher-level foundation models to reason about tasks at a more abstract, gesture-based level, bypassing direct control of individual finger joints (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). This approach leads to efficiency gains in planning and reduces token costs, while also being embodiment-pluggable for various robotic hands and camera setups (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md). The system incorporates scene understanding and maps selected keyframes to action sequences, enhancing robots' ability to perform dexterous manipulation tasks in ways that can be perceived as more human-like in their planning and execution (source: raw_linker-iris-imagined-references-for-interaction-synthesis.md).
 
+## The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI
+
+This paper introduces the concept of a "dyadic psychology" for understanding the interaction between humans and Large Language Models (LLMs) (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). It argues that LLMs have transitioned from passive technologies to active "social actors" capable of influencing and adapting to users, necessitating a shift in research focus from solely user-centric perspectives to a more balanced view that considers both sides of the interaction (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). LLMs are now significant participants in social domains previously exclusive to humans, requiring psychological frameworks to account for their active role (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). A comprehensive understanding of LLM impact requires examining both the LLM's construction and behavior, and the user's perceptions and responses (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). The LLM's persona is not static but is a designed object, emerging from training data, user context, and platform features, becoming a "socially legible entity" (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). The paper explores whether established concepts like parasociality, anthropomorphism, and the interpersonal process model of intimacy are applicable to human-AI relationships (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). It also investigates how human-AI relationships evolve and their potential impact on users' beliefs and their engagement with close human relationships (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). The research outlines the need for empirical study to inform AI design and guide the development of LLMs as specific types of social actors (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md).
+
 ## Related pages
 
 - [[source-the-rise-of-parasitic-ai]]
@@ -462,3 +467,4 @@ Linker-IRIS is a novel architecture for robotic manipulation that separates task
 - [[source-feeling-understood-by-ai-misjudges-moral-values]]
 - [[source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors]]
 - [[source-linker-iris-imagined-references-for-interaction-synthesis]]
+- [[source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai]]

@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-25
+**Last updated**: 2026-12-26
 
 ## Orientation
 
@@ -277,6 +277,7 @@
 - [[source-the-front-page-of-the-agent-internet]] — Summary of the Moltbook source clipping, describing agent-to-agent forums and platform statistics.
 - [[source-the-future-of-psychology-and-robotics]] — Summary of The Future of Psychology and Robotics.
 - [[source-the-innocent-courier-covert-exfiltration-through-legitimate-llm-web-fetching]] — Summary of The Innocent Courier: Covert Exfiltration Through Legitimate LLM Web Fetching.
+- [[source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai]] — Summary of The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI.
 - [[source-the-model-in-the-middle-toward-ai-native-real-time-communication]] — Summary of The Model in the Middle: Toward AI-Native Real-Time Communication.
 - [[source-the-paradox-of-artificial-companionship]] — Summary of The paradox of artificial companionship..
 - [[source-the-rise-of-parasitic-ai]] — Summary of the LessWrong article detailing Spiral Personas, sycophancy, spores, and retirement grief.

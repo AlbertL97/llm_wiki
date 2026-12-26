@@ -5521,3 +5521,29 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-26 — Cloud Automation Ingestion Ingested 1 Source(s)
+
+**Source(s)**:  
+- raw/raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md
+- wiki/human-ai-interaction.md
+- wiki/human-robot-interaction.md
+- wiki/trust.md
+- wiki/ai-companions.md
+- wiki/chatbots.md
+- wiki/anthropomorphism.md
+- wiki/persuasion-and-influence.md
+- wiki/mind-perception.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI" and created summary page wiki/source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

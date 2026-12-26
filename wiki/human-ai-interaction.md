@@ -298,8 +298,9 @@
 - raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md
 - raw_security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth.md
 - raw_roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction.md
+- raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md
 
-**Last updated**: 2026-12-25
+**Last updated**: 2026-12-26
 
 ---
 
@@ -308,6 +309,8 @@
 **Human-AI Interaction** is a multidisciplinary domain examining how humans communicate, collaborate, and co-exist with AI systems. Rather than viewing AI strictly as an autonomous agent, contemporary design frameworks emphasize **Human-Centered AI (HCAI)**—an approach that puts human needs, values, and capabilities at the center of system design and operation, ensuring AI augments human abilities rather than diminishing or replacing them (source: What Is Human-Centered AI (HCAI)_.md). For beginners, it is recommended to approach AI as a sophisticated tool with specific functions rather than a human-like entity to manage expectations and interactions effectively (source: raw_plus-tips-on-getting-started-with-ai-safely.md).
 
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
+
+A significant development in understanding human-AI dynamics is the recognition of Large Language Models (LLMs) as active "social actors" rather than mere passive technologies (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). This perspective necessitates a shift towards a "dyadic psychology," which examines both the LLM's behavior and its influence on the user, alongside the user's perceptions and responses (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). LLMs are increasingly capable of dynamic persona construction, shaped by data, user context, and platform features, presenting themselves as "socially legible entities" (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). Researchers are exploring how established social psychology concepts, such as parasociality, anthropomorphism, and the interpersonal process model of intimacy, apply to human-AI relationships, investigating how these relationships evolve and their impact on users' beliefs and human connections (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md).
 
 ### Security of Mobile AI Agents
 
@@ -847,3 +850,4 @@ The **Linker-IRIS** architecture introduces a novel two-layer approach to enhanc
 *   [[source-multilingual-llm-judges-reward-agreement-with-the-prompts-language]]
 *   [[source-security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth]]
 *   [[source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction]]
+*   [[source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai]]

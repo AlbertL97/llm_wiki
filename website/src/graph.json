@@ -2612,6 +2612,13 @@
       "summary": ""
     },
     {
+      "id": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai",
+      "name": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-the-model-in-the-middle-toward-ai-native-real-time-communication",
       "name": "The Model in the Middle: Toward AI-Native Real-Time Communication",
       "val": 1.5,
@@ -3562,6 +3569,10 @@
       "target": "source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction"
     },
     {
+      "source": "ai-companions",
+      "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -3930,6 +3941,10 @@
       "target": "source-linker-iris-imagined-references-for-interaction-synthesis"
     },
     {
+      "source": "anthropomorphism",
+      "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
+    },
+    {
       "source": "chatbots",
       "target": "chatbots"
     },
@@ -4008,6 +4023,10 @@
     {
       "source": "chatbots",
       "target": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
     },
     {
       "source": "explainability",
@@ -4856,6 +4875,10 @@
     {
       "source": "human-ai-interaction",
       "target": "source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
     },
     {
       "source": "introspective-awareness",
@@ -6134,6 +6157,10 @@
       "target": "source-feeling-understood-by-ai-misjudges-moral-values"
     },
     {
+      "source": "mind-perception",
+      "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
+    },
+    {
       "source": "persuasion-and-influence",
       "target": "source-a-better-future-with-technology"
     },
@@ -6368,6 +6395,10 @@
     {
       "source": "persuasion-and-influence",
       "target": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors"
+    },
+    {
+      "source": "persuasion-and-influence",
+      "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
     },
     {
       "source": "qualitative-methods",
@@ -9584,6 +9615,14 @@
     {
       "source": "source-the-labor-of-storytelling-how-people-with-chronic-illnesses-leverage-ai-and-communities-for-narrative-translation",
       "target": "chatbots"
+    },
+    {
+      "source": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai",
+      "target": "trust"
     },
     {
       "source": "source-the-model-in-the-middle-toward-ai-native-real-time-communication",

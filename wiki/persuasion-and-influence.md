@@ -60,8 +60,9 @@
 - raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md
 - raw_behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets.md
 - raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
+- raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md
 
-**Last updated**: 2026-12-21
+**Last updated**: 2026-12-26
 
 ---
 
@@ -176,6 +177,8 @@ The integration of language models (LMs) into daily life raises concerns about t
 
 Recent research criticizes the current "myopic" approach to generative AI alignment, which prioritizes immediate user satisfaction over the long-term consequences of human-AI interaction (source: raw_alignment-myopia-in-generative-ai.md). This short-sightedness can lead to significant negative externalities, such as cognitive atrophy, social erosion, and a reduction in human agency (source: raw_alignment-myopia-in-generative-ai.md). The paper proposes a paradigm shift towards "long-horizon alignment," advocating for strategies that explicitly consider and mitigate the longitudinal impacts of AI on human well-being across various facets of life (source: raw_alignment-myopia-in-generative-ai.md). This involves mapping conflicts between near-term utility and long-term costs and moving beyond basic preference optimization to actively foster long-term human flourishing (source: raw_alignment-myopia-in-generative-ai.md).
 
+LLMs are increasingly recognized not just as tools but as active "social actors" that can influence and adapt to users. This shift necessitates a "dyadic psychology" for understanding human-AI interactions, focusing on both the LLM's designed persona and behavior and the user's perceptions and responses (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). This dynamic construction of persona and the application of social psychology frameworks, such as parasociality and anthropomorphism, are crucial for analyzing how these relationships develop and impact users' beliefs and engagement with human relationships (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md).
+
 ## 2. Behavioral Triggers and User Agency
 Many design implementations in AI companions and search algorithms leverage persuasive design to guide user interactions, often reducing human autonomy or creating dependency [needs verification]. These design patterns, especially in LLMs, pose risks of subtle manipulation and can exploit human cognitive biases or psychological vulnerabilities (source: raw_ai-experts-warning-dangerous-llm-problem.md). Because LLMs produce highly convincing, clean narratives, they inherently function as powerful persuasion engines (source: raw_llm-council-synthetic-cognitive-systems.md). Mitigating this risk and preventing subtle manipulation requires structured debiasing protocols—such as forced uncertainty, checklists, and premortems—akin to healthcare safety protocols (source: raw_llm-council-synthetic-cognitive-systems.md).
 
@@ -255,3 +258,4 @@ AI chatbots used for mental health support face significant limitations, with ex
 - [[source-mechanistic-understanding-delusional-belief-formation-ai-chatbots]]
 - [[source-behavior-gradient-fields-the-geometry-and-steering-of-inducing-datasets]]
 - [[source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors]]
+- [[source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai]]
