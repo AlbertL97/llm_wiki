@@ -5547,3 +5547,33 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-27 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency.md
+- raw/raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency.md
+- wiki/human-ai-interaction.md
+- wiki/human-robot-interaction.md
+- wiki/ai-companions.md
+- wiki/qualitative-methods.md
+- wiki/source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md
+- wiki/medical-ai.md
+- wiki/chatbots.md
+- wiki/trust.md
+- wiki/measurement-tools.md
+- wiki/explainability.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency" and created summary page wiki/source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency.md.
+- Ingested "Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation" and created summary page wiki/source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

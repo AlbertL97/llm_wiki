@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-26
+**Last updated**: 2026-12-27
 
 ## Orientation
 
@@ -240,6 +240,7 @@
 - [[source-reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development]] — Summary of Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development.
 - [[source-realcompanion-benchmarking-human-understanding-from-reasoning-over-longitudinal-real-world-conversations]] — Summary of RealCompanion: Benchmarking Human Understanding from Reasoning over Longitudinal Real-World Conversations.
 - [[source-real-virtual-humans]] — Summary of portal clipping for the Max Planck Institute's Real Virtual Humans research group.
+- [[source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency]] — Summary of Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency.
 - [[source-revisiting-explainable-ai-through-model-independent-concept-dictionaries]] — Summary of Revisiting Explainable AI through Model-Independent Concept Dictionaries.
 - [[source-robot-learning-human-demonstrations-handwritten-alphabet-trajectories-human-likeness-evaluation]] — Summary of Robot Learning from Human Demonstrations: Handwritten Alphabet Trajectories and Human-Likeness Evaluation.
 - [[source-robots-avatars-chatbots-dynamics]] — Summary of the Albert Łukasik & Arkadiusz Gut paper analyzing socio-cognitive stances and companionship development quality across robots, avatars, and chatbots.
@@ -319,6 +320,7 @@
 - [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]] — Summary of When a feature becomes a bug: evolutionary mismatch in human–robot interaction.
 - [[source-when-should-i-trust-this-designing-and-evaluating-factuality-indicators-for-llm-based-chatbots]] — Summary of When Should I Trust This? Designing and Evaluating Factuality Indicators for LLM-based Chatbots.
 - [[source-who-thinks-first-designing-productive-friction-with-engage-to-unlock-genai]] — Summary of Who Thinks First? Designing Productive Friction with Engage-to-Unlock GenAI.
+- [[source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation]] — Summary of Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation.
 - [[source-why-ai-will-replace-your-therapist]] — Summary of HealthyGamerGG clinical panel comparing human psychotherapeutic diagnostics against ChatGPT's validation.
 - [[source-will-ai-mess-my-rtl-a-snapshot-based-approach-to-verifying-ai-written-rtl]] — Summary of Will AI mess my RTL? A snapshot-based approach to verifying AI-written RTL.
 - [[source-wise-machines-metacognition]] — Summary of the wise machines paper detailing the smartness vs. wisdom framework, input-seeking, and outcome-monitoring.

@@ -109,14 +109,17 @@
 - raw_teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt.md
 - raw_generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation.md
 - raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md
+- raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md
 
-**Last updated**: 2026-12-24
+**Last updated**: 2026-12-27
 
 ---
 
 ## Main content
 
 To establish reliable self-awareness in AI systems, researchers have developed quantitative measures that isolate genuine model introspection from superficial heuristics. However, the application of human-centric psychological instruments to AI is being scrutinized (source: raw_apparent-psychological-profiles-of-large-language-models-are-largely-a-measurement-artifact.md). Furthermore, the development of "Physical AI," particularly humanoid robots, necessitates a new category of data standards to enable cumulative learning from embodied experiences (source: raw_data-standards-for-humanoid-robotics-the-missing-infrastructure-for-physical-ai.md). The impact of AI guidance on human cognition and behavior, particularly in critical tasks, is also a significant area of study, with user expertise often acting as a key moderator (source: raw_llm-mediated-human-ai-interaction-in-search-and-rescue-impact-of-expertise-on-attentional-allocation.md). A novel area of investigation explores the feasibility of AI systems, specifically LLMs, evaluating their own interaction quality using standardized questionnaires (source: raw_when-robots-rate-their-own-interactions-engagement-validity-and-the-strangeness-failure.md). Moreover, sustained engagement with conversational AI is increasingly driven by users' perception of enhanced human agency, a factor that may outweigh traditional metrics like accuracy or reliability (source: raw_ai-usage-patterns-shaped-by-perceived-gains-in-human-agency.md). This highlights a potential limitation in existing frameworks for human-AI interaction that primarily focus on trust, calling for new benchmarks that prioritize fostering substantial, sustained human agency (source: raw_ai-usage-patterns-shaped-by-perceived-gains-in-human-agency.md).
+
+Recent evaluations in medical question answering reveal significant variability in how AI-generated answers are judged, with the choice of grading model having a more substantial impact than the AI's response length (token budget) (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md). This highlights a critical issue in the reliability of AI evaluation metrics, particularly in sensitive domains like medicine (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md). The percentage of AI answers deemed correct can vary widely (21.0% to 73.9%) depending on the judge, even for the same set of answers (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md). While fine-tuning can improve performance and reduce unwarranted corrections of true beliefs, the perceived benefits and impact on false premises are inconsistent across different graders and token budgets (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md). Furthermore, evaluation results can be sensitive to data, with performance gains diminishing when previously seen data is excluded, underscoring the importance of evaluating AI on unseen information (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md).
 
 ### 1. Approximate Question-side Effect (AQE)
 The **AQE** metric (introduced by Seo et al., 2025) decouples internal, model-based introspection from question-side cues or shortcuts (source: Agentic Knowledgeable Self-Awareness.md). It does this by comparing predictions made using the model's full internal hidden states against predictions made using only the question text.
@@ -382,3 +385,4 @@ Recent research indicates a significant bias in Large Language Models (LLMs) whe
 - [[source-teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt]]
 - [[source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation]]
 - [[source-multilingual-llm-judges-reward-agreement-with-the-prompts-language]]
+- [[source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation]]

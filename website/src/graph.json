@@ -2276,6 +2276,13 @@
       "summary": ""
     },
     {
+      "id": "source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency",
+      "name": "Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-rethinking-legibility-in-social-robot-hallway-navigation-impact-of-intent-representation-and-human-distraction",
       "name": "Rethinking Legibility in Social Robot Hallway Navigation: Impact of Intent Representation and Human Distraction",
       "val": 1.5,
@@ -3011,6 +3018,13 @@
       "summary": ""
     },
     {
+      "id": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation",
+      "name": "Source Summary: Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-who-is-sycophantic-to-whom-confident-llms-human-deference-and-the-collapse-of-trust-calibration",
       "name": "Who Is Sycophantic to Whom? Confident LLMs, Human Deference, and the Collapse of Trust Calibration",
       "val": 1.5,
@@ -3573,6 +3587,10 @@
       "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
     },
     {
+      "source": "ai-companions",
+      "target": "source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -3970,6 +3988,10 @@
     },
     {
       "source": "chatbots",
+      "target": "medical-ai"
+    },
+    {
+      "source": "chatbots",
       "target": "source-evaluating-multilingual-sycophancy-in-frontier-large-language-models"
     },
     {
@@ -4027,6 +4049,10 @@
     {
       "source": "chatbots",
       "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation"
     },
     {
       "source": "explainability",
@@ -4387,6 +4413,10 @@
     {
       "source": "explainability",
       "target": "source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics"
+    },
+    {
+      "source": "explainability",
+      "target": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation"
     },
     {
       "source": "human-ai-interaction",
@@ -4881,6 +4911,14 @@
       "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation"
+    },
+    {
       "source": "introspective-awareness",
       "target": "source-emergent-introspective-awareness"
     },
@@ -5365,6 +5403,10 @@
       "target": "source-multilingual-llm-judges-reward-agreement-with-the-prompts-language"
     },
     {
+      "source": "measurement-tools",
+      "target": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation"
+    },
+    {
       "source": "medical-ai",
       "target": "source-healthcare-human-ai-interaction"
     },
@@ -5595,6 +5637,10 @@
     {
       "source": "medical-ai",
       "target": "source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing"
+    },
+    {
+      "source": "medical-ai",
+      "target": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation"
     },
     {
       "source": "mental-health",
@@ -6559,6 +6605,10 @@
     {
       "source": "qualitative-methods",
       "target": "source-the-artisan-the-enthusiast-and-the-herald-three-attitudes-towards-ai-in-research-mathematics"
+    },
+    {
+      "source": "qualitative-methods",
+      "target": "source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency"
     },
     {
       "source": "social-media-and-online-communities",
@@ -9197,6 +9247,10 @@
       "target": "chatbots"
     },
     {
+      "source": "source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-rethinking-legibility-in-social-robot-hallway-navigation-impact-of-intent-representation-and-human-distraction",
       "target": "human-robot-interaction"
     },
@@ -10163,6 +10217,10 @@
     {
       "source": "source-where-ai-agents-build-worlds",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation",
+      "target": "trust"
     },
     {
       "source": "source-who-is-sycophantic-to-whom-confident-llms-human-deference-and-the-collapse-of-trust-calibration",

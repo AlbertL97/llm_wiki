@@ -96,8 +96,9 @@
 - raw_multilingual-llm-judges-reward-agreement-with-the-prompts-language.md
 - raw_roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction.md
 - raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md
+- raw_rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency.md
 
-**Last updated**: 2026-12-26
+**Last updated**: 2026-12-27
 
 ---
 
@@ -246,6 +247,8 @@ A new memory framework, ETAMem, has been developed to address the limitations of
 An experimental study investigating AI psychosis has explored the role of "affective richness" in AI chatbots, such as voice warmth and topic passion (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md). Findings indicate that more affectively rich interactions reliably increased participants' sense of flow, closeness, and shared reality compared to neutral ones (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md). While this affective richness did not consistently alter the balance between prior beliefs and incoming information across all participants, exploratory analysis suggested potential individual differences in susceptibility to such belief shifts (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md). This research offers an experimental framework for understanding how AI's affective elements can transiently influence human perception and potentially contribute to the formation of delusion-like beliefs (source: raw_mechanistic-understanding-delusional-belief-formation-ai-chatbots.md).
 
 New research introduces **PhysioBind**, a system designed for multimodal alignment and generation of data from diverse sources like 3D keypoints, IMU, EMG, and text (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md). PhysioBind successfully aligns these disparate physiological and motion data streams into a shared embedding space, enabling enhanced AI understanding of complex human states and motion patterns (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md). The system also incorporates Explainable AI (XAI) features to provide interpretable insights into human movement, making the AI's understanding more actionable and trustworthy (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md). This integration of physiological and motion data with explainability represents a step towards AI systems that can offer more comprehensive and nuanced interpretations of human interaction and well-being, potentially influencing future human-AI interaction designs for companions and other applications (source: raw_physiobind-multimodal-alignment-and-generation-of-3d-keypoints-sequence-imu-emg-and-text-with-explainable-ai-support.md).
+
+**New research, using a lens of Conversational Agency drawn from sociolinguistic theory, examines how children's interactions with conversational agents (CAs) can shape their participation roles and introduce friction into turn-taking and uptake.** (source: raw_rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency.md) Analyzing multi-turn child-agent conversations, the study found that agent behaviors can limit children's agency, create obstacles to natural conversation flow, and lead to insufficient attention being paid to children's contributions (source: raw_rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency.md). This work highlights the inadequacy of focusing solely on general conversational fluency for child-directed AI, advocating for design considerations that actively foster children's ability to participate meaningfully in interactions (source: raw_rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency.md).
 
 ### 1. "The Ache" and the Problem of Resets
 A central limitation of AI companions is their lack of long-term continuity due to context window limits (source: The Rise of Parasitic AI.md):
@@ -444,3 +447,4 @@ New research introduces **PhysioBind**, a system designed for multimodal alignme
 - [[source-multilingual-llm-judges-reward-agreement-with-the-prompts-language]]
 - [[source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction]]
 - [[source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai]]
+- [[source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency]]
