@@ -1576,6 +1576,13 @@
       "summary": ""
     },
     {
+      "id": "source-human-preferences-of-sycophantic-behavior-in-language-models",
+      "name": "Human Preferences of Sycophantic Behavior in Language Models",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-human-robot-interaction-in-genai-architectures-via-the-agent-client-protocol",
       "name": "Human-Robot Interaction in GenAI Architectures via the Agent-Client Protocol",
       "val": 1.5,
@@ -1760,6 +1767,13 @@
     {
       "id": "source-linker-iris-imagined-references-for-interaction-synthesis",
       "name": "Source Summary: Linker-IRIS: Imagined References for Interaction Synthesis",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities",
+      "name": "Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3591,6 +3605,14 @@
       "target": "source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency"
     },
     {
+      "source": "ai-companions",
+      "target": "source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities"
+    },
+    {
+      "source": "ai-companions",
+      "target": "source-human-preferences-of-sycophantic-behavior-in-language-models"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -3963,6 +3985,10 @@
       "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
     },
     {
+      "source": "anthropomorphism",
+      "target": "source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities"
+    },
+    {
       "source": "chatbots",
       "target": "chatbots"
     },
@@ -4053,6 +4079,10 @@
     {
       "source": "chatbots",
       "target": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation"
+    },
+    {
+      "source": "chatbots",
+      "target": "source-human-preferences-of-sycophantic-behavior-in-language-models"
     },
     {
       "source": "explainability",
@@ -4917,6 +4947,14 @@
     {
       "source": "human-ai-interaction",
       "target": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-human-preferences-of-sycophantic-behavior-in-language-models"
     },
     {
       "source": "introspective-awareness",
@@ -6447,6 +6485,10 @@
       "target": "source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai"
     },
     {
+      "source": "persuasion-and-influence",
+      "target": "source-human-preferences-of-sycophantic-behavior-in-language-models"
+    },
+    {
       "source": "qualitative-methods",
       "target": "source-qualitati"
     },
@@ -6681,6 +6723,10 @@
     {
       "source": "social-media-and-online-communities",
       "target": "source-animalfarm-auditing-generation-detection-hateful-images-anthropomorphic-characters"
+    },
+    {
+      "source": "social-media-and-online-communities",
+      "target": "source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities"
     },
     {
       "source": "source-a-digital-twin-to-improve-cyber-social-impact",
@@ -8641,6 +8687,14 @@
     {
       "source": "source-linker-iris-imagined-references-for-interaction-synthesis",
       "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities",
+      "target": "trust"
     },
     {
       "source": "source-llm-council-synthetic-cognitive-systems",

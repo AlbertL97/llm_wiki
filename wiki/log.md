@@ -5577,3 +5577,32 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-28 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md
+- raw/raw_human-preferences-of-sycophantic-behavior-in-language-models.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md
+- wiki/human-robot-interaction.md
+- wiki/ai-companions.md
+- wiki/human-ai-interaction.md
+- wiki/anthropomorphism.md
+- wiki/social-media-and-online-communities.md
+- wiki/trust.md
+- wiki/source-human-preferences-of-sycophantic-behavior-in-language-models.md
+- wiki/chatbots.md
+- wiki/persuasion-and-influence.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities" and created summary page wiki/source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md.
+- Ingested "Human Preferences of Sycophantic Behavior in Language Models" and created summary page wiki/source-human-preferences-of-sycophantic-behavior-in-language-models.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

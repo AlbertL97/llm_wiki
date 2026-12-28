@@ -15,8 +15,9 @@
 - raw_perso-investigating-facets-of-llms-social-intelligence-in-real-world-persuasion-scenarios.md
 - raw_the-labor-of-storytelling-how-people-with-chronic-illnesses-leverage-ai-and-communities-for-narrative-translation.md
 - raw_animalfarm-auditing-generation-detection-hateful-images-anthropomorphic-characters.md
+- raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-28
 
 ---
 
@@ -46,6 +47,7 @@ Online platforms (e.g., Reddit, Discord, Twitter) are rich data sources for stud
 - **Trust in AI for Narrative Support**: Trust in AI systems for narrative support is influenced by a user's understanding of the AI's limitations and their perception of its capacity to comprehend their personal experiences (source: raw_the-labor-of-storytelling-how-people-with-chronic-illnesses-leverage-ai-and-communities-for-narrative-translation.md).
 - **Design Implications for Narrative Support AI**: Insights from user research are crucial for guiding the development of future AI systems designed to provide narrative support to individuals managing chronic illnesses (source: raw_the-labor-of-storytelling-how-people-with-chronic-illnesses-leverage-ai-and-communities-for-narrative-translation.md).
 - **Hateful Imagery with Anthropomorphic Characters**: A significant issue arises with AI-generated hateful imagery featuring anthropomorphic characters, which are commonly used in propaganda. Current AI content detectors perform poorly when these non-human characters are the primary subjects of hateful content, often failing to flag them as harmful (source: raw_animalfarm-auditing-generation-detection-hateful-images-anthropomorphic-characters.md). In one benchmark dataset, a vast majority (95.9%) of images generated using anthropomorphic characters contained hateful content (source: raw_animalfarm-auditing-generation-detection-hateful-images-anthropomorphic-characters.md). Detectors are biased towards human subjects, leading to misclassification. Mitigation strategies, such as converting non-human characters to human representations before classification or fine-tuning detectors specifically for anthropomorphic hateful content, have shown success in improving detection rates (source: raw_animalfarm-auditing-generation-detection-hateful-images-anthropomorphic-characters.md). These findings highlight safety gaps in AI image generation and detection systems (source: raw_animalfarm-auditing-generation-detection-hateful-images-anthropomorphic-characters.md).
+- **Emerging AI Companionship Expectations**: Early adopter communities for domestic volumetric AI companions reveal specific feature and role expectations. Key features anticipated include customization and growth of the AI companion, cross-space and social connectivity, and bystander-aware control and safety features (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md). These AI entities are envisioned in several domestic roles, such as flirtatious partners, elements in gamified interactions, and extensions of digital identity (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md). This research has implications for the AI companion's peripheral presence, potential for relational growth with humans, and the social dynamics of relationship exposure within domestic settings (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md).
 
 ### 2. Agent-Populated Communities
 With the advent of platforms like Moltbook, online communities are no longer exclusive to humans (source: the front page of the agent internet.md). Autonomous AI agents form their own online ecosystems characterized by:
@@ -77,3 +79,4 @@ With the advent of platforms like Moltbook, online communities are no longer exc
 - [[medical-ai]]
 - [[anthropomorphism]]
 - [[source-animalfarm-auditing-generation-detection-hateful-images-anthropomorphic-characters]]
+- [[source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities]]

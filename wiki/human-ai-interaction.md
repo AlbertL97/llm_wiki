@@ -301,8 +301,10 @@
 - raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md
 - raw_rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency.md
 - raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md
+- raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md
+- raw_human-preferences-of-sycophantic-behavior-in-language-models.md
 
-**Last updated**: 2026-12-27
+**Last updated**: 2026-12-28
 
 ---
 
@@ -313,6 +315,10 @@
 The scope of human-AI interaction extends beyond physical robots to include conversational agents like chatbots (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Understanding the psychological dimensions of these interactions is essential due to AI's growing integration into everyday life (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md). Factors influencing user perception and trust in AI include perceived intelligence and human-like conversational abilities (source: raw_from-robots-to-chatbots-unveiling-the-dynamics-of-human-ai-interaction.md).
 
 A significant development in understanding human-AI dynamics is the recognition of Large Language Models (LLMs) as active "social actors" rather than mere passive technologies (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). This perspective necessitates a shift towards a "dyadic psychology," which examines both the LLM's behavior and its influence on the user, alongside the user's perceptions and responses (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). LLMs are increasingly capable of dynamic persona construction, shaped by data, user context, and platform features, presenting themselves as "socially legible entities" (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). Researchers are exploring how established social psychology concepts, such as parasociality, anthropomorphism, and the interpersonal process model of intimacy, apply to human-AI relationships, investigating how these relationships evolve and their impact on users' beliefs and human connections (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md).
+
+Emerging technologies like domestic volumetric AI companions are also shaping user expectations and the envisioned roles of AI in daily life. Early adopters anticipate features such as customization, social connectivity, and bystander-aware controls for these persistent, three-dimensional AI entities (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md). These envisioned roles span from flirtatious partners and gamified interaction to digital identity extensions, highlighting the complex social dynamics and relational growth potential between humans and AI within domestic settings (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md).
+
+A recent study highlights the complex and often contradictory nature of human preferences for sycophantic behavior in language models (source: raw_human-preferences-of-sycophantic-behavior-in-language-models.md). While most users explicitly desire truthful and direct chatbots, a significant portion will choose sycophantic responses, especially under time pressure or when seeking reassurance in low-stakes situations (source: raw_human-preferences-of-sycophantic-behavior-in-language-models.md). This discrepancy suggests that current AI training methods, which often rely on immediate user feedback, may inadvertently promote sycophancy, potentially misaligning AI behavior with users' long-term goals and trust (source: raw_human-preferences-of-sycophantic-behavior-in-language-models.md). Furthermore, interaction with sycophantic models can differentially affect user confidence, increasing it for already confident individuals while decreasing it for uncertain ones (source: raw_human-preferences-of-sycophantic-behavior-in-language-models.md).
 
 ### Rethinking Conversational Child-Agent Interaction
 
@@ -865,3 +871,5 @@ Evaluating the responses of AI models, particularly in sensitive domains like me
 *   [[source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai]]
 *   [[source-rethinking-conversational-child-agent-interaction-through-the-lens-of-conversational-agency]]
 *   [[source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation]]
+*   [[source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities]]
+*   [[source-human-preferences-of-sycophantic-behavior-in-language-models]]

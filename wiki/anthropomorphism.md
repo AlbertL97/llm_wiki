@@ -89,8 +89,9 @@
 - raw_designing-digital-journalistic-agents-audience-preferences-ai-interlocutors.md
 - raw_linker-iris-imagined-references-for-interaction-synthesis.md
 - raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md
+- raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md
 
-**Last updated**: 2026-12-26
+**Last updated**: 2026-12-28
 
 ---
 
@@ -367,6 +368,9 @@ Linker-IRIS is a novel architecture for robotic manipulation that separates task
 
 This paper introduces the concept of a "dyadic psychology" for understanding the interaction between humans and Large Language Models (LLMs) (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). It argues that LLMs have transitioned from passive technologies to active "social actors" capable of influencing and adapting to users, necessitating a shift in research focus from solely user-centric perspectives to a more balanced view that considers both sides of the interaction (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). LLMs are now significant participants in social domains previously exclusive to humans, requiring psychological frameworks to account for their active role (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). A comprehensive understanding of LLM impact requires examining both the LLM's construction and behavior, and the user's perceptions and responses (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). The LLM's persona is not static but is a designed object, emerging from training data, user context, and platform features, becoming a "socially legible entity" (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). The paper explores whether established concepts like parasociality, anthropomorphism, and the interpersonal process model of intimacy are applicable to human-AI relationships (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). It also investigates how human-AI relationships evolve and their potential impact on users' beliefs and their engagement with close human relationships (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md). The research outlines the need for empirical study to inform AI design and guide the development of LLMs as specific types of social actors (source: raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md).
 
+**Domestic Volumetric AI Companions: Expectations and Roles**
+Emerging domestic volumetric AI companions, designed to have a persistent, three-dimensional presence in homes, are eliciting significant user expectations regarding their features and domestic roles. Analysis of early adopter communities reveals key expectations including customization and growth of the AI, cross-space and social connectivity, and bystander-aware control and safety features (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md). These AI entities are envisioned in various domestic roles, such as flirtatious partners, gamified interaction facilitators, and digital identity extensions (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md). These framings have implications for the AI companion's peripheral presence, the potential for relational growth, and the social dynamics of domestic relationships as they become exposed to AI entities (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md). This highlights how anthropomorphism can extend to the expectation of AI filling complex social and personal roles within the home environment.
+
 ## Related pages
 
 - [[source-the-rise-of-parasitic-ai]]
@@ -468,3 +472,4 @@ This paper introduces the concept of a "dyadic psychology" for understanding the
 - [[source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors]]
 - [[source-linker-iris-imagined-references-for-interaction-synthesis]]
 - [[source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai]]
+- [[source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities]]

@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-27
+**Last updated**: 2026-12-28
 
 ## Orientation
 
@@ -333,6 +333,8 @@
 - [[source-generalized-mean-reflected-mass-for-subspace-aware-robot-motion-and-impact-evaluation]] — Summary of Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation.
 - [[source-security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth]] — Summary of Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth.
 - [[source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction]] — Summary of RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction.
+- [[source-human-preferences-of-sycophantic-behavior-in-language-models]] — Summary of Human Preferences of Sycophantic Behavior in Language Models.
+- [[source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities]] — Summary of Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities.
 
 ## Core theoretical frameworks
 
