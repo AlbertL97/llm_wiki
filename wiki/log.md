@@ -5606,3 +5606,24 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-29 — Cloud Automation Ingestion Ingested 1 Source(s)
+
+**Source(s)**:  
+- raw/raw_evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs.md
+- wiki/trust.md
+- wiki/human-ai-interaction.md
+- wiki/explainability.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs" and created summary page wiki/source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

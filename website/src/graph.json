@@ -1226,6 +1226,13 @@
       "summary": ""
     },
     {
+      "id": "source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs",
+      "name": "Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-evolink-bench-a-benchmark-for-evaluating-self-evolving-agents-in-long-horizon-interdependent-task-streams",
       "name": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
       "val": 1.5,
@@ -4449,6 +4456,10 @@
       "target": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation"
     },
     {
+      "source": "explainability",
+      "target": "source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs"
+    },
+    {
       "source": "human-ai-interaction",
       "target": "human-ai-interaction"
     },
@@ -4955,6 +4966,10 @@
     {
       "source": "human-ai-interaction",
       "target": "source-human-preferences-of-sycophantic-behavior-in-language-models"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs"
     },
     {
       "source": "introspective-awareness",
@@ -8051,6 +8066,10 @@
     {
       "source": "source-eventegohands-event-based-egocentric-3d-hand-mesh-reconstruction-with-real-dataset",
       "target": "human-ai-interaction"
+    },
+    {
+      "source": "source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs",
+      "target": "trust"
     },
     {
       "source": "source-explainable-ai-for-solar-pv-power-forecasting-from-model-selection-to-trustworthy-reproducible-deployment",

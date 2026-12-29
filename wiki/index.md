@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-28
+**Last updated**: 2026-12-29
 
 ## Orientation
 
@@ -335,6 +335,7 @@
 - [[source-roboheard-audio-visual-dataset-multi-speaker-speech-recognition-real-world-human-robot-interaction]] — Summary of RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction.
 - [[source-human-preferences-of-sycophantic-behavior-in-language-models]] — Summary of Human Preferences of Sycophantic Behavior in Language Models.
 - [[source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities]] — Summary of Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities.
+- [[source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs]] — Summary of Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs.
 
 ## Core theoretical frameworks
 

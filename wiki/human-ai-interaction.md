@@ -303,8 +303,9 @@
 - raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md
 - raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md
 - raw_human-preferences-of-sycophantic-behavior-in-language-models.md
+- raw_evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs.md
 
-**Last updated**: 2026-12-28
+**Last updated**: 2026-12-29
 
 ---
 
@@ -740,6 +741,10 @@ The **Linker-IRIS** architecture introduces a novel two-layer approach to enhanc
 
 Evaluating the responses of AI models, particularly in sensitive domains like medicine, reveals complexities in how evaluations are conducted. Research indicates that the choice of the grading model and the AI's token budget significantly influence the assessment of sycophancy and correctness. The identity of the grader has a more substantial impact than the token budget on the accuracy of AI-generated medical answers, with percentages of correct answers varying dramatically based on the specific grading model used (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md). While token budgets affect response length and model behavior, their influence is less pronounced than the grader's choice (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md). Fine-tuning an AI model can reduce unwarranted corrections of true beliefs, but its effect on false premises is inconsistent and grader-dependent (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md). Furthermore, performance gains from fine-tuning are less apparent when evaluating on data unseen during training, highlighting the importance of data sensitivity in AI evaluation (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md). These findings underscore the need for careful consideration of evaluation methodologies in human-AI interaction, especially in domains where accuracy and trustworthiness are critical (source: raw_who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation.md).
 
+### Cryptographic Proofs for Trustworthy AI Governance
+
+Building trust in AI systems, particularly in private governance scenarios, requires mechanisms that go beyond self-reporting. Cryptographic proofs, specifically zero-knowledge proofs, offer a powerful solution by enabling verifiable claims about AI behavior without revealing sensitive proprietary information (source: raw_evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs.md). These techniques shift the foundation of trust from unverifiable commitments to tamper-resistant guarantees, allowing stakeholders and users to independently verify AI governance claims (source: raw_evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs.md). This approach is crucial for balancing the need for accountability and transparency with the inherent secrecy of AI development and operation, thereby fostering more robust and reliable human-AI interactions (source: raw_evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs.md). A conceptual framework has been proposed for designing these cryptographic proofs, considering AI components, target audiences, and the timing of proof generation to ensure they are tailored effectively for governance needs (source: raw_evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs.md).
+
 ## Related pages
 
 *   [[human-ai-interaction]]
@@ -873,3 +878,4 @@ Evaluating the responses of AI models, particularly in sensitive domains like me
 *   [[source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation]]
 *   [[source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities]]
 *   [[source-human-preferences-of-sycophantic-behavior-in-language-models]]
+*   [[source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs]]
