@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-29
+**Last updated**: 2026-12-30
 
 ## Orientation
 
@@ -105,6 +105,7 @@
 - [[source-dialfork-evaluating-procedural-hallucination-conversational-agents]] — Summary of DialFork: Going Beyond Factuality to Evaluate Procedural Hallucination in Conversational Agents.
 - [[source-disciplined-anthropomorphism-how-to-extend-cognitive-language-to-artificial-intelligence]] — Summary of Disciplined Anthropomorphism: How to Extend Cognitive Language to Artificial Intelligence.
 - [[source-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive-control]] — Summary of DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control.
+- [[source-duorua-full-duplex-human-robot-interaction-while-acting]] — Summary of DuoRUA: Full-Duplex Human-Robot Interaction While Acting.
 - [[source-early-preview-generalist]] — Summary of Generalist AI's demonstration of end-to-end AI models training dexterous sensorimotor policies.
 - [[source-echo-a-locally-deployable-agentic-health-assistant-with-temporal-memory-safety-guardrails-and-speech-assessment]] — Summary of ECHO: A Locally-Deployable Agentic Health Assistant with Temporal Memory, Safety Guardrails, and Speech Assessment.
 - [[source-emotional-attachment-robots-future]] — Summary of Kate Darling's excerpt on emotional lock-in, AIBO subscriptions, ELIZA history, and deceptive upgrade vacuums.
@@ -249,13 +250,16 @@
 - [[source-sanctuary-ai-phoenix]] — Summary of Sanctuary AI's 7th-gen Phoenix humanoid touch sensors, hand focus, and blind picking capabilities.
 - [[source-same-question-different-answers-auditing-persona-dependent-variation-in-six-llms-on-smoking-cessation-advice]] — Summary of Same Question, Different Answers: Auditing Persona-Dependent Variation in Six LLMs on Smoking-Cessation Advice.
 - [[source-scientists-proved-emotions]] — Summary of the AI Nexus video covering functional emotions, Berkeley/UCSC peer preservation, Figure 03, Roadrunner, Agibot, Peking surgery robot, and Bristol artificial muscle.
+- [[source-security-of-mobile-ai-agents-threat-models-attack-scenarios-and-defense-in-depth]] — Summary of Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth.
 - [[source-seeking-help-in-the-digital-age-a-cross-platform-analysis-of-online-support-systems-for-technology-facilitated-abuse-victims]] — Summary of Seeking Help in the Digital Age: A Cross-Platform Analysis of Online Support Systems for Technology-Facilitated Abuse Victims.
 - [[source-sejnowski-consciousness]] — Summary of Terry Sejnowski's Eye on AI interview on Boltzmann machines, cortex-only LLMs, and lack of self-generating activity.
 - [[source-shape-ai-healthcare]] — Summary of medRxiv preprint on the development and validation of the SHAPE-AI clinical survey.
+- [[source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation]] — Summary of Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation.
 - [[source-simxai-a-simple-drop-in-layer-increases-interaction-quality-and-understanding-in-conversational-xai]] — Summary of SimXAI: A Simple Drop-in Layer Increases Interaction Quality and Understanding in Conversational XAI.
 - [[source-socialbut-not-too-social-robots-gating-human-social-behavior]] — Summary of Social but Not Too Social: What Robots Reveal About the Gating of Human Social Behavior.
 - [[source-socialrl-refining-llms-social-intelligence-through-multi-turn-reinforcement-learning-and-reward-design]] — Summary of SocialRL: Refining LLMs' Social Intelligence through Multi-turn Reinforcement Learning and Reward Design.
 - [[source-softbank-robotics-home]] — Summary of SoftBank Robotics Home landing page discussing cobotics service integration and employee—customer experience.
+- [[source-some-robots-downstairs-do-robots-have-a-place-in-sterile-processing]] — Summary of Some Robots Downstairs: Do robots have a place in Sterile Processing?.
 - [[source-source-agentic-knowledgeable-self-awareness]] — Summary of the article on agentic self-awareness, KnowSelf framework, ALPC logic, and metacognitive feedback loops.
 - [[source-source-antigravity-sdk-building-digital-simulated-world]] — Summary of Antigravity SDK: Building a digital simulated world.
 - [[source-source-study-captures-how-humans-touch-unfamiliar-objects-offering-lessons-for-human-robot-interaction]] — Summary of Study captures how humans touch unfamiliar objects, offering lessons for human–robot interaction.
@@ -316,6 +320,7 @@
 - [[source-voice-based-conversational-agents-as-ai-care-assistants-evaluating-personalization-intervention-delivery-fidelity-and-privacy-expectations-in-older-adults-care]] — Summary of Voice-Based Conversational Agents as AI Care Assistants: Evaluating Personalization, Intervention Delivery Fidelity, and Privacy Expectations in Older Adults' Care.
 - [[source-what-could-a-healthy-ai-companion-look-like]] — Summary of What Could a Healthy AI Companion Look Like?.
 - [[source-what-do-ai-chatbots-do-after-users-decline-therapeutic-redirection-for-suicide-thoughts]] — Summary of What do AI chatbots do after users decline therapeutic redirection for suicide thoughts?.
+- [[source-what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-interaction]] — Summary of What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction.
 - [[source-what-human-ai-interaction-leaves-behind-residual-human-ai-interaction-leaves-behind-residual-human-states]] — Summary of What Human-AI Interaction Leaves Behind: Residual Human States -- A Trajectory-Based Framework and Multi-Study Analysis.
 - [[source-when-a-feature-becomes-a-bug-evolutionary-mismatch-in-human-robot-interaction]] — Summary of When a feature becomes a bug: evolutionary mismatch in human–robot interaction.
 - [[source-when-should-i-trust-this-designing-and-evaluating-factuality-indicators-for-llm-based-chatbots]] — Summary of When Should I Trust This? Designing and Evaluating Factuality Indicators for LLM-based Chatbots.

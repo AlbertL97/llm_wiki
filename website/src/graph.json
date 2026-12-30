@@ -1037,6 +1037,13 @@
       "summary": ""
     },
     {
+      "id": "source-duorua-full-duplex-human-robot-interaction-while-acting",
+      "name": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-early-preview-generalist",
       "name": "Source: An early preview of model capabilities | Generalist",
       "val": 1.5,
@@ -2435,6 +2442,13 @@
       "val": 1.5,
       "group": 2,
       "summary": "A summary page for Terry Sejnowski's Eye on AI interview. It documents his views on the history of Boltzmann machines, the cortex-only nature of LLMs, the lack of self-generating activity in AI, and the comparison between dedicated fly brains and universal supercomputers."
+    },
+    {
+      "id": "source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation",
+      "name": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
     },
     {
       "id": "source-shape-ai-healthcare",
@@ -4460,6 +4474,10 @@
       "target": "source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs"
     },
     {
+      "source": "explainability",
+      "target": "source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation"
+    },
+    {
       "source": "human-ai-interaction",
       "target": "human-ai-interaction"
     },
@@ -4972,6 +4990,14 @@
       "target": "source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-duorua-full-duplex-human-robot-interaction-while-acting"
+    },
+    {
       "source": "introspective-awareness",
       "target": "source-emergent-introspective-awareness"
     },
@@ -5458,6 +5484,10 @@
     {
       "source": "measurement-tools",
       "target": "source-who-grades-the-answer-judge-choice-and-token-budgets-in-medical-sycophancy-evaluation"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-duorua-full-duplex-human-robot-interaction-while-acting"
     },
     {
       "source": "medical-ai",
@@ -6502,6 +6532,10 @@
     {
       "source": "persuasion-and-influence",
       "target": "source-human-preferences-of-sycophantic-behavior-in-language-models"
+    },
+    {
+      "source": "persuasion-and-influence",
+      "target": "source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation"
     },
     {
       "source": "qualitative-methods",
@@ -7857,6 +7891,14 @@
     },
     {
       "source": "source-does-loving-an-ai-companion-sound-crazy-you-might-be-closer-than-you-think",
+      "target": "trust"
+    },
+    {
+      "source": "source-duorua-full-duplex-human-robot-interaction-while-acting",
+      "target": "human-robot-interaction"
+    },
+    {
+      "source": "source-duorua-full-duplex-human-robot-interaction-while-acting",
       "target": "trust"
     },
     {
@@ -9530,6 +9572,10 @@
     {
       "source": "source-sejnowski-consciousness",
       "target": "anthropomorphism"
+    },
+    {
+      "source": "source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation",
+      "target": "trust"
     },
     {
       "source": "source-shape-ai-healthcare",

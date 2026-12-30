@@ -5627,3 +5627,30 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-30 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation.md
+- raw/raw_duorua-full-duplex-human-robot-interaction-while-acting.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation.md
+- wiki/trust.md
+- wiki/human-ai-interaction.md
+- wiki/persuasion-and-influence.md
+- wiki/explainability.md
+- wiki/source-duorua-full-duplex-human-robot-interaction-while-acting.md
+- wiki/human-robot-interaction.md
+- wiki/measurement-tools.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation" and created summary page wiki/source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation.md.
+- Ingested "DuoRUA: Full-Duplex Human-Robot Interaction While Acting" and created summary page wiki/source-duorua-full-duplex-human-robot-interaction-while-acting.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.
