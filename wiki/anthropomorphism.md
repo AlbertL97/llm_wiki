@@ -90,8 +90,9 @@
 - raw_linker-iris-imagined-references-for-interaction-synthesis.md
 - raw_the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai.md
 - raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md
+- raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md
 
-**Last updated**: 2026-12-28
+**Last updated**: 2026-12-31
 
 ---
 
@@ -371,6 +372,8 @@ This paper introduces the concept of a "dyadic psychology" for understanding the
 **Domestic Volumetric AI Companions: Expectations and Roles**
 Emerging domestic volumetric AI companions, designed to have a persistent, three-dimensional presence in homes, are eliciting significant user expectations regarding their features and domestic roles. Analysis of early adopter communities reveals key expectations including customization and growth of the AI, cross-space and social connectivity, and bystander-aware control and safety features (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md). These AI entities are envisioned in various domestic roles, such as flirtatious partners, gamified interaction facilitators, and digital identity extensions (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md). These framings have implications for the AI companion's peripheral presence, the potential for relational growth, and the social dynamics of domestic relationships as they become exposed to AI entities (source: raw_living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities.md). This highlights how anthropomorphism can extend to the expectation of AI filling complex social and personal roles within the home environment.
 
+The research "Designing Child-AI Relationships: Parents' Perspectives on AI Companions" explores parental views on AI companions for children, revealing how factors such as child age, AI appearance, and memory retention shape perceptions of benefits and concerns (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md). Parents of younger children expressed higher levels of both perceived benefits and concerns, indicating a need for age-specific AI companion design (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md). The appearance of the AI significantly influenced parental opinions; human-like AI raised worries about influence and boundary setting, while animal-like AI was seen as safer but potentially less effective for specific support tasks (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md). A tension was noted between the desire for AI to retain memory for coherent interactions and the imperative to protect children's privacy (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md). Parents emphasized the need for clear AI roles, robust safeguards for content and memory, and parental oversight mechanisms that respect child privacy (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md). The study concludes that a holistic design approach integrating functional capabilities and relational dynamics is essential for fostering healthy child-AI relationships (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md).
+
 ## Related pages
 
 - [[source-the-rise-of-parasitic-ai]]
@@ -473,3 +476,4 @@ Emerging domestic volumetric AI companions, designed to have a persistent, three
 - [[source-linker-iris-imagined-references-for-interaction-synthesis]]
 - [[source-the-llm-as-social-actor-toward-a-dyadic-psychology-of-conversational-ai]]
 - [[source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities]]
+- [[source-designing-child-ai-relationships-parents-perspectives-on-ai-companions]]

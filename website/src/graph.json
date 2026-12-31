@@ -925,6 +925,13 @@
       "summary": ""
     },
     {
+      "id": "source-designing-child-ai-relationships-parents-perspectives-on-ai-companions",
+      "name": "Source Summary: Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors",
       "name": "Source Summary: Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News",
       "val": 1.5,
@@ -3634,6 +3641,10 @@
       "target": "source-human-preferences-of-sycophantic-behavior-in-language-models"
     },
     {
+      "source": "ai-companions",
+      "target": "source-designing-child-ai-relationships-parents-perspectives-on-ai-companions"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -4008,6 +4019,10 @@
     {
       "source": "anthropomorphism",
       "target": "source-living-with-domestic-volumetric-ai-companions-feature-and-role-expectations-in-early-adopter-communities"
+    },
+    {
+      "source": "anthropomorphism",
+      "target": "source-designing-child-ai-relationships-parents-perspectives-on-ai-companions"
     },
     {
       "source": "chatbots",
@@ -4996,6 +5011,10 @@
     {
       "source": "human-ai-interaction",
       "target": "source-duorua-full-duplex-human-robot-interaction-while-acting"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-designing-child-ai-relationships-parents-perspectives-on-ai-companions"
     },
     {
       "source": "introspective-awareness",
@@ -6538,6 +6557,10 @@
       "target": "source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation"
     },
     {
+      "source": "persuasion-and-influence",
+      "target": "source-designing-child-ai-relationships-parents-perspectives-on-ai-companions"
+    },
+    {
       "source": "qualitative-methods",
       "target": "source-qualitati"
     },
@@ -7780,6 +7803,14 @@
     {
       "source": "source-design-and-evaluation-of-epira-an-automated-interview-system-for-case-investigation-and-contact-tracing",
       "target": "trust"
+    },
+    {
+      "source": "source-designing-child-ai-relationships-parents-perspectives-on-ai-companions",
+      "target": "trust"
+    },
+    {
+      "source": "source-designing-child-ai-relationships-parents-perspectives-on-ai-companions",
+      "target": "mental-health"
     },
     {
       "source": "source-designing-digital-journalistic-agents-audience-preferences-ai-interlocutors",

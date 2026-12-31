@@ -5654,3 +5654,25 @@
 
 **Open issues**:  
 - None.
+
+
+## 2026-12-31 — Cloud Automation Ingestion Ingested 1 Source(s)
+
+**Source(s)**:  
+- raw/raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-designing-child-ai-relationships-parents-perspectives-on-ai-companions.md
+- wiki/ai-companions.md
+- wiki/human-ai-interaction.md
+- wiki/persuasion-and-influence.md
+- wiki/trust.md
+- wiki/anthropomorphism.md
+
+**Summary of changes**:  
+- Ingested "Designing Child-AI Relationships: Parents' Perspectives on AI Companions" and created summary page wiki/source-designing-child-ai-relationships-parents-perspectives-on-ai-companions.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.

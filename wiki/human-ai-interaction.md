@@ -306,8 +306,9 @@
 - raw_evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs.md
 - raw_shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation.md
 - raw_duorua-full-duplex-human-robot-interaction-while-acting.md
+- raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md
 
-**Last updated**: 2026-12-30
+**Last updated**: 2026-12-31
 
 ---
 
@@ -753,6 +754,10 @@ Building trust in AI systems, particularly in private governance scenarios, requ
 
 A significant advancement in human-robot interaction (HRI) involves enabling robots to communicate bidirectionally with humans, mirroring human conversation. The **DuoRUA** system introduces a full-duplex interaction model where robots can simultaneously listen and speak, allowing for proactive announcements of intended actions and real-time human feedback (source: raw_duorua-full-duplex-human-robot-interaction-while-acting.md). This capability allows robots to vocalize their next planned step as soon as it's determined, giving humans the opportunity to object or provide feedback *before* an action is initiated (source: raw_duorua-full-duplex-human-robot-interaction-while-acting.md). Experimental evaluations have shown that this full-duplex communication significantly increases on-time success rates, particularly when correcting initial incorrect choices, and leads to greater human engagement and a stronger sense of control (source: raw_duorua-full-duplex-human-robot-interaction-while-acting.md). The system synchronizes speech output, speech input, and action execution using a shared agenda and clock, allowing for adaptive action modification focused on the specific step being referenced (source: raw_duorua-full-duplex-human-robot-interaction-while-acting.md). Innovations like the Fast-RUA variant further enhance interruptibility, demonstrating the value of early action announcements for improving responsiveness and efficiency in human-robot collaboration (source: raw_duorua-full-duplex-human-robot-interaction-while-acting.md).
 
+### Designing Child-AI Relationships: Parental Perspectives
+
+As AI companions become more integrated into family life, understanding parental perspectives on their children's interactions with these technologies is crucial for responsible development. Research investigating parental views on AI companions for children reveals that factors like child age, AI appearance, and memory retention significantly influence perceptions of benefits and concerns (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md). Parents of younger children tend to perceive both higher benefits and greater concerns, indicating a need for age-specific AI companion designs (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md). The visual design of AI companions plays a significant role, with human-like AI raising concerns about undue influence and boundary setting, while animal-like companions are perceived as safer, though potentially less supportive for specific tasks (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md). A key tension emerges between the desire for AI to maintain context for coherent interactions and the critical need to protect children's privacy, with parents articulating clear expectations for defined roles, robust content safeguards, and parental oversight mechanisms (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md). Ultimately, a holistic design approach integrating functional capabilities and relational dynamics is emphasized to ensure healthy child-AI relationships (source: raw_designing-child-ai-relationships-parents-perspectives-on-ai-companions.md).
+
 ## Related pages
 
 *   [[human-ai-interaction]]
@@ -889,3 +894,4 @@ A significant advancement in human-robot interaction (HRI) involves enabling rob
 *   [[source-evidence-for-trust-verifiable-claims-for-private-ai-governance-via-cryptographic-proofs]]
 *   [[source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation]]
 *   [[source-duorua-full-duplex-human-robot-interaction-while-acting]]
+*   [[source-designing-child-ai-relationships-parents-perspectives-on-ai-companions]]
