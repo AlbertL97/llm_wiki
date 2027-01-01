@@ -1,6 +1,6 @@
 # Human–AI Interaction Psychology Wiki Index
 
-**Last updated**: 2026-12-30
+**Last updated**: 2027-01-01
 
 ## Orientation
 
@@ -133,6 +133,7 @@
 - [[source-explaining-process-control-optimisation-recommendations-via-gradien tshap-and-implicit-differentiation]] — Summary of Explaining Process Control Optimisation Recommendations via GradientSHAP and Implicit Differentiation.
 - [[source-exploring-fear-in-human-robot-interaction-older-adults-social-robots]] — Summary of Exploring fear in human-robot interaction: a scoping review of older adults’ experiences with social robots.
 - [[source-extracting-system-prompt-of-llm-services-in-complex-agentic-settings-hierarchical-optimization-and-reliable-evaluation-metrics]] — Summary of Extracting System Prompt of LLM Services in Complex (Agentic) Settings: Hierarchical Optimization and Reliable Evaluation Metrics.
+- [[source-error-xai-residual-based-explanations-for-reliable-human-ai-decision-making-under-distribution-shifts]] — Summary of Error XAI: Residual-Based Explanations for Reliable Human-AI Decision Making under Distribution Shifts.
 - [[source-few-shot-out-of-domain-intent-detection-with-covariance-corrected-mahalanobis-distance]] — Summary of Few-Shot Out of Domain Intent Detection with Covariance Corrected Mahalanobis Distance.
 - [[source-fixed-reference-pose-residuals-for-measuring-cross-dataset-cue-transfer-in-human-robot-interaction-anticipation]] — Summary of Fixed-Reference Pose Residuals for Measuring Cross-Dataset Cue Transfer in Human-Robot Interaction Anticipation.
 - [[source-fluid-flexible-evidence-grounded-situated-task-guidance]] — Summary of FLUID: Flexible, Evidence-Grounded Situated Task Guidance.
@@ -226,6 +227,7 @@
 - [[source-plus-tips-on-getting-started-with-ai-safely]] — Summary of Plus tips on getting started with AI safely.
 - [[source-poli-bias-understanding-and-measuring-large-language-model-biases-in-international-political-conflicts]] — Summary of Poli-Bias: Understanding and Measuring Large Language Model Biases in International Political Conflicts.
 - [[source-persistent-retrieval-for-conversational-agents-a-study-of-retrieval-efficiency]] — Summary of Persistent Retrieval for Conversational Agents: A Study of Retrieval Efficiency.
+- [[source-personalosworld-benchmarking-persistent-personal-agents-in-real-computer-environments]] — Summary of PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments.
 - [[source-prompt-guide-verify-preventing-security-defects-through-security-aware-developer-ai-interaction]] — Summary of Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction.
 - [[source-prompt-geometry-pullback-fisher-metrics-for-llm-interpretability]] — Summary of Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability.
 - [[source-problem-humanoid-robot]] — Summary of MKBHD's video critique of 1X Technologies' NEO humanoid, teleoperation gap, and Expert Mode privacy risks.

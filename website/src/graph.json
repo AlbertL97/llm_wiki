@@ -1170,6 +1170,13 @@
       "summary": ""
     },
     {
+      "id": "source-error-xai-residual-based-explanations-for-reliable-human-ai-decision-making-under-distribution-shifts",
+      "name": "Error XAI: Residual-Based Explanations for Reliable Human-AI Decision Making under Distribution Shifts",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
       "id": "source-etame-decoupling-and-aligning-heterogeneous-memory-for-long-term-conversational-agents",
       "name": "ETAMem: Decoupling and Aligning Heterogeneous Memory for Long-Term Conversational Agents",
       "val": 1.5,
@@ -2103,6 +2110,13 @@
     {
       "id": "source-personality-quantization-layer-wise-mbti-analysis-quantized-llms",
       "name": "When Personality Meets Quantization: A Layer-wise MBTI Analysis of Quantized LLMs",
+      "val": 1.5,
+      "group": 2,
+      "summary": ""
+    },
+    {
+      "id": "source-personalosworld-benchmarking-persistent-personal-agents-in-real-computer-environments",
+      "name": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
       "val": 1.5,
       "group": 2,
       "summary": ""
@@ -3645,6 +3659,10 @@
       "target": "source-designing-child-ai-relationships-parents-perspectives-on-ai-companions"
     },
     {
+      "source": "ai-companions",
+      "target": "source-personalosworld-benchmarking-persistent-personal-agents-in-real-computer-environments"
+    },
+    {
       "source": "anthropomorphism",
       "target": "source-the-rise-of-parasitic-ai"
     },
@@ -4493,6 +4511,10 @@
       "target": "source-shall-be-machined-a-framework-for-reliable-generative-ai-over-industrial-governance-documentation"
     },
     {
+      "source": "explainability",
+      "target": "source-error-xai-residual-based-explanations-for-reliable-human-ai-decision-making-under-distribution-shifts"
+    },
+    {
       "source": "human-ai-interaction",
       "target": "human-ai-interaction"
     },
@@ -5017,6 +5039,14 @@
       "target": "source-designing-child-ai-relationships-parents-perspectives-on-ai-companions"
     },
     {
+      "source": "human-ai-interaction",
+      "target": "source-personalosworld-benchmarking-persistent-personal-agents-in-real-computer-environments"
+    },
+    {
+      "source": "human-ai-interaction",
+      "target": "source-error-xai-residual-based-explanations-for-reliable-human-ai-decision-making-under-distribution-shifts"
+    },
+    {
       "source": "introspective-awareness",
       "target": "source-emergent-introspective-awareness"
     },
@@ -5507,6 +5537,10 @@
     {
       "source": "measurement-tools",
       "target": "source-duorua-full-duplex-human-robot-interaction-while-acting"
+    },
+    {
+      "source": "measurement-tools",
+      "target": "source-personalosworld-benchmarking-persistent-personal-agents-in-real-computer-environments"
     },
     {
       "source": "medical-ai",
@@ -8077,6 +8111,14 @@
       "target": "agentic-knowledgeable-self-awareness"
     },
     {
+      "source": "source-error-xai-residual-based-explanations-for-reliable-human-ai-decision-making-under-distribution-shifts",
+      "target": "trust"
+    },
+    {
+      "source": "source-error-xai-residual-based-explanations-for-reliable-human-ai-decision-making-under-distribution-shifts",
+      "target": "human-robot-interaction"
+    },
+    {
       "source": "source-etame-decoupling-and-aligning-heterogeneous-memory-for-long-term-conversational-agents",
       "target": "chatbots"
     },
@@ -9159,6 +9201,10 @@
     {
       "source": "source-personality-quantization-layer-wise-mbti-analysis-quantized-llms",
       "target": "chatbots"
+    },
+    {
+      "source": "source-personalosworld-benchmarking-persistent-personal-agents-in-real-computer-environments",
+      "target": "trust"
     },
     {
       "source": "source-persuarl-reinforcement-learning-driven-multi-expert-selection-for-persuasive-dialogue-generation-in-insurance",

@@ -5676,3 +5676,30 @@
 
 **Open issues**:  
 - None.
+
+
+## 2027-01-01 — Cloud Automation Ingestion Ingested 2 Source(s)
+
+**Source(s)**:  
+- raw/raw_personalosworld-benchmarking-persistent-personal-agents-in-real-computer-environments.md
+- raw/raw_error-xai-residual-based-explanations-for-reliable-human-ai-decision-making-under-distribution-shifts.md
+
+**Changed pages**:  
+- wiki/log.md  
+- wiki/source-personalosworld-benchmarking-persistent-personal-agents-in-real-computer-environments.md
+- wiki/measurement-tools.md
+- wiki/trust.md
+- wiki/human-ai-interaction.md
+- wiki/ai-companions.md
+- wiki/source-error-xai-residual-based-explanations-for-reliable-human-ai-decision-making-under-distribution-shifts.md
+- wiki/explainability.md
+- wiki/human-robot-interaction.md
+- wiki/index.md
+
+**Summary of changes**:  
+- Ingested "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments" and created summary page wiki/source-personalosworld-benchmarking-persistent-personal-agents-in-real-computer-environments.md.
+- Ingested "Error XAI: Residual-Based Explanations for Reliable Human-AI Decision Making under Distribution Shifts" and created summary page wiki/source-error-xai-residual-based-explanations-for-reliable-human-ai-decision-making-under-distribution-shifts.md.
+- Automatically compiled new sources and updated related concept pages via cloud-scheduler Gemini execution.
+
+**Open issues**:  
+- None.
